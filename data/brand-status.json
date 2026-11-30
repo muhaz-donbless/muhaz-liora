@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "0baf7708-eb5b-45da-9284-ef750b65b42d",
+      "brandId": "access-bank",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/Mp1sW85m/IMG-9206.jpg",
+      "caption": "Banking made easier, smarter, and more convenient. Experience more with Access Bank.",
+      "active": true,
+      "createdAt": "2026-11-30T15:31:15.427Z"
+    },
+    {
       "id": "1fc64af4-0485-428b-af1b-4254ee662b4f",
       "brandId": "gtbank",
       "mediaType": "image",
