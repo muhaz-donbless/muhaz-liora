@@ -68,5 +68,15 @@
     "passwordHash": "bb4f31de8bc65ef32d13f20675628c54542dbfb77350347c5060f5b5e4ab5790d1d5d7a12a52a45a022f08d2541df3b8702dba992991adff40a0c0f6a673ef3a",
     "profileImage": "",
     "createdAt": "2026-11-30T19:32:48.186Z"
+  },
+  "aniegbuc@gmail.com": {
+    "fullName": "Aniegbu Chidimma",
+    "email": "aniegbuc@gmail.com",
+    "country": "NG",
+    "phone": "07059690617",
+    "passwordSalt": "21da43a43264b408f526824db8e42750",
+    "passwordHash": "e56ace6ec9308b6d96e4ba90256a68de99fb20c17b4290e2a15026a96ab91e3fdef566ee6ea9e00c109d303cb49efa2a843eb6e9f9dcf657d924f4f6a146496a",
+    "profileImage": "",
+    "createdAt": "2026-11-30T19:32:52.308Z"
   }
 }
