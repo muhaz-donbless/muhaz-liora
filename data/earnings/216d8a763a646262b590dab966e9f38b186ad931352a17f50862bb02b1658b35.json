@@ -2,9 +2,9 @@
   "email": "christianbassey1000@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 0,
+    "leisure": 11000,
     "video": 8875.12,
-    "total": 8875.12
+    "total": 19875.120000000003
   },
   "transactions": [
     {
@@ -14,7 +14,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-11-30T19:42:29.850Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796067762321",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-11-30T19:57:15.988Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796068005432",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-11-30T19:57:15.988Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796068017489",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-11-30T19:57:15.988Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796068042309",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-11-30T19:57:15.988Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796068055917",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-11-30T19:57:15.988Z"
     }
   ],
-  "updatedAt": "2026-11-30T19:42:29.850Z"
+  "updatedAt": "2026-11-30T19:57:15.988Z"
 }
