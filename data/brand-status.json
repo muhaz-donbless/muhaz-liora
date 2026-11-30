@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "9bdd6959-7732-4315-bc4c-518b1fe9023e",
+      "brandId": "okash",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/bwqyTqZG/IMG-9198.jpg",
+      "caption": "Your financial security is our Top Priority",
+      "active": true,
+      "createdAt": "2026-11-30T15:15:13.084Z"
+    },
+    {
       "id": "b89229a0-a621-4c11-96fb-4eaa541ea2a7",
       "brandId": "moniepoint",
       "mediaType": "image",
