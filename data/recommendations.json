@@ -34,5 +34,23 @@
     ],
     "reward": 2200,
     "updatedAt": "2026-11-30T16:49:22.153Z"
+  },
+  "creator-3": {
+    "creatorId": "creator-3",
+    "creatorName": "Two Glazzes",
+    "products": [
+      {
+        "name": "FACEBOOK",
+        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-3-8336e1b2-39bc-427f-8307-c2f7d881cd7a-product-1.jpg",
+        "imagePath": "uploads/recommendations/creator-3-8336e1b2-39bc-427f-8307-c2f7d881cd7a-product-1.jpg"
+      },
+      {
+        "name": "INSTAGRAM",
+        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-3-8336e1b2-39bc-427f-8307-c2f7d881cd7a-product-2.jpg",
+        "imagePath": "uploads/recommendations/creator-3-8336e1b2-39bc-427f-8307-c2f7d881cd7a-product-2.jpg"
+      }
+    ],
+    "reward": 2200,
+    "updatedAt": "2026-11-30T16:49:55.585Z"
   }
 }
