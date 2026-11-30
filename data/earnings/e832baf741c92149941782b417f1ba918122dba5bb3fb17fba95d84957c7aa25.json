@@ -1,0 +1,36 @@
+{
+  "email": "taniacase.085@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 16263.9,
+    "total": 16263.9
+  },
+  "transactions": [
+    {
+      "id": "opay:80285525-9cb3-4e2b-a5f5-9422eb3a7233",
+      "type": "video",
+      "amount": 5543.67,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-11-30T19:55:33.505Z"
+    },
+    {
+      "id": "gtbank:1fc64af4-0485-428b-af1b-4254ee662b4f",
+      "type": "video",
+      "amount": 5686.48,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-11-30T19:55:33.505Z"
+    },
+    {
+      "id": "moniepoint:b89229a0-a621-4c11-96fb-4eaa541ea2a7",
+      "type": "video",
+      "amount": 5033.75,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-11-30T19:55:33.505Z"
+    }
+  ],
+  "updatedAt": "2026-11-30T19:55:33.505Z"
+}
