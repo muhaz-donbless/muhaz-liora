@@ -1,0 +1,36 @@
+{
+  "email": "ummulkhyryabdul@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 22928.62,
+    "total": 22928.62
+  },
+  "transactions": [
+    {
+      "id": "chowdeck:2f66ca1d-ddc1-43a4-b0aa-c6506d9f09ac",
+      "type": "video",
+      "amount": 8657.42,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-11-30T20:04:48.963Z"
+    },
+    {
+      "id": "opay:80285525-9cb3-4e2b-a5f5-9422eb3a7233",
+      "type": "video",
+      "amount": 8251.29,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-11-30T20:04:48.963Z"
+    },
+    {
+      "id": "moniepoint:b89229a0-a621-4c11-96fb-4eaa541ea2a7",
+      "type": "video",
+      "amount": 6019.91,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-11-30T20:04:48.963Z"
+    }
+  ],
+  "updatedAt": "2026-11-30T20:04:48.963Z"
+}
