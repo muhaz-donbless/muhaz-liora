@@ -88,5 +88,15 @@
     "passwordHash": "26b8b7295f4d1f482964531b5f01df3e7bc361d0709039808bc92abba3b84385ec7cfef6a3f0361cc97917d873a00322f82ebd787cb62dd201a1b612b5b7bed6",
     "profileImage": "",
     "createdAt": "2026-11-30T19:33:08.201Z"
+  },
+  "emmanuellaimhanzeto@gmail.com": {
+    "fullName": "Emmanuella Imhanzeto",
+    "email": "emmanuellaimhanzeto@gmail.com",
+    "country": "NG",
+    "phone": "09061634716",
+    "passwordSalt": "efe64e7a2dceabfbb086c99af081cfbe",
+    "passwordHash": "c8c8e254248126a9acabb3ee938f786dcfd5eb910108e4344133f2e87332e0b0c36d134f861d26319877522f0c4568797550d3b4cd983dc357a182057783b5c5",
+    "profileImage": "",
+    "createdAt": "2026-11-30T19:34:11.828Z"
   }
 }
