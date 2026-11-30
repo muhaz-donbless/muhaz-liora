@@ -178,5 +178,15 @@
     "passwordHash": "705fcd1d71ebb70f289f3daed3c43771ff5f4788684acf831f6ae2def635c6d581642be6d0b3ebfcb9b368feb728c1937f70c15b9578ead3e8760c9822434d74",
     "profileImage": "",
     "createdAt": "2026-11-30T19:40:40.151Z"
+  },
+  "okorocpeter@gmail.com": {
+    "fullName": "OKORO PETER",
+    "email": "okorocpeter@gmail.com",
+    "country": "NG",
+    "phone": "07067339930",
+    "passwordSalt": "660cb36c0d09cfd81e6b165d5e60ac7d",
+    "passwordHash": "50e25ddcf2ad694f86eaac75de46f2acd87bb3663158ca91f7974e090d3aef37e24291bb290c0dcf2ccb4f96a789d0a45a28a67162c78d4cc8a9611e5bd29eb6",
+    "profileImage": "",
+    "createdAt": "2026-11-30T19:41:27.506Z"
   }
 }
