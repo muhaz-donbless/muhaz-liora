@@ -28,5 +28,15 @@
     "passwordHash": "7a218a7bb01b87a9046fa282271ac4b6bd8c549a39ea93de6ff6a565e71b81cd30473e72e8c17ca6bf464900e69b7c39ce23f392545a6285be9dad525e8fa2f0",
     "profileImage": "",
     "createdAt": "2026-11-27T08:38:56.989Z"
+  },
+  "muhammadolayiwola100@gmail.com": {
+    "fullName": "Olayiwola Damilare",
+    "email": "muhammadolayiwola100@gmail.com",
+    "country": "NG",
+    "phone": "09074461413",
+    "passwordSalt": "eaa5ad11bb911a44849b9748c61915f9",
+    "passwordHash": "8064d656dd5148bad6e4db0831f967e179ff76c21b785327553d530f54713c6abaa69a9a505d79e282d7d8f0f94135664610156cbc63f6d3a3a8da2ac4dc576b",
+    "profileImage": "",
+    "createdAt": "2026-11-30T14:54:15.844Z"
   }
 }
