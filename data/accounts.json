@@ -78,5 +78,15 @@
     "passwordHash": "e56ace6ec9308b6d96e4ba90256a68de99fb20c17b4290e2a15026a96ab91e3fdef566ee6ea9e00c109d303cb49efa2a843eb6e9f9dcf657d924f4f6a146496a",
     "profileImage": "",
     "createdAt": "2026-11-30T19:32:52.308Z"
+  },
+  "chiamakablessingugwu@gmail.com": {
+    "fullName": "Chiamaka blessing ugwu",
+    "email": "chiamakablessingugwu@gmail.com",
+    "country": "NG",
+    "phone": "09055445720",
+    "passwordSalt": "bf8c84986e5d917e214ba005a3d327b0",
+    "passwordHash": "26b8b7295f4d1f482964531b5f01df3e7bc361d0709039808bc92abba3b84385ec7cfef6a3f0361cc97917d873a00322f82ebd787cb62dd201a1b612b5b7bed6",
+    "profileImage": "",
+    "createdAt": "2026-11-30T19:33:08.201Z"
   }
 }
