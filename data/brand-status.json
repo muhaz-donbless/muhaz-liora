@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "a67c9cf8-68fe-4071-ba02-4b287387fcca",
+      "brandId": "dangote",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/d3BsMfXK/IMG-9204.jpg",
+      "caption": "Building stronger foundations and shaping a better future with Dangote Cement. 🏗️�",
+      "active": true,
+      "createdAt": "2026-11-30T15:25:26.336Z"
+    },
+    {
       "id": "430c3fdc-8423-45e7-8255-8743e38a810d",
       "brandId": "indomie",
       "mediaType": "image",
