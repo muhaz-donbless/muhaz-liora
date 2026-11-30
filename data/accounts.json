@@ -38,5 +38,15 @@
     "passwordHash": "8064d656dd5148bad6e4db0831f967e179ff76c21b785327553d530f54713c6abaa69a9a505d79e282d7d8f0f94135664610156cbc63f6d3a3a8da2ac4dc576b",
     "profileImage": "",
     "createdAt": "2026-11-30T14:54:15.844Z"
+  },
+  "uggyhvdd@gmail.com": {
+    "fullName": "Adeife Diamond",
+    "email": "uggyhvdd@gmail.com",
+    "country": "NG",
+    "phone": "25855258668",
+    "passwordSalt": "6d82426cdc26f5f1af67a00bba63e21e",
+    "passwordHash": "ff0eb5741548ab8d0976486117017d2157250b9ce975d6599a3b0e3c158c706321b55a6c1683b0cddd6cda4929656f7ca4de73ae4c243d89a0e13663c33678ab",
+    "profileImage": "",
+    "createdAt": "2026-11-30T17:12:35.139Z"
   }
 }
