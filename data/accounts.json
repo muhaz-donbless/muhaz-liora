@@ -188,5 +188,15 @@
     "passwordHash": "50e25ddcf2ad694f86eaac75de46f2acd87bb3663158ca91f7974e090d3aef37e24291bb290c0dcf2ccb4f96a789d0a45a28a67162c78d4cc8a9611e5bd29eb6",
     "profileImage": "",
     "createdAt": "2026-11-30T19:41:27.506Z"
+  },
+  "ezeakunneifunanya06@gmail.com": {
+    "fullName": "Ezeakunne Ifunanya",
+    "email": "ezeakunneifunanya06@gmail.com",
+    "country": "NG",
+    "phone": "07075293920",
+    "passwordSalt": "4f8d2832cf85d2fabd8240707de69fc6",
+    "passwordHash": "9930f52e7319a762f5e8b59fca59f402b0b9634497d984f9fbf8290af6673c9b32ec20612e58c01563ce9f2f9cd3befb200c6d5a83d02b3710ea1b1944743633",
+    "profileImage": "",
+    "createdAt": "2026-11-30T19:42:17.516Z"
   }
 }
