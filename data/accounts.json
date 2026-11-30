@@ -238,5 +238,15 @@
     "passwordHash": "ba97f1be54287d6cca8b3ae866d0a90fba7736620a4b4edae2c757821963a3d42a49218456ece882b306f44b3ae781d802489a4fe4f4f18c140e0a3c43687a51",
     "profileImage": "",
     "createdAt": "2026-11-30T19:47:17.470Z"
+  },
+  "richsalebm@gmail.com": {
+    "fullName": "Ashimi Mauvivi",
+    "email": "richsalebm@gmail.com",
+    "country": "NG",
+    "phone": "08021563378",
+    "passwordSalt": "7386718b2ac6c8480d8ee7d2d0d2bda6",
+    "passwordHash": "c7e46eb835b7e63426aa87465c6d072152d5322d56eb030c32ae55a9c4e52ee279e98147283daaf2512c28cc1722941a9440f427d9f730eaaa6116ef9d5a3c56",
+    "profileImage": "",
+    "createdAt": "2026-11-30T19:53:04.131Z"
   }
 }
