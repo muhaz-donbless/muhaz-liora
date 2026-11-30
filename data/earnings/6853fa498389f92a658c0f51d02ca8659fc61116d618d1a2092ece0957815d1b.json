@@ -2,9 +2,9 @@
   "email": "aniegbuc@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 0,
+    "leisure": 11000,
     "video": 40711.62,
-    "total": 40711.62
+    "total": 51711.62
   },
   "transactions": [
     {
@@ -54,7 +54,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-11-30T19:50:12.139Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796068841072",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-11-30T20:14:14.411Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796068872378",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-11-30T20:14:14.411Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796068891172",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-11-30T20:14:14.411Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796068899726",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-11-30T20:14:14.411Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796068924284",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-11-30T20:14:14.411Z"
     }
   ],
-  "updatedAt": "2026-11-30T19:50:12.139Z"
+  "updatedAt": "2026-11-30T20:14:14.411Z"
 }
