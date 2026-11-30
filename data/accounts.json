@@ -108,5 +108,15 @@
     "passwordHash": "01ca6d3e9a03729bc5c188dfcecbb8ed0c0a1f1d4a6e4f7c56db56d6c536d49efd828e182e6b16b7ca2fca30899cb5004ce66fae9a9ae2a2490cad397c5e329e",
     "profileImage": "",
     "createdAt": "2026-11-30T19:34:18.582Z"
+  },
+  "goodnessgirl665@gmail.com": {
+    "fullName": "Goodness Chinumezi Chinda",
+    "email": "goodnessgirl665@gmail.com",
+    "country": "NG",
+    "phone": "07043397857",
+    "passwordSalt": "fa0429eb1fe786169542b39118c7b79e",
+    "passwordHash": "00fa65f10d0642ff45dcbb1e94b5a8dbd87f6f7759b7de447ea0b26287aa06d56044ac9e794904db9c9a1bb3a151accd088ec118648300a23ab4abbb3eec44f1",
+    "profileImage": "",
+    "createdAt": "2026-11-30T19:34:23.014Z"
   }
 }
