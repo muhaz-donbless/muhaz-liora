@@ -248,5 +248,15 @@
     "passwordHash": "c7e46eb835b7e63426aa87465c6d072152d5322d56eb030c32ae55a9c4e52ee279e98147283daaf2512c28cc1722941a9440f427d9f730eaaa6116ef9d5a3c56",
     "profileImage": "",
     "createdAt": "2026-11-30T19:53:04.131Z"
+  },
+  "fj090287@gmail.com": {
+    "fullName": "Favour Johnson",
+    "email": "fj090287@gmail.com",
+    "country": "NG",
+    "phone": "09028796245",
+    "passwordSalt": "db2684519c2c81e79429e65644fc7ea0",
+    "passwordHash": "12f6267d08047ee548f745965e4a6f5e4b73d5eb69d530e9274291268f4953ed4da483c1e88dba3cc2e974e475370d5aa9734c95e236809412bd368c9cf7ddab",
+    "profileImage": "",
+    "createdAt": "2026-11-30T20:19:04.191Z"
   }
 }
