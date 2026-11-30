@@ -148,5 +148,15 @@
     "passwordHash": "208fccaddc82858d7255cdd20c2af529b67b9c68a9db6ffa5023bba088fda5f052d1f0724a9b311e15ecebb0a36c6ffdbca56a99c5aa41774bef5c4251d81470",
     "profileImage": "",
     "createdAt": "2026-11-30T19:36:07.097Z"
+  },
+  "edekifrank006@gmail.com": {
+    "fullName": "Edeki Frank",
+    "email": "edekifrank006@gmail.com",
+    "country": "NG",
+    "phone": "09027924006",
+    "passwordSalt": "e27568d42ed619bc8c8046eaba798c7b",
+    "passwordHash": "042501032e3b53524306284bd7cdb4f14729076fd372e27e826d4600d50a29938051bd7182130a393df45bfc0e2964f1f6d77c15c5321cb880fe1465c4263a46",
+    "profileImage": "",
+    "createdAt": "2026-11-30T19:37:57.932Z"
   }
 }
