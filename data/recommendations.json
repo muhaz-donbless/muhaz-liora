@@ -1,1 +1,20 @@
-{}
+{
+  "creator-1": {
+    "creatorId": "creator-1",
+    "creatorName": "Mr Babs",
+    "products": [
+      {
+        "name": "GOLDEN PENNY SPAGHETTI",
+        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-1-f6864907-19a0-48d7-a526-26c45207cce4-product-1.jpg",
+        "imagePath": "uploads/recommendations/creator-1-f6864907-19a0-48d7-a526-26c45207cce4-product-1.jpg"
+      },
+      {
+        "name": "GOLDEN PENNY MACARONI",
+        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-1-f6864907-19a0-48d7-a526-26c45207cce4-product-2.jpg",
+        "imagePath": "uploads/recommendations/creator-1-f6864907-19a0-48d7-a526-26c45207cce4-product-2.jpg"
+      }
+    ],
+    "reward": 4750,
+    "updatedAt": "2026-11-30T15:40:13.001Z"
+  }
+}
