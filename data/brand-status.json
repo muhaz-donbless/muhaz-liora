@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "8dd5d728-661d-4b6a-9bcc-57ea83e950ee",
+      "brandId": "bokku",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/rsvdm3jH/IMG-9202.jpg",
+      "caption": "Freshly baked goodness for every moment. Enjoy quality bread with Bokku Bread! 🍞❤",
+      "active": true,
+      "createdAt": "2026-11-30T15:21:20.993Z"
+    },
+    {
       "id": "daa59253-5b60-4839-8c81-71bcc065c103",
       "brandId": "sun-king",
       "mediaType": "image",
