@@ -2,9 +2,9 @@
   "email": "emmanuellaimhanzeto@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 6600,
+    "leisure": 8800,
     "video": 47521.18,
-    "total": 54121.18
+    "total": 56321.18
   },
   "transactions": [
     {
@@ -78,7 +78,15 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-11-30T20:10:51.328Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796069494296",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-11-30T20:11:44.303Z"
     }
   ],
-  "updatedAt": "2026-11-30T20:10:51.328Z"
+  "updatedAt": "2026-11-30T20:11:44.303Z"
 }
