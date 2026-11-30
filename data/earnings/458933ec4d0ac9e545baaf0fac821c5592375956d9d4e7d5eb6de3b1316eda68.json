@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 11000,
-    "video": 9464.18,
-    "total": 20464.18
+    "video": 42920.740000000005,
+    "total": 53920.74
   },
   "transactions": [
     {
@@ -54,7 +54,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-11-30T17:23:39.007Z"
+    },
+    {
+      "id": "opay:80285525-9cb3-4e2b-a5f5-9422eb3a7233",
+      "type": "video",
+      "amount": 7076.83,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-11-30T17:25:26.757Z"
+    },
+    {
+      "id": "moniepoint:b89229a0-a621-4c11-96fb-4eaa541ea2a7",
+      "type": "video",
+      "amount": 7582.32,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-11-30T17:25:26.757Z"
+    },
+    {
+      "id": "dangote:a67c9cf8-68fe-4071-ba02-4b287387fcca",
+      "type": "video",
+      "amount": 6268.38,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-11-30T17:25:26.757Z"
+    },
+    {
+      "id": "access-bank:0baf7708-eb5b-45da-9284-ef750b65b42d",
+      "type": "video",
+      "amount": 5959.45,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-11-30T17:25:26.757Z"
+    },
+    {
+      "id": "indomie:430c3fdc-8423-45e7-8255-8743e38a810d",
+      "type": "video",
+      "amount": 6569.58,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-11-30T17:25:26.757Z"
     }
   ],
-  "updatedAt": "2026-11-30T17:23:39.007Z"
+  "updatedAt": "2026-11-30T17:25:26.757Z"
 }
