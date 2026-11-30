@@ -258,5 +258,15 @@
     "passwordHash": "12f6267d08047ee548f745965e4a6f5e4b73d5eb69d530e9274291268f4953ed4da483c1e88dba3cc2e974e475370d5aa9734c95e236809412bd368c9cf7ddab",
     "profileImage": "",
     "createdAt": "2026-11-30T20:19:04.191Z"
+  },
+  "adetina038@gmail.com": {
+    "fullName": "Adebayo Justina",
+    "email": "adetina038@gmail.com",
+    "country": "NG",
+    "phone": "08117565087",
+    "passwordSalt": "404a35df722aca8c8247ad5f148ae0e5",
+    "passwordHash": "1bfbb92cbc62858f594a4fa2aeb1cb2ce18f700477e448fc805135dc67671e238ad23445bb7b4b1e487da4f424debc206b63e50a2e879be6ece684c9d9f56d69",
+    "profileImage": "",
+    "createdAt": "2026-11-30T20:31:10.656Z"
   }
 }
