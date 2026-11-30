@@ -168,5 +168,15 @@
     "passwordHash": "f791215f21428c8864d9aeebbab47ee3ed7ff23b95624fa5f6042f882c90ed7f3313e06ce0befe216e729bc3609d81d69957056b85928e975b6f4f52dd549397",
     "profileImage": "",
     "createdAt": "2026-11-30T19:40:25.595Z"
+  },
+  "wadafrancisca79@gmail.com": {
+    "fullName": "Wada Francisca",
+    "email": "wadafrancisca79@gmail.com",
+    "country": "NG",
+    "phone": "09134511361",
+    "passwordSalt": "5cd27bccd9eb741024fa28b91490a008",
+    "passwordHash": "705fcd1d71ebb70f289f3daed3c43771ff5f4788684acf831f6ae2def635c6d581642be6d0b3ebfcb9b368feb728c1937f70c15b9578ead3e8760c9822434d74",
+    "profileImage": "",
+    "createdAt": "2026-11-30T19:40:40.151Z"
   }
 }
