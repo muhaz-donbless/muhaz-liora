@@ -278,5 +278,15 @@
     "passwordHash": "3cddfb35f0af7c2745d347a919f4f7e1d46e62f724876942d9dd7f2caafa270a4ddd86eb490810628391b34f96f3f1db667c3da5db7576a0b0d92db6c5893ad7",
     "profileImage": "",
     "createdAt": "2026-11-30T20:45:15.239Z"
+  },
+  "janetawase137@gmail.com": {
+    "fullName": "Janet Chinyam",
+    "email": "janetawase137@gmail.com",
+    "country": "NG",
+    "phone": "07025053709",
+    "passwordSalt": "c14b7ad93873c0de3e4ddc56620abfd4",
+    "passwordHash": "4c132bd74f2bc59ec47b9c8aa2a06f2785bacc0c1d561fed3f1f5b33b255137f9affee5efc7bfcc49f608a3b70f66501435eeebb208f866e63ee4a73326aedda",
+    "profileImage": "",
+    "createdAt": "2026-11-30T22:47:29.959Z"
   }
 }
