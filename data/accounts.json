@@ -48,5 +48,15 @@
     "passwordHash": "ff0eb5741548ab8d0976486117017d2157250b9ce975d6599a3b0e3c158c706321b55a6c1683b0cddd6cda4929656f7ca4de73ae4c243d89a0e13663c33678ab",
     "profileImage": "",
     "createdAt": "2026-11-30T17:12:35.139Z"
+  },
+  "onyekwerezion18@gmail.com": {
+    "fullName": "Zion Onyekwere",
+    "email": "onyekwerezion18@gmail.com",
+    "country": "NG",
+    "phone": "09168155331",
+    "passwordSalt": "daac2ebf4fcee8463f88ecd461c66e87",
+    "passwordHash": "afff3a47f4196fd0ff73b6b8e7e12eb1dd0b28083e19caf28f34002b0bcea0e07c6adf58c59a5d386b43afc45a78c12ad85dc919d1d2546f46819bf104d42109",
+    "profileImage": "",
+    "createdAt": "2026-11-30T19:32:29.269Z"
   }
 }
