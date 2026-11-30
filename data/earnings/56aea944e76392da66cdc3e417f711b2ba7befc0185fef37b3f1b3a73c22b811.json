@@ -1,0 +1,20 @@
+{
+  "email": "davidabdullateef389@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 5716.34,
+    "total": 5716.34
+  },
+  "transactions": [
+    {
+      "id": "opay:80285525-9cb3-4e2b-a5f5-9422eb3a7233",
+      "type": "video",
+      "amount": 5716.34,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-11-30T19:39:05.558Z"
+    }
+  ],
+  "updatedAt": "2026-11-30T19:39:05.558Z"
+}
