@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "200a9218-18c2-40b6-a382-c5675262bf27",
+      "brandId": "fidelity-bank",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/KzX5F62R/IMG-9241.jpg",
+      "caption": "",
+      "active": true,
+      "createdAt": "2026-12-01T05:56:51.224Z"
+    },
+    {
       "id": "b1e25968-f275-4155-97de-c84737b66f70",
       "brandId": "uba",
       "mediaType": "image",
