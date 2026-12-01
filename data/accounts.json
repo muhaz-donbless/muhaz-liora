@@ -408,5 +408,15 @@
     "passwordHash": "dbc8caf5559edeae678f802db242faa4e8e20d06396aaff7f6467dee4a040111a85255de75e8f12782f46de2e158c6ebb44b036a3f76fb12a378972593f79097",
     "profileImage": "",
     "createdAt": "2026-12-01T13:23:40.254Z"
+  },
+  "smogtech27@gmail.com": {
+    "fullName": "Arohunmolase Darasimi",
+    "email": "smogtech27@gmail.com",
+    "country": "NG",
+    "phone": "07032254303",
+    "passwordSalt": "7cfa9246204dc85fa9621d0295ab2030",
+    "passwordHash": "fba72575b1f4dab02777502a024fe5fc540cdb2856a8b7799ab3b9f297d9f8e732236656736c2863cfc10955914c736e055aed4355d192174737d83b71a3cd4a",
+    "profileImage": "",
+    "createdAt": "2026-12-01T14:26:12.236Z"
   }
 }
