@@ -1,0 +1,52 @@
+{
+  "email": "abdullahiabdullahihussaini371@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 16250,
+    "video": 0,
+    "total": 16250
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-5:1796111675278",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T07:57:23.617Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796111695867",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T07:57:23.617Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796111712982",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T07:57:23.617Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796111725948",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T07:57:23.617Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796111735355",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T07:57:23.617Z"
+    }
+  ],
+  "updatedAt": "2026-12-01T07:57:23.617Z"
+}
