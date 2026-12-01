@@ -368,5 +368,15 @@
     "passwordHash": "022c12ddf4c72ce3c1612d33532d295022936dbc51b3975d7e32b86a10cc9ff5fe0b8c8d3856a2d3a8bd2988dba2cd4006064e8a51e0e2679366118f785def35",
     "profileImage": "",
     "createdAt": "2026-12-01T10:35:35.417Z"
+  },
+  "beckymichael975@gmail.com": {
+    "fullName": "Robert milanie",
+    "email": "beckymichael975@gmail.com",
+    "country": "NG",
+    "phone": "08136270971",
+    "passwordSalt": "2eaeada2d4d0f9c57a18ea7f28247920",
+    "passwordHash": "faeedd23d2832b103b126468e33ce7ede4345ab7332b162129cae97114dcf911638b5bef959d0ca70fe88efd7f9fcee27cface58aab15b9f4b4c9bd1d366cf1f",
+    "profileImage": "",
+    "createdAt": "2026-12-01T10:51:43.839Z"
   }
 }
