@@ -1,0 +1,52 @@
+{
+  "email": "temidayomichealtemidire@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 11000,
+    "video": 0,
+    "total": 11000
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796104014439",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T05:47:55.377Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796104022672",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T05:47:55.377Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796104028802",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T05:47:55.377Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796104039556",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T05:47:55.377Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796104045866",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T05:47:55.377Z"
+    }
+  ],
+  "updatedAt": "2026-12-01T05:47:55.377Z"
+}
