@@ -338,5 +338,15 @@
     "passwordHash": "a8a4f177e14e0d924370b4e7298bda32f82dc3ede0a31e895557e23227163203f6720928daa4d501a793ef2abf8a5b828ae0662231afed73e5f07bad9feae770",
     "profileImage": "",
     "createdAt": "2026-12-01T07:57:00.921Z"
+  },
+  "tallehassan823@gmail.com": {
+    "fullName": "Hassan Talle",
+    "email": "tallehassan823@gmail.com",
+    "country": "NG",
+    "phone": "08057757948",
+    "passwordSalt": "350def6c938861dd908a0deafd3c9fe1",
+    "passwordHash": "3866748f89b6481eaa8f43b511e1d2b1242718617412cf5e29f7eccc41eb8263158e5ad91aa391fc4edcec95cb9f433a3835027424b05384190b55075bdc75f0",
+    "profileImage": "",
+    "createdAt": "2026-12-01T08:20:17.960Z"
   }
 }
