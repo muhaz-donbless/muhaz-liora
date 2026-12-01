@@ -1,0 +1,44 @@
+{
+  "email": "tallehassan823@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 13000,
+    "video": 0,
+    "total": 13000
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796113241622",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T10:53:09.177Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796113252677",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T10:53:09.177Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796113263053",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T10:53:09.177Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796113278149",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T10:53:09.177Z"
+    }
+  ],
+  "updatedAt": "2026-12-01T10:53:09.177Z"
+}
