@@ -1,0 +1,52 @@
+{
+  "email": "goodnessgirl665@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 11000,
+    "video": 0,
+    "total": 11000
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796106001272",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T06:23:41.879Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796106011340",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T06:23:41.879Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796106024078",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T06:23:41.879Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796106032057",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T06:23:41.879Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796106041724",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T06:23:41.879Z"
+    }
+  ],
+  "updatedAt": "2026-12-01T06:23:41.879Z"
+}
