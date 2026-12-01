@@ -2,9 +2,9 @@
   "email": "tallehassan823@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 13000,
+    "leisure": 16250,
     "video": 8787.07,
-    "total": 21787.07
+    "total": 25037.07
   },
   "transactions": [
     {
@@ -46,7 +46,15 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-01T11:13:53.542Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796124296647",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T11:28:23.026Z"
     }
   ],
-  "updatedAt": "2026-12-01T11:13:53.542Z"
+  "updatedAt": "2026-12-01T11:28:23.026Z"
 }
