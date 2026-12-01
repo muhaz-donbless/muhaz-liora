@@ -1,0 +1,52 @@
+{
+  "email": "nathanaelabundant4@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 37314.84,
+    "total": 37314.84
+  },
+  "transactions": [
+    {
+      "id": "dangote:a67c9cf8-68fe-4071-ba02-4b287387fcca",
+      "type": "video",
+      "amount": 5955.71,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T12:38:05.302Z"
+    },
+    {
+      "id": "gtbank:1fc64af4-0485-428b-af1b-4254ee662b4f",
+      "type": "video",
+      "amount": 6730.36,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T12:38:05.302Z"
+    },
+    {
+      "id": "chowdeck:2f66ca1d-ddc1-43a4-b0aa-c6506d9f09ac",
+      "type": "video",
+      "amount": 9505.69,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T12:38:05.302Z"
+    },
+    {
+      "id": "opay:80285525-9cb3-4e2b-a5f5-9422eb3a7233",
+      "type": "video",
+      "amount": 6485.19,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T12:38:05.302Z"
+    },
+    {
+      "id": "indomie:430c3fdc-8423-45e7-8255-8743e38a810d",
+      "type": "video",
+      "amount": 8637.89,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T12:38:05.302Z"
+    }
+  ],
+  "updatedAt": "2026-12-01T12:38:05.302Z"
+}
