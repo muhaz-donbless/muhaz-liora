@@ -1,0 +1,100 @@
+{
+  "email": "smogtech27@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 16250,
+    "video": 43144.009999999995,
+    "total": 59394.009999999995
+  },
+  "transactions": [
+    {
+      "id": "opay:80285525-9cb3-4e2b-a5f5-9422eb3a7233",
+      "type": "video",
+      "amount": 8218.89,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T14:35:08.072Z"
+    },
+    {
+      "id": "moniepoint:b89229a0-a621-4c11-96fb-4eaa541ea2a7",
+      "type": "video",
+      "amount": 7527.1,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T14:35:08.072Z"
+    },
+    {
+      "id": "okash:9bdd6959-7732-4315-bc4c-518b1fe9023e",
+      "type": "video",
+      "amount": 5424.1,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T14:35:08.072Z"
+    },
+    {
+      "id": "sun-king:daa59253-5b60-4839-8c81-71bcc065c103",
+      "type": "video",
+      "amount": 8525.69,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T14:35:08.072Z"
+    },
+    {
+      "id": "indomie:430c3fdc-8423-45e7-8255-8743e38a810d",
+      "type": "video",
+      "amount": 7244.38,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T14:35:08.072Z"
+    },
+    {
+      "id": "access-bank:0baf7708-eb5b-45da-9284-ef750b65b42d",
+      "type": "video",
+      "amount": 6203.85,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T14:35:08.072Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796135632161",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T14:35:08.072Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796135649956",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T14:35:08.072Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796135659483",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T14:35:08.072Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796135667446",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T14:35:08.072Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796135677616",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T14:35:08.072Z"
+    }
+  ],
+  "updatedAt": "2026-12-01T14:35:08.072Z"
+}
