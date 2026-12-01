@@ -1,0 +1,28 @@
+{
+  "email": "mrjn967@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 13868.099999999999,
+    "total": 13868.099999999999
+  },
+  "transactions": [
+    {
+      "id": "opay:80285525-9cb3-4e2b-a5f5-9422eb3a7233",
+      "type": "video",
+      "amount": 7871.78,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T14:43:22.445Z"
+    },
+    {
+      "id": "chowdeck:2f66ca1d-ddc1-43a4-b0aa-c6506d9f09ac",
+      "type": "video",
+      "amount": 5996.32,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T14:43:22.445Z"
+    }
+  ],
+  "updatedAt": "2026-12-01T14:43:22.445Z"
+}
