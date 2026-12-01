@@ -16,5 +16,23 @@
     ],
     "reward": 3250,
     "updatedAt": "2026-12-01T06:32:56.176Z"
+  },
+  "creator-2": {
+    "creatorId": "creator-2",
+    "creatorName": "Purple Speedy",
+    "products": [
+      {
+        "name": "DANGOTE LIMESTONE CEMENT",
+        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-2-14ba939d-0110-486c-94c5-b95dfd698992-product-1.jpg",
+        "imagePath": "uploads/recommendations/creator-2-14ba939d-0110-486c-94c5-b95dfd698992-product-1.jpg"
+      },
+      {
+        "name": "DANGOTE BLOC MASTER CEMENT",
+        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-2-14ba939d-0110-486c-94c5-b95dfd698992-product-2.jpg",
+        "imagePath": "uploads/recommendations/creator-2-14ba939d-0110-486c-94c5-b95dfd698992-product-2.jpg"
+      }
+    ],
+    "reward": 3250,
+    "updatedAt": "2026-12-01T06:34:21.275Z"
   }
 }
