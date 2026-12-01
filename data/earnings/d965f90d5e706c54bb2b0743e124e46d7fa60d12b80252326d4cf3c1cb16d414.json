@@ -2,9 +2,9 @@
   "email": "nathanaelabundant4@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 0,
+    "leisure": 16250,
     "video": 37314.84,
-    "total": 37314.84
+    "total": 53564.84
   },
   "transactions": [
     {
@@ -46,7 +46,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-01T12:38:05.302Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796128725954",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T12:40:33.598Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796128742370",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T12:40:33.598Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796128759847",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T12:40:33.598Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796128773963",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T12:40:33.598Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796128782430",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T12:40:33.598Z"
     }
   ],
-  "updatedAt": "2026-12-01T12:38:05.302Z"
+  "updatedAt": "2026-12-01T12:40:33.598Z"
 }
