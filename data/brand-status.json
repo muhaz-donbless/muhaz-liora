@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "efc03ccd-4578-4bfc-b787-8d41fd98f891",
+      "brandId": "union-bank",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/0NNNjj9M/IMG-9244.jpg",
+      "caption": "",
+      "active": true,
+      "createdAt": "2026-12-01T06:08:12.422Z"
+    },
+    {
       "id": "4c250b4e-7799-47e4-bb39-15b839c8982e",
       "brandId": "sterling-bank",
       "mediaType": "image",
