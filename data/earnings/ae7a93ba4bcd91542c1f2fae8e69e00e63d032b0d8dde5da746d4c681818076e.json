@@ -1,0 +1,52 @@
+{
+  "email": "ritaomoyibo38@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 16250,
+    "video": 0,
+    "total": 16250
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-2:1796124662638",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T11:33:46.239Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796124676639",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T11:33:46.239Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796124690646",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T11:33:46.239Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796124702053",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T11:33:46.239Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796124710291",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T11:33:46.239Z"
+    }
+  ],
+  "updatedAt": "2026-12-01T11:33:46.239Z"
+}
