@@ -1,0 +1,20 @@
+{
+  "email": "kingsleydaniella57@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 6893.82,
+    "total": 6893.82
+  },
+  "transactions": [
+    {
+      "id": "opay:80285525-9cb3-4e2b-a5f5-9422eb3a7233",
+      "type": "video",
+      "amount": 6893.82,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T06:16:27.604Z"
+    }
+  ],
+  "updatedAt": "2026-12-01T06:16:27.605Z"
+}
