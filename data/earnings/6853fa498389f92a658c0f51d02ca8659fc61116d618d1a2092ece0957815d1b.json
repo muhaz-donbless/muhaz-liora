@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 27250,
-    "video": 40711.62,
-    "total": 67961.62
+    "video": 81489.55,
+    "total": 108739.55
   },
   "transactions": [
     {
@@ -134,7 +134,47 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-01T13:39:57.280Z"
+    },
+    {
+      "id": "zenith-bank:29e4e65c-ce44-40d2-9d2c-edd14d26866e",
+      "type": "video",
+      "amount": 6749.38,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T13:52:50.491Z"
+    },
+    {
+      "id": "firstbank:2f78dfdf-bc63-4e44-90c8-1894f28e1bc0",
+      "type": "video",
+      "amount": 9532.19,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T13:52:50.491Z"
+    },
+    {
+      "id": "uba:b1e25968-f275-4155-97de-c84737b66f70",
+      "type": "video",
+      "amount": 9505.3,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T13:52:50.491Z"
+    },
+    {
+      "id": "fidelity-bank:200a9218-18c2-40b6-a382-c5675262bf27",
+      "type": "video",
+      "amount": 6633.4,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T13:52:50.491Z"
+    },
+    {
+      "id": "fcmb:5ce5e7d9-4f0a-48c1-bf7d-2f3ff039cea3",
+      "type": "video",
+      "amount": 8357.66,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T13:52:50.491Z"
     }
   ],
-  "updatedAt": "2026-12-01T13:39:57.280Z"
+  "updatedAt": "2026-12-01T13:52:50.491Z"
 }
