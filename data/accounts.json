@@ -298,5 +298,15 @@
     "passwordHash": "f71fc994f692bbad6739f60e3a9357bb07dcfa1279d91fd44e1774dc716dce90a664a8a3dfcb5ce4afffbfc641d3123372c0cede9664c9fb9bafb7fbfc7561bb",
     "profileImage": "",
     "createdAt": "2026-12-01T05:08:54.602Z"
+  },
+  "temidayomichealtemidire@gmail.com": {
+    "fullName": "Showunmi Temidayo",
+    "email": "temidayomichealtemidire@gmail.com",
+    "country": "NG",
+    "phone": "07083048302",
+    "passwordSalt": "778c0f424cc7f49b9d9ae312c96e8dec",
+    "passwordHash": "ed1162859af67fc959d7049463cbb960972d35e684238aa8b93ef859724fedc7096d428d14fd70a160ed1fba07363072aa85f7e41deaeaffb16554a57133e081",
+    "profileImage": "",
+    "createdAt": "2026-12-01T05:33:42.647Z"
   }
 }
