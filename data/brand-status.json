@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "4c250b4e-7799-47e4-bb39-15b839c8982e",
+      "brandId": "sterling-bank",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/MpSM6zc3/IMG-9243.jpg",
+      "caption": "",
+      "active": true,
+      "createdAt": "2026-12-01T06:05:12.843Z"
+    },
+    {
       "id": "5ce5e7d9-4f0a-48c1-bf7d-2f3ff039cea3",
       "brandId": "fcmb",
       "mediaType": "image",
