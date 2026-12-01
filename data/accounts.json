@@ -358,5 +358,15 @@
     "passwordHash": "717cce6b178fd9fc6799afcb2487fb9e3672b745a7472958e00dbb61b4a58e61faeca3030dc00938b7f48560a131f27762da6d08339ab856296edfad3b85f79b",
     "profileImage": "",
     "createdAt": "2026-12-01T09:23:54.317Z"
+  },
+  "lhechi859@gmail.com": {
+    "fullName": "ihechi isreal",
+    "email": "lhechi859@gmail.com",
+    "country": "NG",
+    "phone": "08036492244",
+    "passwordSalt": "ec4cfb36bba15d2793074303472bfeff",
+    "passwordHash": "022c12ddf4c72ce3c1612d33532d295022936dbc51b3975d7e32b86a10cc9ff5fe0b8c8d3856a2d3a8bd2988dba2cd4006064e8a51e0e2679366118f785def35",
+    "profileImage": "",
+    "createdAt": "2026-12-01T10:35:35.417Z"
   }
 }
