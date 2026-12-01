@@ -308,5 +308,15 @@
     "passwordHash": "ed1162859af67fc959d7049463cbb960972d35e684238aa8b93ef859724fedc7096d428d14fd70a160ed1fba07363072aa85f7e41deaeaffb16554a57133e081",
     "profileImage": "",
     "createdAt": "2026-12-01T05:33:42.647Z"
+  },
+  "kingsleydaniella57@gmail.com": {
+    "fullName": "Peculiar favour",
+    "email": "kingsleydaniella57@gmail.com",
+    "country": "NG",
+    "phone": "08125019825",
+    "passwordSalt": "b01cc44d970cc432df25dea5d9056757",
+    "passwordHash": "93106fedf1d35378a76a9d67053f6fbf01a12c05c6fdd8440b34fb1123515e92976deb66c31c929eaea3b8a6c695469510bb1a60c56ab5caf6648772c563f415",
+    "profileImage": "",
+    "createdAt": "2026-12-01T06:14:49.366Z"
   }
 }
