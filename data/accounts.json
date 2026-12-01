@@ -398,5 +398,15 @@
     "passwordHash": "951f7c85f10f41f70e8d57310dfc9909210a3963eb2e74fdd0d66222cdf2bada190201b4beb0d9b24d27112eafe1ebd31cfdb0423fbf5f4e27bb118a300ea68c",
     "profileImage": "",
     "createdAt": "2026-12-01T12:20:49.081Z"
+  },
+  "idowuasiwaju773@gmail.com": {
+    "fullName": "Afolabi Ayomide",
+    "email": "idowuasiwaju773@gmail.com",
+    "country": "NG",
+    "phone": "08061367442",
+    "passwordSalt": "c6f1d94d371dd6878872560668a4521f",
+    "passwordHash": "dbc8caf5559edeae678f802db242faa4e8e20d06396aaff7f6467dee4a040111a85255de75e8f12782f46de2e158c6ebb44b036a3f76fb12a378972593f79097",
+    "profileImage": "",
+    "createdAt": "2026-12-01T13:23:40.254Z"
   }
 }
