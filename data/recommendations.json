@@ -70,5 +70,23 @@
     ],
     "reward": 3250,
     "updatedAt": "2026-12-01T06:35:54.840Z"
+  },
+  "creator-5": {
+    "creatorId": "creator-5",
+    "creatorName": "Luta Editz",
+    "products": [
+      {
+        "name": "HISENSE FRIDGE",
+        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-5-acc4af96-214d-465e-a96e-8e26b764f30d-product-1.jpg",
+        "imagePath": "uploads/recommendations/creator-5-acc4af96-214d-465e-a96e-8e26b764f30d-product-1.jpg"
+      },
+      {
+        "name": "HISENSE FREEZER",
+        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-5-acc4af96-214d-465e-a96e-8e26b764f30d-product-2.jpg",
+        "imagePath": "uploads/recommendations/creator-5-acc4af96-214d-465e-a96e-8e26b764f30d-product-2.jpg"
+      }
+    ],
+    "reward": 3250,
+    "updatedAt": "2026-12-01T06:36:28.645Z"
   }
 }
