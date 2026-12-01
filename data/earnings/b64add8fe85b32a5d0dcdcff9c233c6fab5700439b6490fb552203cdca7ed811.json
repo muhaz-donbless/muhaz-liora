@@ -1,0 +1,84 @@
+{
+  "email": "sunomunkehinde@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 8800,
+    "video": 34527.83,
+    "total": 43327.83
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-2:1796071547077",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T12:17:16.514Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796071574290",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T12:17:16.514Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796071608706",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T12:17:16.514Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796071634387",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T12:17:16.514Z"
+    },
+    {
+      "id": "opay:80285525-9cb3-4e2b-a5f5-9422eb3a7233",
+      "type": "video",
+      "amount": 8176.02,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T12:17:16.514Z"
+    },
+    {
+      "id": "moniepoint:b89229a0-a621-4c11-96fb-4eaa541ea2a7",
+      "type": "video",
+      "amount": 5939.89,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T12:17:16.514Z"
+    },
+    {
+      "id": "sun-king:daa59253-5b60-4839-8c81-71bcc065c103",
+      "type": "video",
+      "amount": 7758.92,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T12:17:16.514Z"
+    },
+    {
+      "id": "indomie:430c3fdc-8423-45e7-8255-8743e38a810d",
+      "type": "video",
+      "amount": 4969.09,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T12:17:16.514Z"
+    },
+    {
+      "id": "dangote:a67c9cf8-68fe-4071-ba02-4b287387fcca",
+      "type": "video",
+      "amount": 7683.91,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T12:17:16.514Z"
+    }
+  ],
+  "updatedAt": "2026-12-01T12:17:16.514Z"
+}
