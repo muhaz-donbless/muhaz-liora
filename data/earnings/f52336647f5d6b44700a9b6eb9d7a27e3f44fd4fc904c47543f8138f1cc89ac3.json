@@ -2,9 +2,9 @@
   "email": "adetina038@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 11000,
+    "leisure": 13200,
     "video": 44317.950000000004,
-    "total": 55317.95
+    "total": 57517.95
   },
   "transactions": [
     {
@@ -94,7 +94,15 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-11-30T20:53:57.008Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796102468272",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T05:22:03.032Z"
     }
   ],
-  "updatedAt": "2026-11-30T20:53:57.008Z"
+  "updatedAt": "2026-12-01T05:22:03.032Z"
 }
