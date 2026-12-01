@@ -1,0 +1,52 @@
+{
+  "email": "bellastitches520@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 11000,
+    "video": 0,
+    "total": 11000
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796101875456",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T05:13:10.452Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796101893906",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T05:13:10.452Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796101915000",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T05:13:10.452Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796101930147",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T05:13:10.452Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796101943706",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T05:13:10.452Z"
+    }
+  ],
+  "updatedAt": "2026-12-01T05:13:10.452Z"
+}
