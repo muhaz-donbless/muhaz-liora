@@ -2,9 +2,9 @@
   "email": "muhammadolayiwola07@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 16250,
-    "video": 45346.39,
-    "total": 61596.39
+    "leisure": 32500,
+    "video": 57488.03,
+    "total": 89988.03
   },
   "transactions": [
     {
@@ -94,7 +94,63 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-01T08:22:50.728Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796199725285",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T08:31:28.883Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796199729038",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T08:31:28.883Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796199732600",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T08:31:28.883Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796199736507",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T08:31:28.883Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796199739557",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T08:31:28.883Z"
+    },
+    {
+      "id": "indomie:430c3fdc-8423-45e7-8255-8743e38a810d",
+      "type": "video",
+      "amount": 6803.9,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T08:31:28.883Z"
+    },
+    {
+      "id": "dangote:a67c9cf8-68fe-4071-ba02-4b287387fcca",
+      "type": "video",
+      "amount": 5337.74,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T08:31:28.883Z"
     }
   ],
-  "updatedAt": "2026-12-01T08:22:50.728Z"
+  "updatedAt": "2026-12-01T08:31:28.883Z"
 }
