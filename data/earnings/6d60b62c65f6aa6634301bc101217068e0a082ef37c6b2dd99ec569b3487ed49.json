@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 16250,
-    "video": 61447.76000000001,
-    "total": 77697.76000000001
+    "video": 68574.83000000002,
+    "total": 84824.83000000002
   },
   "transactions": [
     {
@@ -110,7 +110,15 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-01T23:31:46.827Z"
+    },
+    {
+      "id": "bokku:8dd5d728-661d-4b6a-9bcc-57ea83e950ee",
+      "type": "video",
+      "amount": 7127.07,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T23:32:26.223Z"
     }
   ],
-  "updatedAt": "2026-12-01T23:31:46.827Z"
+  "updatedAt": "2026-12-01T23:32:26.223Z"
 }
