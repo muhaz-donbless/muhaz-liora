@@ -52,5 +52,23 @@
     ],
     "reward": 3250,
     "updatedAt": "2026-12-01T06:35:07.232Z"
+  },
+  "creator-4": {
+    "creatorId": "creator-4",
+    "creatorName": "Smart BM",
+    "products": [
+      {
+        "name": "SUN KING STANDING FAN",
+        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-4-84f19544-2588-4555-9eda-649d28f88392-product-1.jpg",
+        "imagePath": "uploads/recommendations/creator-4-84f19544-2588-4555-9eda-649d28f88392-product-1.jpg"
+      },
+      {
+        "name": "SUN KING SOLAR TABLE FAN",
+        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-4-84f19544-2588-4555-9eda-649d28f88392-product-2.jpg",
+        "imagePath": "uploads/recommendations/creator-4-84f19544-2588-4555-9eda-649d28f88392-product-2.jpg"
+      }
+    ],
+    "reward": 3250,
+    "updatedAt": "2026-12-01T06:35:54.840Z"
   }
 }
