@@ -348,5 +348,15 @@
     "passwordHash": "3866748f89b6481eaa8f43b511e1d2b1242718617412cf5e29f7eccc41eb8263158e5ad91aa391fc4edcec95cb9f433a3835027424b05384190b55075bdc75f0",
     "profileImage": "",
     "createdAt": "2026-12-01T08:20:17.960Z"
+  },
+  "keifertom116@gmail.com": {
+    "fullName": "BHIG IB",
+    "email": "keifertom116@gmail.com",
+    "country": "NG",
+    "phone": "08152187315",
+    "passwordSalt": "e60df0903202173726d92e2e3e9480a6",
+    "passwordHash": "717cce6b178fd9fc6799afcb2487fb9e3672b745a7472958e00dbb61b4a58e61faeca3030dc00938b7f48560a131f27762da6d08339ab856296edfad3b85f79b",
+    "profileImage": "",
+    "createdAt": "2026-12-01T09:23:54.317Z"
   }
 }
