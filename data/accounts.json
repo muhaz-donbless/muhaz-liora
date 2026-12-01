@@ -288,5 +288,15 @@
     "passwordHash": "4c132bd74f2bc59ec47b9c8aa2a06f2785bacc0c1d561fed3f1f5b33b255137f9affee5efc7bfcc49f608a3b70f66501435eeebb208f866e63ee4a73326aedda",
     "profileImage": "",
     "createdAt": "2026-11-30T22:47:29.959Z"
+  },
+  "bellastitches520@gmail.com": {
+    "fullName": "David Stella",
+    "email": "bellastitches520@gmail.com",
+    "country": "NG",
+    "phone": "07040301995",
+    "passwordSalt": "59a80acf55d87d312ed3de7a66c6dd9e",
+    "passwordHash": "f71fc994f692bbad6739f60e3a9357bb07dcfa1279d91fd44e1774dc716dce90a664a8a3dfcb5ce4afffbfc641d3123372c0cede9664c9fb9bafb7fbfc7561bb",
+    "profileImage": "",
+    "createdAt": "2026-12-01T05:08:54.602Z"
   }
 }
