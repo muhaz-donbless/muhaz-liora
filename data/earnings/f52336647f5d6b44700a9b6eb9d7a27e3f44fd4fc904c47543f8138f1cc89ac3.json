@@ -2,9 +2,9 @@
   "email": "adetina038@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 13200,
+    "leisure": 22000,
     "video": 44317.950000000004,
-    "total": 57517.95
+    "total": 66317.95
   },
   "transactions": [
     {
@@ -102,7 +102,39 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-01T05:22:03.032Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796105246327",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T06:08:52.720Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796105252328",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T06:08:52.720Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796105257269",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T06:08:52.720Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796105264512",
+      "type": "leisure",
+      "amount": 2200,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T06:08:52.720Z"
     }
   ],
-  "updatedAt": "2026-12-01T05:22:03.032Z"
+  "updatedAt": "2026-12-01T06:08:52.720Z"
 }
