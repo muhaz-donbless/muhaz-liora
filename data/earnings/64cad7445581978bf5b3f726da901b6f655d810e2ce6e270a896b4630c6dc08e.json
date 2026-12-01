@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 11000,
-    "video": 0,
-    "total": 11000
+    "video": 8776.41,
+    "total": 19776.41
   },
   "transactions": [
     {
@@ -46,7 +46,15 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-01T05:13:10.452Z"
+    },
+    {
+      "id": "chowdeck:2f66ca1d-ddc1-43a4-b0aa-c6506d9f09ac",
+      "type": "video",
+      "amount": 8776.41,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T05:18:12.256Z"
     }
   ],
-  "updatedAt": "2026-12-01T05:13:10.452Z"
+  "updatedAt": "2026-12-01T05:18:12.256Z"
 }
