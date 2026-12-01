@@ -1,0 +1,20 @@
+{
+  "email": "maimunatmahmud10@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 7812.12,
+    "total": 7812.12
+  },
+  "transactions": [
+    {
+      "id": "opay:80285525-9cb3-4e2b-a5f5-9422eb3a7233",
+      "type": "video",
+      "amount": 7812.12,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T07:59:04.026Z"
+    }
+  ],
+  "updatedAt": "2026-12-01T07:59:04.026Z"
+}
