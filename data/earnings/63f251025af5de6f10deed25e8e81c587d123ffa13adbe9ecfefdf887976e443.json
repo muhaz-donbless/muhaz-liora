@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 16250,
-    "video": 0,
-    "total": 16250
+    "video": 12784.16,
+    "total": 29034.160000000003
   },
   "transactions": [
     {
@@ -46,7 +46,23 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-01T13:24:55.477Z"
+    },
+    {
+      "id": "opay:80285525-9cb3-4e2b-a5f5-9422eb3a7233",
+      "type": "video",
+      "amount": 7021.06,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T13:27:57.577Z"
+    },
+    {
+      "id": "sun-king:daa59253-5b60-4839-8c81-71bcc065c103",
+      "type": "video",
+      "amount": 5763.1,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T13:27:57.577Z"
     }
   ],
-  "updatedAt": "2026-12-01T13:24:55.477Z"
+  "updatedAt": "2026-12-01T13:27:57.577Z"
 }
