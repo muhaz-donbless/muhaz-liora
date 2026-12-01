@@ -388,5 +388,15 @@
     "passwordHash": "4cded0b6a251e2cb1a8088c942f3ef5250e89cee192020aea46ef196de07ba1735e56701c1f152c8154aca28de29cd26782a77f0e3940dc94c327107a3ef7f03",
     "profileImage": "",
     "createdAt": "2026-12-01T11:22:44.976Z"
+  },
+  "nathanaelabundant4@gmail.com": {
+    "fullName": "Nathanael Abundant",
+    "email": "nathanaelabundant4@gmail.com",
+    "country": "NG",
+    "phone": "09130799758",
+    "passwordSalt": "13445fffbe8b158e3b13cc1394ab007e",
+    "passwordHash": "951f7c85f10f41f70e8d57310dfc9909210a3963eb2e74fdd0d66222cdf2bada190201b4beb0d9b24d27112eafe1ebd31cfdb0423fbf5f4e27bb118a300ea68c",
+    "profileImage": "",
+    "createdAt": "2026-12-01T12:20:49.081Z"
   }
 }
