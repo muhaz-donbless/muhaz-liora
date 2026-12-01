@@ -318,5 +318,15 @@
     "passwordHash": "93106fedf1d35378a76a9d67053f6fbf01a12c05c6fdd8440b34fb1123515e92976deb66c31c929eaea3b8a6c695469510bb1a60c56ab5caf6648772c563f415",
     "profileImage": "",
     "createdAt": "2026-12-01T06:14:49.366Z"
+  },
+  "abdullahiabdullahihussaini371@gmail.com": {
+    "fullName": "Abdullahi Abdullahihussaini",
+    "email": "abdullahiabdullahihussaini371@gmail.com",
+    "country": "NG",
+    "phone": "23481392116",
+    "passwordSalt": "4916e40f08f119fcc48460fb29a5bf0e",
+    "passwordHash": "4404d37d8982181c6672bb13d1385dd44a7971b74312769eb6a29640d1f8beb4edcaab7bda116a3dedfd4f17ede7ed4f36b016b876c21a8c6a5d99af77149215",
+    "profileImage": "",
+    "createdAt": "2026-12-01T07:50:54.846Z"
   }
 }
