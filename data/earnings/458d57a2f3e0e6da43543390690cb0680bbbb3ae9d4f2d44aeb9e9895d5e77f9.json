@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 16250,
-    "video": 7812.12,
-    "total": 24062.12
+    "video": 49148.28999999999,
+    "total": 65398.28999999999
   },
   "transactions": [
     {
@@ -54,7 +54,47 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-01T08:02:08.501Z"
+    },
+    {
+      "id": "dangote:a67c9cf8-68fe-4071-ba02-4b287387fcca",
+      "type": "video",
+      "amount": 9160.88,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T08:03:35.722Z"
+    },
+    {
+      "id": "access-bank:0baf7708-eb5b-45da-9284-ef750b65b42d",
+      "type": "video",
+      "amount": 9271.73,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T08:03:35.722Z"
+    },
+    {
+      "id": "indomie:430c3fdc-8423-45e7-8255-8743e38a810d",
+      "type": "video",
+      "amount": 5108.16,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T08:03:35.722Z"
+    },
+    {
+      "id": "moniepoint:b89229a0-a621-4c11-96fb-4eaa541ea2a7",
+      "type": "video",
+      "amount": 7951.13,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T08:03:35.722Z"
+    },
+    {
+      "id": "firstbank:2f78dfdf-bc63-4e44-90c8-1894f28e1bc0",
+      "type": "video",
+      "amount": 9844.27,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T08:03:35.722Z"
     }
   ],
-  "updatedAt": "2026-12-01T08:02:08.501Z"
+  "updatedAt": "2026-12-01T08:03:35.722Z"
 }
