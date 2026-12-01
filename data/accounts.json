@@ -378,5 +378,15 @@
     "passwordHash": "faeedd23d2832b103b126468e33ce7ede4345ab7332b162129cae97114dcf911638b5bef959d0ca70fe88efd7f9fcee27cface58aab15b9f4b4c9bd1d366cf1f",
     "profileImage": "",
     "createdAt": "2026-12-01T10:51:43.839Z"
+  },
+  "ritaomoyibo38@gmail.com": {
+    "fullName": "Rita omoyibo",
+    "email": "ritaomoyibo38@gmail.com",
+    "country": "NG",
+    "phone": "08114416120",
+    "passwordSalt": "b93de0a7dea32a79e21d5fcf445f3fd0",
+    "passwordHash": "4cded0b6a251e2cb1a8088c942f3ef5250e89cee192020aea46ef196de07ba1735e56701c1f152c8154aca28de29cd26782a77f0e3940dc94c327107a3ef7f03",
+    "profileImage": "",
+    "createdAt": "2026-12-01T11:22:44.976Z"
   }
 }
