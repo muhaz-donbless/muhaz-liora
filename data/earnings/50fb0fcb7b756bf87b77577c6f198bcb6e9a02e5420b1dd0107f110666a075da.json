@@ -1,0 +1,36 @@
+{
+  "email": "lhechi859@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 9750,
+    "video": 0,
+    "total": 9750
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-4:1796141066048",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T16:06:14.715Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796141092538",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T16:06:14.715Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796141108248",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-01T16:06:14.716Z"
+    }
+  ],
+  "updatedAt": "2026-12-01T16:06:14.716Z"
+}
