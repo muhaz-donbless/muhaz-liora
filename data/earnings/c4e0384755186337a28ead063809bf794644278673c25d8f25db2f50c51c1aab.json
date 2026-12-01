@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 16250,
-    "video": 0,
-    "total": 16250
+    "video": 30751.11,
+    "total": 47001.11
   },
   "transactions": [
     {
@@ -46,7 +46,39 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-01T07:57:23.617Z"
+    },
+    {
+      "id": "sun-king:daa59253-5b60-4839-8c81-71bcc065c103",
+      "type": "video",
+      "amount": 7402.12,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T07:58:46.419Z"
+    },
+    {
+      "id": "okash:9bdd6959-7732-4315-bc4c-518b1fe9023e",
+      "type": "video",
+      "amount": 5530.42,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T07:58:46.419Z"
+    },
+    {
+      "id": "bokku:8dd5d728-661d-4b6a-9bcc-57ea83e950ee",
+      "type": "video",
+      "amount": 8583.71,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T07:58:46.419Z"
+    },
+    {
+      "id": "indomie:430c3fdc-8423-45e7-8255-8743e38a810d",
+      "type": "video",
+      "amount": 9234.86,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-01T07:58:46.419Z"
     }
   ],
-  "updatedAt": "2026-12-01T07:57:23.617Z"
+  "updatedAt": "2026-12-01T07:58:46.419Z"
 }
