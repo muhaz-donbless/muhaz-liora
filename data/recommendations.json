@@ -1,22 +1,4 @@
 {
-  "creator-4": {
-    "creatorId": "creator-4",
-    "creatorName": "Smart BM",
-    "products": [
-      {
-        "name": "SUNKING SOLAR LAMP",
-        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-4-e83788da-2ce3-4e78-a3a0-ac09cd46b136-product-1.jpg",
-        "imagePath": "uploads/recommendations/creator-4-e83788da-2ce3-4e78-a3a0-ac09cd46b136-product-1.jpg"
-      },
-      {
-        "name": "SUNKING TORCHLIGHT",
-        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-4-e83788da-2ce3-4e78-a3a0-ac09cd46b136-product-2.jpg",
-        "imagePath": "uploads/recommendations/creator-4-e83788da-2ce3-4e78-a3a0-ac09cd46b136-product-2.jpg"
-      }
-    ],
-    "reward": 2200,
-    "updatedAt": "2026-11-30T16:50:47.854Z"
-  },
   "creator-5": {
     "creatorId": "creator-5",
     "creatorName": "Luta Editz",
