@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 11000,
-    "video": 85986.63,
-    "total": 96986.63
+    "video": 115265.91,
+    "total": 126265.91
   },
   "transactions": [
     {
@@ -142,7 +142,39 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-01T07:57:05.941Z"
+    },
+    {
+      "id": "uba:b1e25968-f275-4155-97de-c84737b66f70",
+      "type": "video",
+      "amount": 8653.16,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-02T15:51:51.201Z"
+    },
+    {
+      "id": "fidelity-bank:200a9218-18c2-40b6-a382-c5675262bf27",
+      "type": "video",
+      "amount": 8052.22,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-02T15:51:51.201Z"
+    },
+    {
+      "id": "fcmb:5ce5e7d9-4f0a-48c1-bf7d-2f3ff039cea3",
+      "type": "video",
+      "amount": 7470.81,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-02T15:51:51.201Z"
+    },
+    {
+      "id": "sterling-bank:4c250b4e-7799-47e4-bb39-15b839c8982e",
+      "type": "video",
+      "amount": 5103.09,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-02T15:51:51.201Z"
     }
   ],
-  "updatedAt": "2026-12-01T07:57:05.941Z"
+  "updatedAt": "2026-12-02T15:51:51.201Z"
 }
