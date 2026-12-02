@@ -448,5 +448,15 @@
     "passwordHash": "9f57b820a2fc04be3d966f49e80bcd4e93f63fa94d73937590cb65431f384cc70656dac21fff5820691a839e4a0e3642b7effc8a65965041c04fdacc86896650",
     "profileImage": "",
     "createdAt": "2026-12-02T08:35:55.922Z"
+  },
+  "serdeeqtoller@gmail.com": {
+    "fullName": "Abubakar Serdeeq",
+    "email": "serdeeqtoller@gmail.com",
+    "country": "NG",
+    "phone": "09033116605",
+    "passwordSalt": "1bb0ceb0937ecf714c0d592b8e75b69f",
+    "passwordHash": "ba901bc3ed77fe7891a3b5761730dec602fe9674f84d0e908a09bb31a521a2095a336b7a4fb2193e02ed62ec14fd638501dd66677be74c6b16154db29554af63",
+    "profileImage": "",
+    "createdAt": "2026-12-02T09:54:36.281Z"
   }
 }
