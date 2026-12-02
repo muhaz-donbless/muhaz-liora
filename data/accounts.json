@@ -468,5 +468,15 @@
     "passwordHash": "52a439576a0f182c8259a40b14c780c3f4d9aee71ed97866ad1cce796a897c375fb878aa3c95963dc041f64a5ff916ffafabed92750a96090615db3393b8cf25",
     "profileImage": "",
     "createdAt": "2026-12-02T12:45:34.710Z"
+  },
+  "emmyvic248@gmail.com": {
+    "fullName": "Emmanuel Victor",
+    "email": "emmyvic248@gmail.com",
+    "country": "NG",
+    "phone": "09017838913",
+    "passwordSalt": "6c09923a05c99389e9c0964b4b18ad25",
+    "passwordHash": "861eb13577f0e6ef9d154124f565f1ff7b7cb6325babc5beb08be61dd00e7519b66e3d43475e3f19881de3a4db37f67a29691ee656672ae211715f388e5610a2",
+    "profileImage": "",
+    "createdAt": "2026-12-02T15:32:16.060Z"
   }
 }
