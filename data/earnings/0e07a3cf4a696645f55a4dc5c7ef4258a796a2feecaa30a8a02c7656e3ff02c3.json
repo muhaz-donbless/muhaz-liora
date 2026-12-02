@@ -1,0 +1,52 @@
+{
+  "email": "emmyvic248@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 16250,
+    "video": 0,
+    "total": 16250
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796225992941",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T15:41:22.640Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796226004761",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T15:41:22.640Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796226011196",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T15:41:22.640Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796226020182",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T15:41:22.640Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796226030820",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T15:41:22.640Z"
+    }
+  ],
+  "updatedAt": "2026-12-02T15:41:22.640Z"
+}
