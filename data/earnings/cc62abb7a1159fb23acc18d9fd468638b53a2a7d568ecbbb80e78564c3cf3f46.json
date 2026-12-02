@@ -2,9 +2,9 @@
   "email": "mercynwaoha66@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 27250,
-    "video": 88274.34999999999,
-    "total": 115524.34999999999
+    "leisure": 43500,
+    "video": 137453.19999999998,
+    "total": 180953.2
   },
   "transactions": [
     {
@@ -182,7 +182,95 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-01T10:11:09.868Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796238872664",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T19:18:54.708Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796238881733",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T19:18:54.708Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796238889691",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T19:18:54.708Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796238897849",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T19:18:54.708Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796238903628",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T19:18:54.708Z"
+    },
+    {
+      "id": "uba:b1e25968-f275-4155-97de-c84737b66f70",
+      "type": "video",
+      "amount": 9004.69,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-02T19:18:54.708Z"
+    },
+    {
+      "id": "fidelity-bank:200a9218-18c2-40b6-a382-c5675262bf27",
+      "type": "video",
+      "amount": 9781.35,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-02T19:18:54.708Z"
+    },
+    {
+      "id": "fcmb:5ce5e7d9-4f0a-48c1-bf7d-2f3ff039cea3",
+      "type": "video",
+      "amount": 7587.64,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-02T19:18:54.708Z"
+    },
+    {
+      "id": "sterling-bank:4c250b4e-7799-47e4-bb39-15b839c8982e",
+      "type": "video",
+      "amount": 6483.76,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-02T19:18:54.708Z"
+    },
+    {
+      "id": "union-bank:efc03ccd-4578-4bfc-b787-8d41fd98f891",
+      "type": "video",
+      "amount": 9589.04,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-02T19:18:54.708Z"
+    },
+    {
+      "id": "kuda:98221c53-1771-4fb7-b6b4-4ac4dc5e70e5",
+      "type": "video",
+      "amount": 6732.37,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-02T19:18:54.708Z"
     }
   ],
-  "updatedAt": "2026-12-01T10:11:09.868Z"
+  "updatedAt": "2026-12-02T19:18:54.708Z"
 }
