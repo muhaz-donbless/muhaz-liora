@@ -2,9 +2,9 @@
   "email": "beckymichael975@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 16250,
+    "leisure": 32500,
     "video": 68574.83000000002,
-    "total": 84824.83000000002
+    "total": 101074.83000000002
   },
   "transactions": [
     {
@@ -118,7 +118,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-01T23:32:26.223Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796167947105",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T01:02:30.034Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796167955674",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T01:02:30.034Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796167962952",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T01:02:30.034Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796167970553",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T01:02:30.034Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796167976982",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T01:02:30.034Z"
     }
   ],
-  "updatedAt": "2026-12-01T23:32:26.223Z"
+  "updatedAt": "2026-12-02T01:02:30.034Z"
 }
