@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 27250,
-    "video": 52272.56,
-    "total": 79522.56
+    "video": 61302.93,
+    "total": 88552.93
   },
   "transactions": [
     {
@@ -142,7 +142,15 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-02T04:45:57.708Z"
+    },
+    {
+      "id": "dangote:a67c9cf8-68fe-4071-ba02-4b287387fcca",
+      "type": "video",
+      "amount": 9030.37,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-02T04:48:36.951Z"
     }
   ],
-  "updatedAt": "2026-12-02T04:45:57.708Z"
+  "updatedAt": "2026-12-02T04:48:36.951Z"
 }
