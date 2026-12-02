@@ -1,0 +1,20 @@
+{
+  "email": "ihabibu542@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 7348.52,
+    "total": 7348.52
+  },
+  "transactions": [
+    {
+      "id": "uba:b1e25968-f275-4155-97de-c84737b66f70",
+      "type": "video",
+      "amount": 7348.52,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-02T12:54:36.864Z"
+    }
+  ],
+  "updatedAt": "2026-12-02T12:54:36.864Z"
+}
