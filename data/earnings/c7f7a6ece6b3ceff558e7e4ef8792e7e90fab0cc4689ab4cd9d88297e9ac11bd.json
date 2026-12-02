@@ -1,0 +1,52 @@
+{
+  "email": "wadafrancisca79@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 16250,
+    "video": 0,
+    "total": 16250
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1796221939552",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T14:37:01.489Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796221952091",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T14:37:01.489Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796221958322",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T14:37:01.489Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796221965485",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T14:37:01.489Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796221970626",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T14:37:01.489Z"
+    }
+  ],
+  "updatedAt": "2026-12-02T14:37:01.489Z"
+}
