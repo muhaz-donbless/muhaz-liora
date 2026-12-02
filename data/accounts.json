@@ -458,5 +458,15 @@
     "passwordHash": "ba901bc3ed77fe7891a3b5761730dec602fe9674f84d0e908a09bb31a521a2095a336b7a4fb2193e02ed62ec14fd638501dd66677be74c6b16154db29554af63",
     "profileImage": "",
     "createdAt": "2026-12-02T09:54:36.281Z"
+  },
+  "ihabibu542@gmail.com": {
+    "fullName": "Habibu Ibrahim",
+    "email": "ihabibu542@gmail.com",
+    "country": "NG",
+    "phone": "07083586734",
+    "passwordSalt": "1593ce6b3baecf1a578ed525eb8b2cd4",
+    "passwordHash": "52a439576a0f182c8259a40b14c780c3f4d9aee71ed97866ad1cce796a897c375fb878aa3c95963dc041f64a5ff916ffafabed92750a96090615db3393b8cf25",
+    "profileImage": "",
+    "createdAt": "2026-12-02T12:45:34.710Z"
   }
 }
