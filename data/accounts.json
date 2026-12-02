@@ -438,5 +438,15 @@
     "passwordHash": "95bd51db5fef1ee4a050e26928738eb67d7ffcc744a3dde6ee832a7d962bb3ca10157ddb335764c6c18f582f656a617faf4dde788a948b022455990e4f51df70",
     "profileImage": "",
     "createdAt": "2026-12-02T07:20:18.764Z"
+  },
+  "divinehappiness272@gmail.com": {
+    "fullName": "John obiabujunwa Mirabel",
+    "email": "divinehappiness272@gmail.com",
+    "country": "NG",
+    "phone": "80639581394",
+    "passwordSalt": "8f5f9696fa64f84673b0e601ac432a54",
+    "passwordHash": "9f57b820a2fc04be3d966f49e80bcd4e93f63fa94d73937590cb65431f384cc70656dac21fff5820691a839e4a0e3642b7effc8a65965041c04fdacc86896650",
+    "profileImage": "",
+    "createdAt": "2026-12-02T08:35:55.922Z"
   }
 }
