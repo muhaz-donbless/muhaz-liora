@@ -1,0 +1,20 @@
+{
+  "email": "divinehappiness272@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 5477.23,
+    "total": 5477.23
+  },
+  "transactions": [
+    {
+      "id": "firstbank:2f78dfdf-bc63-4e44-90c8-1894f28e1bc0",
+      "type": "video",
+      "amount": 5477.23,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-02T08:38:51.922Z"
+    }
+  ],
+  "updatedAt": "2026-12-02T08:38:51.922Z"
+}
