@@ -2,9 +2,9 @@
   "email": "okorocpeter@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 11000,
+    "leisure": 27250,
     "video": 67120.58,
-    "total": 78120.58
+    "total": 94370.58
   },
   "transactions": [
     {
@@ -118,7 +118,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-01T10:36:54.025Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796183345088",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T03:50:30.814Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796183361338",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T03:50:30.814Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796183371620",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T03:50:30.814Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796183387879",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T03:50:30.814Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796183398511",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T03:50:30.814Z"
     }
   ],
-  "updatedAt": "2026-12-01T10:36:54.025Z"
+  "updatedAt": "2026-12-02T03:50:30.814Z"
 }
