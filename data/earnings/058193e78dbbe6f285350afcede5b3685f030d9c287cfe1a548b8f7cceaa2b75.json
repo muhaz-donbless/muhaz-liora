@@ -1,0 +1,20 @@
+{
+  "email": "shaibum978@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 3250,
+    "video": 0,
+    "total": 3250
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-2:1796196105980",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T07:22:03.308Z"
+    }
+  ],
+  "updatedAt": "2026-12-02T07:22:03.308Z"
+}
