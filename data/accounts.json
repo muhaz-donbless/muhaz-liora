@@ -428,5 +428,15 @@
     "passwordHash": "dbdbe945ca32d2d84a0bdfb14c0da34e918e10545374f34934fa0ee1036195340478fe7fc0a1e15304220417a550d9fe3fcdb068558bfc176dc28a1395500e9c",
     "profileImage": "",
     "createdAt": "2026-12-01T17:07:15.264Z"
+  },
+  "shaibum978@gmail.com": {
+    "fullName": "Shaibu Mohammed",
+    "email": "shaibum978@gmail.com",
+    "country": "NG",
+    "phone": "08052263276",
+    "passwordSalt": "2ad77e16b82043b67f24b933393696c5",
+    "passwordHash": "95bd51db5fef1ee4a050e26928738eb67d7ffcc744a3dde6ee832a7d962bb3ca10157ddb335764c6c18f582f656a617faf4dde788a948b022455990e4f51df70",
+    "profileImage": "",
+    "createdAt": "2026-12-02T07:20:18.764Z"
   }
 }
