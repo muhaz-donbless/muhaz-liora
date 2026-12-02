@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 27250,
-    "video": 69573.47,
-    "total": 96823.47
+    "video": 89049.06999999999,
+    "total": 116299.06999999999
   },
   "transactions": [
     {
@@ -158,7 +158,31 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-02T04:49:02.377Z"
+    },
+    {
+      "id": "access-bank:0baf7708-eb5b-45da-9284-ef750b65b42d",
+      "type": "video",
+      "amount": 4880.3,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-02T04:50:13.970Z"
+    },
+    {
+      "id": "firstbank:2f78dfdf-bc63-4e44-90c8-1894f28e1bc0",
+      "type": "video",
+      "amount": 8456.76,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-02T04:50:13.970Z"
+    },
+    {
+      "id": "zenith-bank:29e4e65c-ce44-40d2-9d2c-edd14d26866e",
+      "type": "video",
+      "amount": 6138.54,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-02T04:50:13.970Z"
     }
   ],
-  "updatedAt": "2026-12-02T04:49:02.377Z"
+  "updatedAt": "2026-12-02T04:50:13.970Z"
 }
