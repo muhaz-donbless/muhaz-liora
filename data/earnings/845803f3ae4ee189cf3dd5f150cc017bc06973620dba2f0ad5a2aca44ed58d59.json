@@ -2,9 +2,9 @@
   "email": "janetawase137@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 17500,
+    "leisure": 27250,
     "video": 44764.369999999995,
-    "total": 62264.37
+    "total": 72014.37
   },
   "transactions": [
     {
@@ -110,7 +110,31 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-02T10:39:29.897Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796207976765",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T11:32:36.249Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796208009862",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T11:32:36.249Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796208043404",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-02T11:32:36.249Z"
     }
   ],
-  "updatedAt": "2026-12-02T10:39:29.897Z"
+  "updatedAt": "2026-12-02T11:32:36.249Z"
 }
