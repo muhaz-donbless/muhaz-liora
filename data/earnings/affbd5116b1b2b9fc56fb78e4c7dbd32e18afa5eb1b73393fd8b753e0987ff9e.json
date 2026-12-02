@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 16250,
-    "video": 5477.23,
-    "total": 21727.23
+    "video": 37457.08,
+    "total": 53707.08
   },
   "transactions": [
     {
@@ -54,7 +54,39 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-02T08:40:40.292Z"
+    },
+    {
+      "id": "moniepoint:b89229a0-a621-4c11-96fb-4eaa541ea2a7",
+      "type": "video",
+      "amount": 8939.93,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-02T08:53:07.206Z"
+    },
+    {
+      "id": "okash:9bdd6959-7732-4315-bc4c-518b1fe9023e",
+      "type": "video",
+      "amount": 6923.69,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-02T08:53:07.206Z"
+    },
+    {
+      "id": "dangote:a67c9cf8-68fe-4071-ba02-4b287387fcca",
+      "type": "video",
+      "amount": 7381.15,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-02T08:53:07.206Z"
+    },
+    {
+      "id": "gtbank:1fc64af4-0485-428b-af1b-4254ee662b4f",
+      "type": "video",
+      "amount": 8735.08,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-02T08:53:07.206Z"
     }
   ],
-  "updatedAt": "2026-12-02T08:40:40.292Z"
+  "updatedAt": "2026-12-02T08:53:07.206Z"
 }
