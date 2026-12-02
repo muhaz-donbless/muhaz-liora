@@ -10,14 +10,16 @@
       "method": "paga",
       "reference": "lp_1796206599098_89371cbe69",
       "provider": "movantra",
-      "status": "pending",
+      "status": "approved",
       "statusTokenHash": "37fd265ee24587cb3d2be21f03013b2032352d79f6194c8c3ca59ad5a4660c68",
       "createdAt": "2026-12-02T10:16:40.065Z",
-      "processedAt": null,
-      "pofPass": null,
-      "pofGeneratedAt": null,
+      "processedAt": "2026-12-02T10:19:01.994Z",
+      "pofPass": "AS11HIDN19WE",
+      "pofGeneratedAt": "2026-12-02T10:19:01.994Z",
       "pofUsed": false,
-      "pofUsedAt": null
+      "pofUsedAt": null,
+      "approvalSource": "movantra_webhook",
+      "movantraWebhookProcessed": true
     },
     {
       "id": "PAY-PAGA-5c5c93a943418e1849b52799",
