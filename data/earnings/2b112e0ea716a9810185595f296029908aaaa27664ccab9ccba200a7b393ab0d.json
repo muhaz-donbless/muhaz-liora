@@ -1,0 +1,60 @@
+{
+  "email": "ukashaharuna663@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 43731,
+    "total": 43731
+  },
+  "transactions": [
+    {
+      "id": "opay:80285525-9cb3-4e2b-a5f5-9422eb3a7233",
+      "type": "video",
+      "amount": 7340.17,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-03T10:55:47.340Z"
+    },
+    {
+      "id": "moniepoint:b89229a0-a621-4c11-96fb-4eaa541ea2a7",
+      "type": "video",
+      "amount": 7624.98,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-03T10:55:47.340Z"
+    },
+    {
+      "id": "fairmoney:0fe53ab8-6b56-4c98-9c72-d1ef2a34f174",
+      "type": "video",
+      "amount": 6173.79,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-03T10:55:47.340Z"
+    },
+    {
+      "id": "bokku:8dd5d728-661d-4b6a-9bcc-57ea83e950ee",
+      "type": "video",
+      "amount": 9457.16,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-03T10:55:47.340Z"
+    },
+    {
+      "id": "firstbank:2f78dfdf-bc63-4e44-90c8-1894f28e1bc0",
+      "type": "video",
+      "amount": 6895.35,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-03T10:55:47.340Z"
+    },
+    {
+      "id": "fcmb:5ce5e7d9-4f0a-48c1-bf7d-2f3ff039cea3",
+      "type": "video",
+      "amount": 6239.55,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-03T10:55:47.340Z"
+    }
+  ],
+  "updatedAt": "2026-12-03T10:55:47.340Z"
+}
