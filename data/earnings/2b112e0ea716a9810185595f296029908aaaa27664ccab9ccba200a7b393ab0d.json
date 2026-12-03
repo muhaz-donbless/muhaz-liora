@@ -2,9 +2,9 @@
   "email": "ukashaharuna663@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 0,
+    "leisure": 3250,
     "video": 43731,
-    "total": 43731
+    "total": 46981
   },
   "transactions": [
     {
@@ -54,7 +54,15 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-03T10:55:47.340Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796295404548",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T11:02:18.082Z"
     }
   ],
-  "updatedAt": "2026-12-03T10:55:47.340Z"
+  "updatedAt": "2026-12-03T11:02:18.082Z"
 }
