@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 22000,
-    "video": 44317.950000000004,
-    "total": 66317.95
+    "video": 60741.420000000006,
+    "total": 82741.42
   },
   "transactions": [
     {
@@ -134,7 +134,23 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-01T06:08:52.720Z"
+    },
+    {
+      "id": "uba:b1e25968-f275-4155-97de-c84737b66f70",
+      "type": "video",
+      "amount": 8588.68,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-03T07:16:20.418Z"
+    },
+    {
+      "id": "indomie:430c3fdc-8423-45e7-8255-8743e38a810d",
+      "type": "video",
+      "amount": 7834.79,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-03T07:16:20.418Z"
     }
   ],
-  "updatedAt": "2026-12-01T06:08:52.720Z"
+  "updatedAt": "2026-12-03T07:16:20.418Z"
 }
