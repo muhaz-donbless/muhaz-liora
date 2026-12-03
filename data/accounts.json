@@ -478,5 +478,15 @@
     "passwordHash": "861eb13577f0e6ef9d154124f565f1ff7b7cb6325babc5beb08be61dd00e7519b66e3d43475e3f19881de3a4db37f67a29691ee656672ae211715f388e5610a2",
     "profileImage": "",
     "createdAt": "2026-12-02T15:32:16.060Z"
+  },
+  "ukashaharuna663@gmail.com": {
+    "fullName": "Ukasha Haruna",
+    "email": "ukashaharuna663@gmail.com",
+    "country": "NG",
+    "phone": "07042899156",
+    "passwordSalt": "d309dda1d3d59cf10626a785cbdb7299",
+    "passwordHash": "269bb2906a2ab1e573ce099abdeb8e5e3cf0fc211014bd1e407da076b4862b77f6094b9f108883fcec92bcd138339f252824f50eea8a967ee4d650a7714633e5",
+    "profileImage": "",
+    "createdAt": "2026-12-03T10:48:53.391Z"
   }
 }
