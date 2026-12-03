@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "74122e6e-9c0f-4aa5-8167-1ca93b3ab438",
+      "brandId": "carbon",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/ry4VYnT7/IMG-9331.jpg",
+      "caption": "Choose Carbon Bank and enjoy seamless Transcations",
+      "active": true,
+      "createdAt": "2026-12-03T09:16:47.553Z"
+    },
+    {
       "id": "98221c53-1771-4fb7-b6b4-4ac4dc5e70e5",
       "brandId": "kuda",
       "mediaType": "image",
