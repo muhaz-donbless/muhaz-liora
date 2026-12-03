@@ -488,5 +488,15 @@
     "passwordHash": "269bb2906a2ab1e573ce099abdeb8e5e3cf0fc211014bd1e407da076b4862b77f6094b9f108883fcec92bcd138339f252824f50eea8a967ee4d650a7714633e5",
     "profileImage": "",
     "createdAt": "2026-12-03T10:48:53.391Z"
+  },
+  "brightmomodu213@gmail.com": {
+    "fullName": "Bright Momodu",
+    "email": "brightmomodu213@gmail.com",
+    "country": "NG",
+    "phone": "80571818019",
+    "passwordSalt": "645bb05085c767625dd871cfff67c17e",
+    "passwordHash": "972b145a948184fa8591c35d3c2381edbf9046653da60b7b72632a030f7182f7f180ad9ce54ad95d7d5b77c45c3f3e89b78cc17479ee7c5b9db8b4384b6f8c07",
+    "profileImage": "",
+    "createdAt": "2026-12-03T13:14:37.970Z"
   }
 }
