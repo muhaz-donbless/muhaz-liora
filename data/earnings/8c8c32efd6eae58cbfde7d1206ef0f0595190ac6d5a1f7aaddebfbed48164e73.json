@@ -2,9 +2,9 @@
   "email": "okorocpeter@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 27250,
+    "leisure": 37000,
     "video": 110037.76000000001,
-    "total": 137287.75999999998
+    "total": 147037.75999999998
   },
   "transactions": [
     {
@@ -206,7 +206,31 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-02T07:30:28.631Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796324653581",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T19:06:14.919Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796324685562",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T19:06:14.919Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796324717580",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T19:06:14.919Z"
     }
   ],
-  "updatedAt": "2026-12-02T07:30:28.631Z"
+  "updatedAt": "2026-12-03T19:06:14.919Z"
 }
