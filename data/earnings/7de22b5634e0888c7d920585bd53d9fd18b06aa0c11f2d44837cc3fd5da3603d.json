@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 59750,
-    "video": 135120.71,
-    "total": 194870.70999999996
+    "video": 177112.95,
+    "total": 236862.94999999998
   },
   "transactions": [
     {
@@ -310,7 +310,55 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-03T07:49:27.143Z"
+    },
+    {
+      "id": "carbon:74122e6e-9c0f-4aa5-8167-1ca93b3ab438",
+      "type": "video",
+      "amount": 7493.79,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-03T12:54:52.061Z"
+    },
+    {
+      "id": "palmpay:e31aae3a-fcd8-4b7c-9fad-5a252e0e1792",
+      "type": "video",
+      "amount": 6999.14,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-03T12:54:52.061Z"
+    },
+    {
+      "id": "fairmoney:0fe53ab8-6b56-4c98-9c72-d1ef2a34f174",
+      "type": "video",
+      "amount": 6657.86,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-03T12:54:52.061Z"
+    },
+    {
+      "id": "paga:699aef4b-c01f-43c9-b31a-b0b41e01900f",
+      "type": "video",
+      "amount": 9583.56,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-03T12:54:52.061Z"
+    },
+    {
+      "id": "interswitch:e9800583-298c-4806-914a-bb03f4bb9732",
+      "type": "video",
+      "amount": 6161.35,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-03T12:54:52.061Z"
+    },
+    {
+      "id": "flutterwave:19b1ee55-f0e0-49e2-9717-a9fb487d44ed",
+      "type": "video",
+      "amount": 5096.54,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-03T12:54:52.061Z"
     }
   ],
-  "updatedAt": "2026-12-03T07:49:27.143Z"
+  "updatedAt": "2026-12-03T12:54:52.061Z"
 }
