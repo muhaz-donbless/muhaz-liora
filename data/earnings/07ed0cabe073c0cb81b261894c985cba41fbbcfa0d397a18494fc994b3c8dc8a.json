@@ -2,9 +2,9 @@
   "email": "goodnessgirl665@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 11000,
-    "video": 41413.52,
-    "total": 52413.52
+    "leisure": 27250,
+    "video": 84129.96,
+    "total": 111379.95999999999
   },
   "transactions": [
     {
@@ -94,7 +94,95 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-01T06:26:13.465Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796280826801",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T08:17:08.869Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796280837699",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T08:17:08.869Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796280844131",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T08:17:08.869Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796280853319",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T08:17:08.869Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796280874759",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T08:17:08.869Z"
+    },
+    {
+      "id": "indomie:430c3fdc-8423-45e7-8255-8743e38a810d",
+      "type": "video",
+      "amount": 5745.12,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-03T08:17:08.869Z"
+    },
+    {
+      "id": "uba:b1e25968-f275-4155-97de-c84737b66f70",
+      "type": "video",
+      "amount": 7134.33,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-03T08:17:08.869Z"
+    },
+    {
+      "id": "firstbank:2f78dfdf-bc63-4e44-90c8-1894f28e1bc0",
+      "type": "video",
+      "amount": 9860.1,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-03T08:17:08.869Z"
+    },
+    {
+      "id": "dangote:a67c9cf8-68fe-4071-ba02-4b287387fcca",
+      "type": "video",
+      "amount": 6127.75,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-03T08:17:08.869Z"
+    },
+    {
+      "id": "access-bank:0baf7708-eb5b-45da-9284-ef750b65b42d",
+      "type": "video",
+      "amount": 7072.53,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-03T08:17:08.869Z"
+    },
+    {
+      "id": "zenith-bank:29e4e65c-ce44-40d2-9d2c-edd14d26866e",
+      "type": "video",
+      "amount": 6776.61,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-03T08:17:08.869Z"
     }
   ],
-  "updatedAt": "2026-12-01T06:26:13.465Z"
+  "updatedAt": "2026-12-03T08:17:08.869Z"
 }
