@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "0fe53ab8-6b56-4c98-9c72-d1ef2a34f174",
+      "brandId": "fairmoney",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/P5p2mwYN/IMG-9333.jpg",
+      "caption": "",
+      "active": true,
+      "createdAt": "2026-12-03T09:20:05.782Z"
+    },
+    {
       "id": "e31aae3a-fcd8-4b7c-9fad-5a252e0e1792",
       "brandId": "palmpay",
       "mediaType": "image",
