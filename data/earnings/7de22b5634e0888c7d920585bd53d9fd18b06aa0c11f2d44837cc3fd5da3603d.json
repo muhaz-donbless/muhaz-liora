@@ -2,9 +2,9 @@
   "email": "richsalebm@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 43500,
+    "leisure": 59750,
     "video": 135120.71,
-    "total": 178620.70999999996
+    "total": 194870.70999999996
   },
   "transactions": [
     {
@@ -270,7 +270,47 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-02T10:16:07.171Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796283965104",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T07:49:27.143Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796283979125",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T07:49:27.143Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796283986376",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T07:49:27.143Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796283995178",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T07:49:27.143Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796284001712",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T07:49:27.143Z"
     }
   ],
-  "updatedAt": "2026-12-02T10:16:07.171Z"
+  "updatedAt": "2026-12-03T07:49:27.143Z"
 }
