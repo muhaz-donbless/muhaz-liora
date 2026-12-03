@@ -2,9 +2,9 @@
   "email": "maimunatmahmud10@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 32500,
+    "leisure": 48750,
     "video": 142128.26,
-    "total": 174628.25999999998
+    "total": 190878.25999999998
   },
   "transactions": [
     {
@@ -230,7 +230,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-03T09:32:20.943Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796290345825",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T09:34:57.805Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796290353785",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T09:34:57.805Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796290358635",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T09:34:57.805Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796290368213",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T09:34:57.805Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796290373769",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T09:34:57.805Z"
     }
   ],
-  "updatedAt": "2026-12-03T09:32:20.943Z"
+  "updatedAt": "2026-12-03T09:34:57.805Z"
 }
