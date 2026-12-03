@@ -2,9 +2,9 @@
   "email": "ukashaharuna663@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 3250,
+    "leisure": 16250,
     "video": 43731,
-    "total": 46981
+    "total": 59981
   },
   "transactions": [
     {
@@ -62,7 +62,39 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-03T11:02:18.082Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796295748477",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T11:06:34.383Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796295762191",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T11:06:34.383Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796295769475",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T11:06:34.383Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796295780130",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T11:06:34.383Z"
     }
   ],
-  "updatedAt": "2026-12-03T11:02:18.082Z"
+  "updatedAt": "2026-12-03T11:06:34.383Z"
 }
