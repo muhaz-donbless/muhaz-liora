@@ -2,9 +2,9 @@
   "email": "divinehappiness272@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 16250,
+    "leisure": 22750,
     "video": 37457.08,
-    "total": 53707.08
+    "total": 60207.08
   },
   "transactions": [
     {
@@ -86,7 +86,23 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-02T08:53:07.206Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796277100146",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T05:52:13.317Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796277109141",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T05:52:13.317Z"
     }
   ],
-  "updatedAt": "2026-12-02T08:53:07.206Z"
+  "updatedAt": "2026-12-03T05:52:13.317Z"
 }
