@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "e9800583-298c-4806-914a-bb03f4bb9732",
+      "brandId": "interswitch",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/QMjKXLXv/IMG-9335.jpg",
+      "caption": "Your most reliable payment gateway",
+      "active": true,
+      "createdAt": "2026-12-03T09:23:32.367Z"
+    },
+    {
       "id": "699aef4b-c01f-43c9-b31a-b0b41e01900f",
       "brandId": "paga",
       "mediaType": "image",
