@@ -2,9 +2,9 @@
   "email": "edekifrank006@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 27250,
+    "leisure": 43500,
     "video": 79456.79000000002,
-    "total": 106706.79000000002
+    "total": 122956.79000000002
   },
   "transactions": [
     {
@@ -174,7 +174,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-01T10:09:41.228Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796305269211",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T13:41:59.547Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796305277321",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T13:41:59.547Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796305283374",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T13:41:59.547Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796305290144",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T13:41:59.547Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796305297530",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T13:41:59.547Z"
     }
   ],
-  "updatedAt": "2026-12-01T10:09:41.228Z"
+  "updatedAt": "2026-12-03T13:41:59.547Z"
 }
