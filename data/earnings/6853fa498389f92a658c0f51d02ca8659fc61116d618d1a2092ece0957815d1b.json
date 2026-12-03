@@ -2,9 +2,9 @@
   "email": "aniegbuc@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 43500,
-    "video": 98188.23,
-    "total": 141688.23
+    "leisure": 46750,
+    "video": 113934.12,
+    "total": 160684.12
   },
   "transactions": [
     {
@@ -238,7 +238,31 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-02T08:53:57.013Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796280234800",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-03T06:45:06.905Z"
+    },
+    {
+      "id": "bokku:8dd5d728-661d-4b6a-9bcc-57ea83e950ee",
+      "type": "video",
+      "amount": 7928.9,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-03T06:45:06.905Z"
+    },
+    {
+      "id": "dangote:a67c9cf8-68fe-4071-ba02-4b287387fcca",
+      "type": "video",
+      "amount": 7816.99,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-03T06:45:06.905Z"
     }
   ],
-  "updatedAt": "2026-12-02T08:53:57.013Z"
+  "updatedAt": "2026-12-03T06:45:06.905Z"
 }
