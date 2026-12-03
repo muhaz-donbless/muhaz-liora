@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "699aef4b-c01f-43c9-b31a-b0b41e01900f",
+      "brandId": "paga",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/1z00HctF/IMG-9334.jpg",
+      "caption": "Download Paga Bank Enjoy unlimited transactions",
+      "active": true,
+      "createdAt": "2026-12-03T09:21:33.065Z"
+    },
+    {
       "id": "0fe53ab8-6b56-4c98-9c72-d1ef2a34f174",
       "brandId": "fairmoney",
       "mediaType": "image",
