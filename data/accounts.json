@@ -498,5 +498,15 @@
     "passwordHash": "972b145a948184fa8591c35d3c2381edbf9046653da60b7b72632a030f7182f7f180ad9ce54ad95d7d5b77c45c3f3e89b78cc17479ee7c5b9db8b4384b6f8c07",
     "profileImage": "",
     "createdAt": "2026-12-03T13:14:37.970Z"
+  },
+  "fahidatbabatunde2@gmail.com": {
+    "fullName": "Babatunde Faidat Adekemi",
+    "email": "fahidatbabatunde2@gmail.com",
+    "country": "NG",
+    "phone": "09050781341",
+    "passwordSalt": "27fce7029d4a58cfa1593bed804f6ac0",
+    "passwordHash": "707e7da2054f3bc0d71506e4fcb6f4b5e0a0894facb7d5b132cd0ee73c1f9aaebfd75f26365d6256bd94d9713655cd81d89a699189ffd0e1d4a6f34ef1264fd1",
+    "profileImage": "",
+    "createdAt": "2026-12-03T18:44:30.672Z"
   }
 }
