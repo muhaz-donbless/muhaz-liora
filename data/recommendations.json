@@ -34,23 +34,5 @@
     ],
     "reward": 3250,
     "updatedAt": "2026-12-01T06:34:21.275Z"
-  },
-  "creator-3": {
-    "creatorId": "creator-3",
-    "creatorName": "Two Glazzes",
-    "products": [
-      {
-        "name": "WHATSAPP",
-        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-3-82d91441-41ac-48f0-81e2-65766c3aed37-product-1.jpg",
-        "imagePath": "uploads/recommendations/creator-3-82d91441-41ac-48f0-81e2-65766c3aed37-product-1.jpg"
-      },
-      {
-        "name": "MESSENGER",
-        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-3-82d91441-41ac-48f0-81e2-65766c3aed37-product-2.jpg",
-        "imagePath": "uploads/recommendations/creator-3-82d91441-41ac-48f0-81e2-65766c3aed37-product-2.jpg"
-      }
-    ],
-    "reward": 3250,
-    "updatedAt": "2026-12-01T06:35:07.232Z"
   }
 }
