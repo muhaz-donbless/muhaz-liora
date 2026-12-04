@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 32500,
-    "video": 88797.07999999999,
-    "total": 121297.08
+    "video": 127920.64999999998,
+    "total": 160420.65
   },
   "transactions": [
     {
@@ -182,7 +182,55 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-04T12:41:48.565Z"
+    },
+    {
+      "id": "opay:80285525-9cb3-4e2b-a5f5-9422eb3a7233",
+      "type": "video",
+      "amount": 5686.16,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-04T12:43:40.276Z"
+    },
+    {
+      "id": "chowdeck:2f66ca1d-ddc1-43a4-b0aa-c6506d9f09ac",
+      "type": "video",
+      "amount": 5916.29,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-04T12:43:40.276Z"
+    },
+    {
+      "id": "indomie:430c3fdc-8423-45e7-8255-8743e38a810d",
+      "type": "video",
+      "amount": 6266.76,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-04T12:43:40.276Z"
+    },
+    {
+      "id": "bokku:8dd5d728-661d-4b6a-9bcc-57ea83e950ee",
+      "type": "video",
+      "amount": 5365.21,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-04T12:43:40.276Z"
+    },
+    {
+      "id": "zenith-bank:29e4e65c-ce44-40d2-9d2c-edd14d26866e",
+      "type": "video",
+      "amount": 8929.53,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-04T12:43:40.276Z"
+    },
+    {
+      "id": "fidelity-bank:200a9218-18c2-40b6-a382-c5675262bf27",
+      "type": "video",
+      "amount": 6959.62,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-04T12:43:40.276Z"
     }
   ],
-  "updatedAt": "2026-12-04T12:41:48.565Z"
+  "updatedAt": "2026-12-04T12:43:40.276Z"
 }
