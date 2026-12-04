@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 16250,
-    "video": 43144.009999999995,
-    "total": 59394.009999999995
+    "video": 84699.04000000001,
+    "total": 100949.04000000001
   },
   "transactions": [
     {
@@ -94,7 +94,55 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-01T14:35:08.072Z"
+    },
+    {
+      "id": "bokku:8dd5d728-661d-4b6a-9bcc-57ea83e950ee",
+      "type": "video",
+      "amount": 4897.04,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-04T10:46:43.768Z"
+    },
+    {
+      "id": "dangote:a67c9cf8-68fe-4071-ba02-4b287387fcca",
+      "type": "video",
+      "amount": 6422.83,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-04T10:46:43.768Z"
+    },
+    {
+      "id": "firstbank:2f78dfdf-bc63-4e44-90c8-1894f28e1bc0",
+      "type": "video",
+      "amount": 9132.44,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-04T10:46:43.768Z"
+    },
+    {
+      "id": "zenith-bank:29e4e65c-ce44-40d2-9d2c-edd14d26866e",
+      "type": "video",
+      "amount": 9757.49,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-04T10:46:43.768Z"
+    },
+    {
+      "id": "uba:b1e25968-f275-4155-97de-c84737b66f70",
+      "type": "video",
+      "amount": 5604.16,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-04T10:46:43.768Z"
+    },
+    {
+      "id": "sterling-bank:4c250b4e-7799-47e4-bb39-15b839c8982e",
+      "type": "video",
+      "amount": 5741.07,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-04T10:46:43.768Z"
     }
   ],
-  "updatedAt": "2026-12-01T14:35:08.072Z"
+  "updatedAt": "2026-12-04T10:46:43.768Z"
 }
