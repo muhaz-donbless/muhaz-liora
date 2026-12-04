@@ -2,9 +2,9 @@
   "email": "tallehassan823@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 48750,
+    "leisure": 65000,
     "video": 8787.07,
-    "total": 57537.07
+    "total": 73787.07
   },
   "transactions": [
     {
@@ -134,7 +134,47 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-03T07:23:57.557Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796365908980",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-04T06:49:20.724Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796365918294",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-04T06:49:20.724Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796365929268",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-04T06:49:20.724Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796365937957",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-04T06:49:20.724Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796365948780",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-04T06:49:20.724Z"
     }
   ],
-  "updatedAt": "2026-12-03T07:23:57.557Z"
+  "updatedAt": "2026-12-04T06:49:20.724Z"
 }
