@@ -2,9 +2,9 @@
   "email": "abdullahiabdullahihussaini371@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 16250,
-    "video": 45527.75,
-    "total": 61777.75
+    "leisure": 32500,
+    "video": 90818.94,
+    "total": 123318.94
   },
   "transactions": [
     {
@@ -94,7 +94,95 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-01T08:03:21.023Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1796333941291",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T19:28:15.800Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1796333957465",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T19:28:15.800Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1796333966226",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T19:28:15.800Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1796333973969",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T19:28:15.800Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1796333983882",
+      "type": "leisure",
+      "amount": 3250,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-05T19:28:15.800Z"
+    },
+    {
+      "id": "firstbank:2f78dfdf-bc63-4e44-90c8-1894f28e1bc0",
+      "type": "video",
+      "amount": 8103.67,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T19:28:15.800Z"
+    },
+    {
+      "id": "access-bank:0baf7708-eb5b-45da-9284-ef750b65b42d",
+      "type": "video",
+      "amount": 5568.67,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T19:28:15.800Z"
+    },
+    {
+      "id": "zenith-bank:29e4e65c-ce44-40d2-9d2c-edd14d26866e",
+      "type": "video",
+      "amount": 7720.11,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T19:28:15.800Z"
+    },
+    {
+      "id": "chowdeck:2f66ca1d-ddc1-43a4-b0aa-c6506d9f09ac",
+      "type": "video",
+      "amount": 7420.06,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T19:28:15.800Z"
+    },
+    {
+      "id": "opay:80285525-9cb3-4e2b-a5f5-9422eb3a7233",
+      "type": "video",
+      "amount": 8808.18,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T19:28:15.800Z"
+    },
+    {
+      "id": "moniepoint:b89229a0-a621-4c11-96fb-4eaa541ea2a7",
+      "type": "video",
+      "amount": 7670.5,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T19:28:15.800Z"
     }
   ],
-  "updatedAt": "2026-12-01T08:03:21.023Z"
+  "updatedAt": "2026-12-05T19:28:15.800Z"
 }
