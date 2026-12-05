@@ -1,0 +1,60 @@
+{
+  "email": "kamze2159@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 50414.19,
+    "total": 50414.19
+  },
+  "transactions": [
+    {
+      "id": "chowdeck:2f66ca1d-ddc1-43a4-b0aa-c6506d9f09ac",
+      "type": "video",
+      "amount": 7137.27,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:26:30.943Z"
+    },
+    {
+      "id": "indomie:430c3fdc-8423-45e7-8255-8743e38a810d",
+      "type": "video",
+      "amount": 8875.1,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:26:30.943Z"
+    },
+    {
+      "id": "okash:9bdd6959-7732-4315-bc4c-518b1fe9023e",
+      "type": "video",
+      "amount": 9640.24,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:26:30.943Z"
+    },
+    {
+      "id": "sun-king:daa59253-5b60-4839-8c81-71bcc065c103",
+      "type": "video",
+      "amount": 7151.53,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:26:30.943Z"
+    },
+    {
+      "id": "moniepoint:b89229a0-a621-4c11-96fb-4eaa541ea2a7",
+      "type": "video",
+      "amount": 9404.5,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:26:30.943Z"
+    },
+    {
+      "id": "opay:80285525-9cb3-4e2b-a5f5-9422eb3a7233",
+      "type": "video",
+      "amount": 8205.55,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-05T21:26:30.943Z"
+    }
+  ],
+  "updatedAt": "2026-12-05T21:26:30.943Z"
+}
