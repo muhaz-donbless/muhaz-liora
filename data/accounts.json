@@ -508,5 +508,15 @@
     "passwordHash": "707e7da2054f3bc0d71506e4fcb6f4b5e0a0894facb7d5b132cd0ee73c1f9aaebfd75f26365d6256bd94d9713655cd81d89a699189ffd0e1d4a6f34ef1264fd1",
     "profileImage": "",
     "createdAt": "2026-12-03T18:44:30.672Z"
+  },
+  "kamze2159@gmail.com": {
+    "fullName": "Elisha Joseph akpanusong",
+    "email": "kamze2159@gmail.com",
+    "country": "NG",
+    "phone": "07070104628",
+    "passwordSalt": "0112a26ab40afe72d64cf35a5610fce9",
+    "passwordHash": "fd488cbed20dcabe654a0971a5fae7cef883f8a4c1ad8de34b4f15f578d4e6e274c7c0824995f6e2436e2651bad00d498ce201c1d0c3d65dc6e45eec92b6c668",
+    "profileImage": "",
+    "createdAt": "2026-12-05T21:20:17.721Z"
   }
 }
