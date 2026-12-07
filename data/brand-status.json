@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "2392a538-aded-4f32-a36b-39fd7fa5bddf",
+      "brandId": "jumia",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/Y2bF6TH5/IMG-9410.jpg",
+      "caption": "Shop Like Never Before 🛒",
+      "active": true,
+      "createdAt": "2026-12-07T05:39:32.862Z"
+    },
+    {
       "id": "0cfeb6ae-0d8f-405d-a13b-a41f0b9c513d",
       "brandId": "jiji",
       "mediaType": "image",
