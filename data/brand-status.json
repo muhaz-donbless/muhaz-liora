@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "0cfeb6ae-0d8f-405d-a13b-a41f0b9c513d",
+      "brandId": "jiji",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/c4LQP0hw/IMG-9409.jpg",
+      "caption": "",
+      "active": true,
+      "createdAt": "2026-12-07T05:37:53.154Z"
+    },
+    {
       "id": "40bdc4ad-9d85-4e10-9c8b-1fc6caa9d1ce",
       "brandId": "remita",
       "mediaType": "image",
