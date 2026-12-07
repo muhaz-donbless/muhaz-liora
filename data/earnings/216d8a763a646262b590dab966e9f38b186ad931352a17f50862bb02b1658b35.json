@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 43500,
-    "video": 30126.15,
-    "total": 73626.15
+    "video": 60067.270000000004,
+    "total": 103567.26999999999
   },
   "transactions": [
     {
@@ -158,7 +158,39 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-07T17:44:39.664Z"
+    },
+    {
+      "id": "fairmoney:0fe53ab8-6b56-4c98-9c72-d1ef2a34f174",
+      "type": "video",
+      "amount": 7927.68,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-07T17:46:05.723Z"
+    },
+    {
+      "id": "slot:7f2f21c6-79e3-4808-8952-0b1904956f98",
+      "type": "video",
+      "amount": 9704.08,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-07T17:46:05.723Z"
+    },
+    {
+      "id": "remita:40bdc4ad-9d85-4e10-9c8b-1fc6caa9d1ce",
+      "type": "video",
+      "amount": 5424.87,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-07T17:46:05.723Z"
+    },
+    {
+      "id": "interswitch:e9800583-298c-4806-914a-bb03f4bb9732",
+      "type": "video",
+      "amount": 6884.49,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-07T17:46:05.723Z"
     }
   ],
-  "updatedAt": "2026-12-07T17:44:39.664Z"
+  "updatedAt": "2026-12-07T17:46:05.723Z"
 }
