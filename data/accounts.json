@@ -518,5 +518,15 @@
     "passwordHash": "fd488cbed20dcabe654a0971a5fae7cef883f8a4c1ad8de34b4f15f578d4e6e274c7c0824995f6e2436e2651bad00d498ce201c1d0c3d65dc6e45eec92b6c668",
     "profileImage": "",
     "createdAt": "2026-12-05T21:20:17.721Z"
+  },
+  "ahmaddahiru6712@gmail.com": {
+    "fullName": "Dahiru Ahmad",
+    "email": "ahmaddahiru6712@gmail.com",
+    "country": "NG",
+    "phone": "08067120324",
+    "passwordSalt": "f9b64dcdb0fa0dcff2d1ce9aa564732e",
+    "passwordHash": "393be1f511de768369e061ad1a189d9ed552c0e4cb37cc6eeac850fd55c7995dcb5905584b0a779088f3ff6230014f90ade43b19a3a617c0350d36ca918394f7",
+    "profileImage": "",
+    "createdAt": "2026-12-07T14:10:23.536Z"
   }
 }
