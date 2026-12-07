@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "40bdc4ad-9d85-4e10-9c8b-1fc6caa9d1ce",
+      "brandId": "remita",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/0Q1Y4SWF/IMG-9408.jpg",
+      "caption": "",
+      "active": true,
+      "createdAt": "2026-12-07T05:36:47.995Z"
+    },
+    {
       "id": "302e7a5e-a5df-4f1c-add9-6281a5c7702c",
       "brandId": "paystack",
       "mediaType": "image",
