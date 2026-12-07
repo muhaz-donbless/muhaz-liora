@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 0,
-    "video": 8801.01,
-    "total": 8801.01
+    "video": 16942.89,
+    "total": 16942.89
   },
   "transactions": [
     {
@@ -14,7 +14,15 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-07T14:13:45.799Z"
+    },
+    {
+      "id": "moniepoint:b89229a0-a621-4c11-96fb-4eaa541ea2a7",
+      "type": "video",
+      "amount": 8141.88,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-07T14:52:08.033Z"
     }
   ],
-  "updatedAt": "2026-12-07T14:13:45.799Z"
+  "updatedAt": "2026-12-07T14:52:08.033Z"
 }
