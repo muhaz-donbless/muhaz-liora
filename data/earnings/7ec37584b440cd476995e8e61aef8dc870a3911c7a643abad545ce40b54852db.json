@@ -1,0 +1,20 @@
+{
+  "email": "ahmaddahiru6712@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 8801.01,
+    "total": 8801.01
+  },
+  "transactions": [
+    {
+      "id": "chowdeck:2f66ca1d-ddc1-43a4-b0aa-c6506d9f09ac",
+      "type": "video",
+      "amount": 8801.01,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-07T14:13:45.799Z"
+    }
+  ],
+  "updatedAt": "2026-12-07T14:13:45.799Z"
+}
