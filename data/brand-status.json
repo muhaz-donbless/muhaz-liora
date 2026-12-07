@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "0f29791f-8d48-4af1-9e19-96043fa5af62",
+      "brandId": "konga",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/25D3RxmY/IMG-9411.webp",
+      "caption": "",
+      "active": true,
+      "createdAt": "2026-12-07T05:41:30.223Z"
+    },
+    {
       "id": "2392a538-aded-4f32-a36b-39fd7fa5bddf",
       "brandId": "jumia",
       "mediaType": "image",
