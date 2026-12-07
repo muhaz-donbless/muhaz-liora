@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "302e7a5e-a5df-4f1c-add9-6281a5c7702c",
+      "brandId": "paystack",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/zDSj9drN/IMG-9407.jpg",
+      "caption": "",
+      "active": true,
+      "createdAt": "2026-12-07T05:35:37.810Z"
+    },
+    {
       "id": "19b1ee55-f0e0-49e2-9717-a9fb487d44ed",
       "brandId": "flutterwave",
       "mediaType": "image",
