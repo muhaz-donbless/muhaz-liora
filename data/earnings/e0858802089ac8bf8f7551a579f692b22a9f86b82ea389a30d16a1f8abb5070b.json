@@ -1,0 +1,60 @@
+{
+  "email": "hadizaaliyunagode31@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 37799.229999999996,
+    "total": 37799.229999999996
+  },
+  "transactions": [
+    {
+      "id": "paystack:302e7a5e-a5df-4f1c-add9-6281a5c7702c",
+      "type": "video",
+      "amount": 8523.47,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-08T11:32:47.237Z"
+    },
+    {
+      "id": "remita:40bdc4ad-9d85-4e10-9c8b-1fc6caa9d1ce",
+      "type": "video",
+      "amount": 5311.45,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-08T11:32:47.237Z"
+    },
+    {
+      "id": "jiji:0cfeb6ae-0d8f-405d-a13b-a41f0b9c513d",
+      "type": "video",
+      "amount": 6012.36,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-08T11:32:47.237Z"
+    },
+    {
+      "id": "jumia:2392a538-aded-4f32-a36b-39fd7fa5bddf",
+      "type": "video",
+      "amount": 5151.8,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-08T11:32:47.237Z"
+    },
+    {
+      "id": "konga:0f29791f-8d48-4af1-9e19-96043fa5af62",
+      "type": "video",
+      "amount": 5748.43,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-08T11:32:47.237Z"
+    },
+    {
+      "id": "slot:7f2f21c6-79e3-4808-8952-0b1904956f98",
+      "type": "video",
+      "amount": 7051.72,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-08T11:32:47.237Z"
+    }
+  ],
+  "updatedAt": "2026-12-08T11:32:47.237Z"
+}
