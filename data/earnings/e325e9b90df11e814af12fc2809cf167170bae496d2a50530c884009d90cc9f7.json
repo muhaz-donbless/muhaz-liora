@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 16250,
-    "video": 92607.57,
-    "total": 108857.57
+    "video": 127165.79000000001,
+    "total": 143415.79
   },
   "transactions": [
     {
@@ -150,7 +150,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-08T20:05:29.390Z"
+    },
+    {
+      "id": "gtbank:1fc64af4-0485-428b-af1b-4254ee662b4f",
+      "type": "video",
+      "amount": 8300.26,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-08T20:06:27.223Z"
+    },
+    {
+      "id": "fcmb:5ce5e7d9-4f0a-48c1-bf7d-2f3ff039cea3",
+      "type": "video",
+      "amount": 5641.05,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-08T20:06:27.223Z"
+    },
+    {
+      "id": "fidelity-bank:200a9218-18c2-40b6-a382-c5675262bf27",
+      "type": "video",
+      "amount": 5083.33,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-08T20:06:27.223Z"
+    },
+    {
+      "id": "union-bank:efc03ccd-4578-4bfc-b787-8d41fd98f891",
+      "type": "video",
+      "amount": 9778.38,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-08T20:06:27.223Z"
+    },
+    {
+      "id": "kuda:98221c53-1771-4fb7-b6b4-4ac4dc5e70e5",
+      "type": "video",
+      "amount": 5755.2,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-08T20:06:27.223Z"
     }
   ],
-  "updatedAt": "2026-12-08T20:05:29.390Z"
+  "updatedAt": "2026-12-08T20:06:27.223Z"
 }
