@@ -1,0 +1,60 @@
+{
+  "email": "vinamzyd@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 50325.100000000006,
+    "total": 50325.100000000006
+  },
+  "transactions": [
+    {
+      "id": "opay:80285525-9cb3-4e2b-a5f5-9422eb3a7233",
+      "type": "video",
+      "amount": 9149.1,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-08T09:06:02.028Z"
+    },
+    {
+      "id": "moniepoint:b89229a0-a621-4c11-96fb-4eaa541ea2a7",
+      "type": "video",
+      "amount": 8356.02,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-08T09:06:02.028Z"
+    },
+    {
+      "id": "okash:9bdd6959-7732-4315-bc4c-518b1fe9023e",
+      "type": "video",
+      "amount": 8700.36,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-08T09:06:02.028Z"
+    },
+    {
+      "id": "indomie:430c3fdc-8423-45e7-8255-8743e38a810d",
+      "type": "video",
+      "amount": 8650.54,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-08T09:06:02.028Z"
+    },
+    {
+      "id": "bokku:8dd5d728-661d-4b6a-9bcc-57ea83e950ee",
+      "type": "video",
+      "amount": 9688.58,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-08T09:06:02.028Z"
+    },
+    {
+      "id": "uba:b1e25968-f275-4155-97de-c84737b66f70",
+      "type": "video",
+      "amount": 5780.5,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-08T09:06:02.028Z"
+    }
+  ],
+  "updatedAt": "2026-12-08T09:06:02.028Z"
+}
