@@ -538,5 +538,15 @@
     "passwordHash": "419b181b8b3234eaf3f103565d15e81d1540b12f8a8d850c3edf85c41627f1b3271e3a61b4f657aadbc9c8737410c0419bf0b4ef203b11eaa66e0ad7206d6d74",
     "profileImage": "",
     "createdAt": "2026-12-08T09:02:43.191Z"
+  },
+  "hadizaaliyunagode31@gmail.com": {
+    "fullName": "Hadiza Aliyu",
+    "email": "hadizaaliyunagode31@gmail.com",
+    "country": "NG",
+    "phone": "08036083353",
+    "passwordSalt": "0d95a1d00e60658ced0c0bbe529e3e7c",
+    "passwordHash": "6698bc20484c4158affb4231ea25d684cab4e879e84bf270fc41b0bd52bdd39df68ef6f8bc33159bbfc2f01ac1a63d7a8f58f23bb18fb48627fb18325be159ac",
+    "profileImage": "",
+    "createdAt": "2026-12-08T09:25:02.972Z"
   }
 }
