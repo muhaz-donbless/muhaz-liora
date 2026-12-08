@@ -528,5 +528,15 @@
     "passwordHash": "393be1f511de768369e061ad1a189d9ed552c0e4cb37cc6eeac850fd55c7995dcb5905584b0a779088f3ff6230014f90ade43b19a3a617c0350d36ca918394f7",
     "profileImage": "",
     "createdAt": "2026-12-07T14:10:23.536Z"
+  },
+  "vinamzyd@gmail.com": {
+    "fullName": "Vinamzy Dragon",
+    "email": "vinamzyd@gmail.com",
+    "country": "NG",
+    "phone": "08116898303",
+    "passwordSalt": "c957d39b3944868707649919fd501175",
+    "passwordHash": "419b181b8b3234eaf3f103565d15e81d1540b12f8a8d850c3edf85c41627f1b3271e3a61b4f657aadbc9c8737410c0419bf0b4ef203b11eaa66e0ad7206d6d74",
+    "profileImage": "",
+    "createdAt": "2026-12-08T09:02:43.191Z"
   }
 }
