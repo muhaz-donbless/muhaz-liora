@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 32500,
-    "video": 127920.64999999998,
-    "total": 160420.65
+    "video": 169939.31,
+    "total": 202439.31
   },
   "transactions": [
     {
@@ -230,7 +230,55 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-04T12:43:40.276Z"
+    },
+    {
+      "id": "interswitch:e9800583-298c-4806-914a-bb03f4bb9732",
+      "type": "video",
+      "amount": 5107.78,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-09T06:20:29.726Z"
+    },
+    {
+      "id": "paga:699aef4b-c01f-43c9-b31a-b0b41e01900f",
+      "type": "video",
+      "amount": 7518.84,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-09T06:20:29.726Z"
+    },
+    {
+      "id": "flutterwave:19b1ee55-f0e0-49e2-9717-a9fb487d44ed",
+      "type": "video",
+      "amount": 6857.44,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-09T06:20:29.726Z"
+    },
+    {
+      "id": "paystack:302e7a5e-a5df-4f1c-add9-6281a5c7702c",
+      "type": "video",
+      "amount": 8999.83,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-09T06:20:29.726Z"
+    },
+    {
+      "id": "remita:40bdc4ad-9d85-4e10-9c8b-1fc6caa9d1ce",
+      "type": "video",
+      "amount": 5970.6,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-09T06:20:29.726Z"
+    },
+    {
+      "id": "jiji:0cfeb6ae-0d8f-405d-a13b-a41f0b9c513d",
+      "type": "video",
+      "amount": 7564.17,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-09T06:20:29.726Z"
     }
   ],
-  "updatedAt": "2026-12-04T12:43:40.276Z"
+  "updatedAt": "2026-12-09T06:20:29.726Z"
 }
