@@ -1,1 +1,20 @@
-{}
+{
+  "creator-1": {
+    "creatorId": "creator-1",
+    "creatorName": "Mr Babs",
+    "products": [
+      {
+        "name": "Golden penny semovita",
+        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-1-e85c452f-083f-457a-8c9f-7f5ae92c7d37-product-1.jpg",
+        "imagePath": "uploads/recommendations/creator-1-e85c452f-083f-457a-8c9f-7f5ae92c7d37-product-1.jpg"
+      },
+      {
+        "name": "Golden penny wheat",
+        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-1-e85c452f-083f-457a-8c9f-7f5ae92c7d37-product-2.jpg",
+        "imagePath": "uploads/recommendations/creator-1-e85c452f-083f-457a-8c9f-7f5ae92c7d37-product-2.jpg"
+      }
+    ],
+    "reward": 2500,
+    "updatedAt": "2026-12-11T09:19:32.755Z"
+  }
+}
