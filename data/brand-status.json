@@ -180,15 +180,6 @@
       "caption": "Banking  on a better future with FirstBank.",
       "active": true,
       "createdAt": "2026-12-01T05:47:26.552Z"
-    },
-    {
-      "id": "0baf7708-eb5b-45da-9284-ef750b65b42d",
-      "brandId": "access-bank",
-      "mediaType": "image",
-      "mediaUrl": "https://i.postimg.cc/Mp1sW85m/IMG-9206.jpg",
-      "caption": "Banking made easier, smarter, and more convenient. Experience more with Access Bank.",
-      "active": true,
-      "createdAt": "2026-11-30T15:31:15.427Z"
     }
   ]
 }
