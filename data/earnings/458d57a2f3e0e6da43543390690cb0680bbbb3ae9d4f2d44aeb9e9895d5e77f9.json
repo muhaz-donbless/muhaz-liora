@@ -2,9 +2,9 @@
   "email": "maimunatmahmud10@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 51250,
+    "leisure": 53750,
     "video": 227024.69000000003,
-    "total": 278274.69
+    "total": 280774.69
   },
   "transactions": [
     {
@@ -374,7 +374,15 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-12T12:12:56.819Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797077592750",
+      "type": "leisure",
+      "amount": 2500,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-12T14:32:36.112Z"
     }
   ],
-  "updatedAt": "2026-12-12T12:12:56.819Z"
+  "updatedAt": "2026-12-12T14:32:36.112Z"
 }
