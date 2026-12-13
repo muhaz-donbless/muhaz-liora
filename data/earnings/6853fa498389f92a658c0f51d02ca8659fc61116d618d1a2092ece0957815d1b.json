@@ -2,9 +2,9 @@
   "email": "aniegbuc@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 62250,
+    "leisure": 64750,
     "video": 215949.15,
-    "total": 278199.15
+    "total": 280699.15
   },
   "transactions": [
     {
@@ -414,7 +414,15 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-12T07:41:53.513Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797144705826",
+      "type": "leisure",
+      "amount": 2500,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-13T18:05:30.013Z"
     }
   ],
-  "updatedAt": "2026-12-12T07:41:53.513Z"
+  "updatedAt": "2026-12-13T18:05:30.014Z"
 }
