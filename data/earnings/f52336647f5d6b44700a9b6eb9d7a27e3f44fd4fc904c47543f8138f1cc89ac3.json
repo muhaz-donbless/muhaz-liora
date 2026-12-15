@@ -2,9 +2,9 @@
   "email": "adetina038@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 22000,
-    "video": 65614.31000000001,
-    "total": 87614.31
+    "leisure": 24500,
+    "video": 93964.56000000001,
+    "total": 118464.56
   },
   "transactions": [
     {
@@ -158,7 +158,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-03T07:19:34.582Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797377025334",
+      "type": "leisure",
+      "amount": 2500,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-15T23:28:36.133Z"
+    },
+    {
+      "id": "paga:699aef4b-c01f-43c9-b31a-b0b41e01900f",
+      "type": "video",
+      "amount": 9781.27,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-15T23:28:36.133Z"
+    },
+    {
+      "id": "remita:40bdc4ad-9d85-4e10-9c8b-1fc6caa9d1ce",
+      "type": "video",
+      "amount": 7156.11,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-15T23:28:36.133Z"
+    },
+    {
+      "id": "fidelity-bank:200a9218-18c2-40b6-a382-c5675262bf27",
+      "type": "video",
+      "amount": 4961.95,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-15T23:28:36.133Z"
+    },
+    {
+      "id": "zenith-bank:29e4e65c-ce44-40d2-9d2c-edd14d26866e",
+      "type": "video",
+      "amount": 6450.92,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-15T23:28:36.133Z"
     }
   ],
-  "updatedAt": "2026-12-03T07:19:34.582Z"
+  "updatedAt": "2026-12-15T23:28:36.133Z"
 }
