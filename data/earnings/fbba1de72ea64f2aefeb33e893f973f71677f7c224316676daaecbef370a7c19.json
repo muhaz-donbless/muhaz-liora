@@ -2,9 +2,9 @@
   "email": "aladeibukunoreoluwa@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 14250,
-    "video": 43992.200000000004,
-    "total": 58242.200000000004
+    "leisure": 28500,
+    "video": 51135.51,
+    "total": 79635.51000000001
   },
   "transactions": [
     {
@@ -94,7 +94,55 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-18T22:09:50.685Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797635347757",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T23:18:59.543Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797635367357",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T23:18:59.543Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797635376731",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T23:18:59.543Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797635391686",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T23:18:59.543Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797635402751",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T23:18:59.543Z"
+    },
+    {
+      "id": "chowdeck:cb6186eb-04e9-4ea0-af4b-a8393094680c",
+      "type": "video",
+      "amount": 7143.31,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T23:18:59.543Z"
     }
   ],
-  "updatedAt": "2026-12-18T22:09:50.685Z"
+  "updatedAt": "2026-12-18T23:18:59.543Z"
 }
