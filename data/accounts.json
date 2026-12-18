@@ -568,5 +568,15 @@
     "passwordHash": "b5c26e1a7616f603c65a0f9a769ea3f96943e7d7109a8da51a2f46c82bdd65c60e8a7eca9c1648a23dab7ee6a1fd12d8223d2d1ffa24f43a8808aec4996d81f3",
     "profileImage": "",
     "createdAt": "2026-12-18T19:41:46.614Z"
+  },
+  "c62395256@gmail.com": {
+    "fullName": "Achadu comfort Okanwanyi",
+    "email": "c62395256@gmail.com",
+    "country": "NG",
+    "phone": "09067892540",
+    "passwordSalt": "d6fa040e1f04fa5b0981cc11a01af7e7",
+    "passwordHash": "c9104d4a6fbe2805544369819efcef80a02792ddea2249e5021247598dfbc7a201176a54bbd5ce5ecc37c2a71de84b9c92ffe829f17ed67dabf8adc9b4bbc7b1",
+    "profileImage": "",
+    "createdAt": "2026-12-18T19:41:50.193Z"
   }
 }
