@@ -1,0 +1,20 @@
+{
+  "email": "joykemeniha@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 2850,
+    "video": 0,
+    "total": 2850
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1797626534325",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:42:59.136Z"
+    }
+  ],
+  "updatedAt": "2026-12-18T20:42:59.136Z"
+}
