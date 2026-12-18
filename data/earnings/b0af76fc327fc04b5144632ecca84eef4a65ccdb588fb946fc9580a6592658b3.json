@@ -1,0 +1,52 @@
+{
+  "email": "chidimmad107@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 14250,
+    "video": 0,
+    "total": 14250
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-2:1797624183146",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:06:00.954Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797624192031",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:06:00.954Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797624198891",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:06:00.954Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797624207210",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:06:00.954Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797624217874",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:06:00.954Z"
+    }
+  ],
+  "updatedAt": "2026-12-18T20:06:00.954Z"
+}
