@@ -918,5 +918,15 @@
     "passwordHash": "e6ef9858a2ae9a6b0410a626c18af3d62ad73d62e711724aee1b1d93a82760795e7767a3c9b29873b0ce2b57782b06dc142cccb76c4a6c264e581cde2b19968c",
     "profileImage": "",
     "createdAt": "2026-12-18T20:15:39.656Z"
+  },
+  "jenniferamarachi246@gmail.com": {
+    "fullName": "Jennifer Amarachi Ngwoke",
+    "email": "jenniferamarachi246@gmail.com",
+    "country": "NG",
+    "phone": "09160569826",
+    "passwordSalt": "2a7df022fe543bff64a37641dd963a1d",
+    "passwordHash": "86d18c252cb5fcecc12d1e566c5a75e690b36a5bbf6310c6a3fb02d9617d198d026d1361e162a5a18f006f9f854a8389592d464fcf1473ecb254ee4289b88731",
+    "profileImage": "",
+    "createdAt": "2026-12-18T20:19:14.251Z"
   }
 }
