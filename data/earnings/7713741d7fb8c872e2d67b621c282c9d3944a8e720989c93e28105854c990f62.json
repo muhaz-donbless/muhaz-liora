@@ -1,0 +1,52 @@
+{
+  "email": "damselhaneezy@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 14250,
+    "video": 0,
+    "total": 14250
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1797624865123",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:15:56.863Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797624884781",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:15:56.863Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797624899720",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:15:56.863Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797624917975",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:15:56.863Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797624931339",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:15:56.863Z"
+    }
+  ],
+  "updatedAt": "2026-12-18T20:15:56.863Z"
+}
