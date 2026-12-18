@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 14250,
-    "video": 0,
-    "total": 14250
+    "video": 48198.81,
+    "total": 62448.81
   },
   "transactions": [
     {
@@ -46,7 +46,55 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-18T20:21:06.824Z"
+    },
+    {
+      "id": "opay:95905c29-9480-4cdf-aabd-3f5a47c208a5",
+      "type": "video",
+      "amount": 9555.9,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:22:44.608Z"
+    },
+    {
+      "id": "dangote:7f6b5c41-374a-4ff2-9c1c-0bc44b5f8a5e",
+      "type": "video",
+      "amount": 5181.91,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:22:44.608Z"
+    },
+    {
+      "id": "indomie:ce3c4706-e39d-4796-9154-c0ef288ad3c7",
+      "type": "video",
+      "amount": 7744.11,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:22:44.608Z"
+    },
+    {
+      "id": "okash:94931301-139f-4523-9909-15064301a169",
+      "type": "video",
+      "amount": 7414.18,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:22:44.608Z"
+    },
+    {
+      "id": "chowdeck:cb6186eb-04e9-4ea0-af4b-a8393094680c",
+      "type": "video",
+      "amount": 8525.63,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:22:44.608Z"
+    },
+    {
+      "id": "moniepoint:1a66c712-cbcc-434b-867f-96537c4adbb1",
+      "type": "video",
+      "amount": 9777.08,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:22:44.608Z"
     }
   ],
-  "updatedAt": "2026-12-18T20:21:06.824Z"
+  "updatedAt": "2026-12-18T20:22:44.608Z"
 }
