@@ -788,5 +788,15 @@
     "passwordHash": "23d3f4dab4fa51972d919cf2bfe048521432761a446021fb0a91705eab356acb8fe522f3fd13348a44712f483565455d728bbca05c741ddf75649d99492353eb",
     "profileImage": "",
     "createdAt": "2026-12-18T19:50:32.672Z"
+  },
+  "akinolacaroline876@gmail.com": {
+    "fullName": "Adelakun Caroline",
+    "email": "akinolacaroline876@gmail.com",
+    "country": "NG",
+    "phone": "07042194293",
+    "passwordSalt": "26de18085be8abb2e8b3332ed7788c73",
+    "passwordHash": "c2267368b176846f14171df73be09f85dc9bb91ca2f1af6b577b67201d70411c6d75a258b487fcd05a9447f48439f82cad8efda4d827adb291473029ea4a030f",
+    "profileImage": "",
+    "createdAt": "2026-12-18T19:50:43.233Z"
   }
 }
