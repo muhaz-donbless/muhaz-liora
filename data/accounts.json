@@ -948,5 +948,15 @@
     "passwordHash": "f30f80f28818c0455ba62bd4aa4c683bf1f96f39f386f3442f728d657b0ddc2e66f1ee4bcc2de93c992d0875bc74b9cbe355f183d3b470253d5cbc21860d099e",
     "profileImage": "",
     "createdAt": "2026-12-18T20:41:40.137Z"
+  },
+  "ogwucheojomaroselyn@gmail.com": {
+    "fullName": "Ojoma roselyn",
+    "email": "ogwucheojomaroselyn@gmail.com",
+    "country": "NG",
+    "phone": "08161706406",
+    "passwordSalt": "f2fffcd54dcb6ca6b8ce29a652807536",
+    "passwordHash": "721e6d7ad5baa65cc88843fa36e0efd9751ef82f92d8ebfacb0218aebffeb5ae0972deef00ca88f65df3a9633b994182801b71a1374a60092f0ff385492a22f2",
+    "profileImage": "",
+    "createdAt": "2026-12-18T20:43:07.570Z"
   }
 }
