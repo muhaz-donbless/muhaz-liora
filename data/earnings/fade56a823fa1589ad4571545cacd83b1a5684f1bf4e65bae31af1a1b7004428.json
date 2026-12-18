@@ -2,9 +2,9 @@
   "email": "joykemeniha@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 2850,
+    "leisure": 14250,
     "video": 0,
-    "total": 2850
+    "total": 14250
   },
   "transactions": [
     {
@@ -14,7 +14,39 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-18T20:42:59.136Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797626637571",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:45:12.009Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797626649473",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:45:12.009Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797626671003",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:45:12.009Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797626683402",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:45:12.009Z"
     }
   ],
-  "updatedAt": "2026-12-18T20:42:59.136Z"
+  "updatedAt": "2026-12-18T20:45:12.009Z"
 }
