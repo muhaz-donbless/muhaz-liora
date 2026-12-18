@@ -1,0 +1,20 @@
+{
+  "email": "omaluv096@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 9662.87,
+    "total": 9662.87
+  },
+  "transactions": [
+    {
+      "id": "chowdeck:cb6186eb-04e9-4ea0-af4b-a8393094680c",
+      "type": "video",
+      "amount": 9662.87,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T21:23:08.396Z"
+    }
+  ],
+  "updatedAt": "2026-12-18T21:23:08.396Z"
+}
