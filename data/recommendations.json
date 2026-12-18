@@ -70,5 +70,23 @@
     ],
     "reward": 2850,
     "updatedAt": "2026-12-18T15:00:31.289Z"
+  },
+  "creator-5": {
+    "creatorId": "creator-5",
+    "creatorName": "Luta Editz",
+    "products": [
+      {
+        "name": "HISENSE SMART TV",
+        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-5-689323c6-580f-46ec-b237-60a3cf9e91b3-product-1.jpg",
+        "imagePath": "uploads/recommendations/creator-5-689323c6-580f-46ec-b237-60a3cf9e91b3-product-1.jpg"
+      },
+      {
+        "name": "HISENSE PROJECTOR TV",
+        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-5-689323c6-580f-46ec-b237-60a3cf9e91b3-product-2.jpg",
+        "imagePath": "uploads/recommendations/creator-5-689323c6-580f-46ec-b237-60a3cf9e91b3-product-2.jpg"
+      }
+    ],
+    "reward": 2850,
+    "updatedAt": "2026-12-18T15:03:28.509Z"
   }
 }
