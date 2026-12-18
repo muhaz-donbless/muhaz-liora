@@ -16,5 +16,23 @@
     ],
     "reward": 2850,
     "updatedAt": "2026-12-18T14:54:28.398Z"
+  },
+  "creator-2": {
+    "creatorId": "creator-2",
+    "creatorName": "Purple Speedy",
+    "products": [
+      {
+        "name": "DANGOTE SUGAR",
+        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-2-dfaed464-744b-4f1f-9022-8ae14a606ce6-product-1.jpg",
+        "imagePath": "uploads/recommendations/creator-2-dfaed464-744b-4f1f-9022-8ae14a606ce6-product-1.jpg"
+      },
+      {
+        "name": "DANGOTE SALT",
+        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-2-dfaed464-744b-4f1f-9022-8ae14a606ce6-product-2.jpg",
+        "imagePath": "uploads/recommendations/creator-2-dfaed464-744b-4f1f-9022-8ae14a606ce6-product-2.jpg"
+      }
+    ],
+    "reward": 2850,
+    "updatedAt": "2026-12-18T14:56:38.267Z"
   }
 }
