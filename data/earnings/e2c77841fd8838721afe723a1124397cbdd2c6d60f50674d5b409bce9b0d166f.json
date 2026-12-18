@@ -2,9 +2,9 @@
   "email": "omowunmigbemisola69@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 14250,
+    "leisure": 28500,
     "video": 30186.68,
-    "total": 44436.68
+    "total": 58686.68
   },
   "transactions": [
     {
@@ -78,7 +78,47 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-18T19:48:39.121Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797638283555",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T23:59:32.243Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797638293790",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T23:59:32.243Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797638299613",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T23:59:32.243Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797638305482",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T23:59:32.243Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797638317131",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T23:59:32.243Z"
     }
   ],
-  "updatedAt": "2026-12-18T19:48:39.121Z"
+  "updatedAt": "2026-12-18T23:59:32.243Z"
 }
