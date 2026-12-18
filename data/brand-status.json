@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "cb6186eb-04e9-4ea0-af4b-a8393094680c",
+      "brandId": "chowdeck",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/QMfG2HcX/IMG-9193.jpg",
+      "caption": "Get your favourite meal at your doorstep in a jiffy 🔥🚚",
+      "active": true,
+      "createdAt": "2026-12-18T15:40:39.679Z"
+    },
+    {
       "id": "95905c29-9480-4cdf-aabd-3f5a47c208a5",
       "brandId": "opay",
       "mediaType": "image",
