@@ -608,5 +608,15 @@
     "passwordHash": "ae7c948f5836db7167b96ff82461652953a1c51432899b1cdb67acc2dbaaabac3a582c260ec1ca1c4b6e7f1b539ce6c877999e5e864e52ff3ba1ae164ae7d789",
     "profileImage": "",
     "createdAt": "2026-12-18T19:42:13.412Z"
+  },
+  "adeyemoraimot0@gmail.com": {
+    "fullName": "Adeyemo Raimot",
+    "email": "adeyemoraimot0@gmail.com",
+    "country": "NG",
+    "phone": "09046762178",
+    "passwordSalt": "580c796723160e7e61b5dae1a6651aea",
+    "passwordHash": "d259173566cecbfc40db3a5d53972619c9eca61d94a68a6189e48e594c28ba0e70944f5e91de08d3e9948978079cc7e9d4f04357e1ae99e6bedc51ae53a4a708",
+    "profileImage": "",
+    "createdAt": "2026-12-18T19:42:35.085Z"
   }
 }
