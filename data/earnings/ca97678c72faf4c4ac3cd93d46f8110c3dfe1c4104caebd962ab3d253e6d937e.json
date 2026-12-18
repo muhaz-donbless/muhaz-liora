@@ -2,9 +2,9 @@
   "email": "chinenyenwablessing73@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 0,
+    "leisure": 2850,
     "video": 4874.89,
-    "total": 4874.89
+    "total": 7724.89
   },
   "transactions": [
     {
@@ -14,7 +14,15 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-18T19:47:57.418Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797626229549",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:38:12.810Z"
     }
   ],
-  "updatedAt": "2026-12-18T19:47:57.418Z"
+  "updatedAt": "2026-12-18T20:38:12.810Z"
 }
