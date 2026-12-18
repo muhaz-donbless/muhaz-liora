@@ -1,1 +1,20 @@
-{}
+{
+  "creator-1": {
+    "creatorId": "creator-1",
+    "creatorName": "Mr Babs",
+    "products": [
+      {
+        "name": "GOLDEN PENNY WHEAT",
+        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-1-176035fb-0e17-4a81-9985-3f7b286492bc-product-1.jpg",
+        "imagePath": "uploads/recommendations/creator-1-176035fb-0e17-4a81-9985-3f7b286492bc-product-1.jpg"
+      },
+      {
+        "name": "GOLDEN PENNY SEMOVITA",
+        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-1-176035fb-0e17-4a81-9985-3f7b286492bc-product-2.jpg",
+        "imagePath": "uploads/recommendations/creator-1-176035fb-0e17-4a81-9985-3f7b286492bc-product-2.jpg"
+      }
+    ],
+    "reward": 2850,
+    "updatedAt": "2026-12-18T14:54:28.398Z"
+  }
+}
