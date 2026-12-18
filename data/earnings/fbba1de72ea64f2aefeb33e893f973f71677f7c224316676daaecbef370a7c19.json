@@ -1,0 +1,52 @@
+{
+  "email": "aladeibukunoreoluwa@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 14250,
+    "video": 0,
+    "total": 14250
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1797630835849",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T21:59:34.007Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797630853614",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T21:59:34.007Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797630865271",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T21:59:34.007Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797630882793",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T21:59:34.007Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797630904932",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T21:59:34.007Z"
+    }
+  ],
+  "updatedAt": "2026-12-18T21:59:34.007Z"
+}
