@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 14250,
-    "video": 0,
-    "total": 14250
+    "video": 46858.31,
+    "total": 61108.310000000005
   },
   "transactions": [
     {
@@ -46,7 +46,55 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-18T20:31:29.534Z"
+    },
+    {
+      "id": "opay:95905c29-9480-4cdf-aabd-3f5a47c208a5",
+      "type": "video",
+      "amount": 4872.07,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T21:01:56.732Z"
+    },
+    {
+      "id": "moniepoint:1a66c712-cbcc-434b-867f-96537c4adbb1",
+      "type": "video",
+      "amount": 6533.3,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T21:01:56.732Z"
+    },
+    {
+      "id": "zenith-bank:29e4e65c-ce44-40d2-9d2c-edd14d26866e",
+      "type": "video",
+      "amount": 9765.52,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T21:01:56.732Z"
+    },
+    {
+      "id": "uba:b1e25968-f275-4155-97de-c84737b66f70",
+      "type": "video",
+      "amount": 8825.05,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T21:01:56.732Z"
+    },
+    {
+      "id": "palmpay:e31aae3a-fcd8-4b7c-9fad-5a252e0e1792",
+      "type": "video",
+      "amount": 9312.08,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T21:01:56.732Z"
+    },
+    {
+      "id": "okash:94931301-139f-4523-9909-15064301a169",
+      "type": "video",
+      "amount": 7550.29,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T21:01:56.732Z"
     }
   ],
-  "updatedAt": "2026-12-18T20:31:29.534Z"
+  "updatedAt": "2026-12-18T21:01:56.732Z"
 }
