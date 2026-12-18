@@ -988,5 +988,15 @@
     "passwordHash": "03ffaef755467d1da65c1e08765e5e7477950e350077bec87ebfc9152e8531ec1eae8fee5d8ae5a6f8a3890947f7020c78239849b7ad2e89e1b0056b9cf610d0",
     "profileImage": "",
     "createdAt": "2026-12-18T20:49:28.790Z"
+  },
+  "leeleebless080@gmail.com": {
+    "fullName": "GOODLUCK BLESSING",
+    "email": "leeleebless080@gmail.com",
+    "country": "NG",
+    "phone": "08071260830",
+    "passwordSalt": "b52d3677117d44637477b1729480793e",
+    "passwordHash": "dd1e5e8a1562c922cb7be15f9e38e02dfe91e1a8f528058a0b3e44317711b4134c79273eef261bea412f25f6cbe48bdebdd4ed725ea484ddcb80a7c344bb7044",
+    "profileImage": "",
+    "createdAt": "2026-12-18T20:55:36.582Z"
   }
 }
