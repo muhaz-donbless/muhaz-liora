@@ -588,5 +588,15 @@
     "passwordHash": "38d500e36bdebdf088d171d5584199fd070adbce7122c45fa5c67fc28cc7adeaeb66306e6f5729c3ce28f34a42259161cab8fbcfdfdd188567810b3665bde5e1",
     "profileImage": "",
     "createdAt": "2026-12-18T19:41:54.302Z"
+  },
+  "olabukolabamidele123@gmail.com": {
+    "fullName": "Olabukola Bamidele",
+    "email": "olabukolabamidele123@gmail.com",
+    "country": "NG",
+    "phone": "07045597280",
+    "passwordSalt": "c1f65d08b6b24792e39f9597c7009401",
+    "passwordHash": "e7fe9b221ed726a181ff5a96394407ad0c6daf415e20b5cc2db040ab93592b4320a47e03ce56ec6fae350635ff5673c58be5c105e4e91a06a68b4993a4cdcd20",
+    "profileImage": "",
+    "createdAt": "2026-12-18T19:41:57.131Z"
   }
 }
