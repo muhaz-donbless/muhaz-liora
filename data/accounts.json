@@ -708,5 +708,15 @@
     "passwordHash": "74dd97892e1a207777b0bd21bebabcad6a051cfcdfd3c60d7fd3f81445f2d3bc44da3c3199d67460cc815c7a794b48e4c8b04da6b218025935393157b2d85e62",
     "profileImage": "",
     "createdAt": "2026-12-18T19:45:11.108Z"
+  },
+  "nnamditochi042@gmail.com": {
+    "fullName": "Tochukwu Udeh",
+    "email": "nnamditochi042@gmail.com",
+    "country": "NG",
+    "phone": "08144103570",
+    "passwordSalt": "91e119cb6d927dde676421d79c6ebc97",
+    "passwordHash": "7663095073c9c31ee6fe629a04d3a911818979e9e111ef6bed9055c3e42a63036fcf5219ec60ef2a467f9c3cd06d6a6e2f82d3ebc3380bcd723df0722938dc94",
+    "profileImage": "",
+    "createdAt": "2026-12-18T19:45:12.874Z"
   }
 }
