@@ -628,5 +628,15 @@
     "passwordHash": "aaf50878b3151cc2486d51d10558d0af2778551e3e675f2b84e9cc0e607eb1f83bd1c0cd79a5c16d4e70d67952305038c7852686cc105695884549f72e51f6a8",
     "profileImage": "",
     "createdAt": "2026-12-18T19:42:39.778Z"
+  },
+  "amarachukwuazubuike261@gmail.com": {
+    "fullName": "Amarachukwu Azubuike",
+    "email": "amarachukwuazubuike261@gmail.com",
+    "country": "NG",
+    "phone": "08137264022",
+    "passwordSalt": "3d4835c618c5895e2e7c69b72870ba7d",
+    "passwordHash": "b3831fcf1e57cedf919668bca2d8f5214f77034409b0a48fcd2f49ed4523ecaef00a04ae3cc2ed2d56ce5e87f379de962727af8dd096e7776d9127d3226cdda6",
+    "profileImage": "",
+    "createdAt": "2026-12-18T19:43:27.638Z"
   }
 }
