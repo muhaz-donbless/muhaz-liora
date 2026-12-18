@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 0,
-    "video": 5862.68,
-    "total": 5862.68
+    "video": 25154.1,
+    "total": 25154.1
   },
   "transactions": [
     {
@@ -14,7 +14,31 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-18T20:07:06.972Z"
+    },
+    {
+      "id": "opay:95905c29-9480-4cdf-aabd-3f5a47c208a5",
+      "type": "video",
+      "amount": 7225.86,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:31:20.732Z"
+    },
+    {
+      "id": "moniepoint:1a66c712-cbcc-434b-867f-96537c4adbb1",
+      "type": "video",
+      "amount": 6104.67,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:31:20.732Z"
+    },
+    {
+      "id": "chowdeck:cb6186eb-04e9-4ea0-af4b-a8393094680c",
+      "type": "video",
+      "amount": 5960.89,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:31:20.732Z"
     }
   ],
-  "updatedAt": "2026-12-18T20:07:06.972Z"
+  "updatedAt": "2026-12-18T20:31:20.732Z"
 }
