@@ -888,5 +888,15 @@
     "passwordHash": "4f7203f21c192e23722a385913ed81351ad3a8a411f307b0ee42b250c3cc8515d8fa845a9a087617b2329627dcac984295d994562beb4e292ff4eb5a7fcbf2b1",
     "profileImage": "",
     "createdAt": "2026-12-18T20:07:17.847Z"
+  },
+  "kesiyejustice660@gmail.com": {
+    "fullName": "Kesiye justice junior",
+    "email": "kesiyejustice660@gmail.com",
+    "country": "NG",
+    "phone": "09037119220",
+    "passwordSalt": "085aa6adc8c850fa07382a79daf26877",
+    "passwordHash": "b84ffbcadae5ae92046c42f829643a7e72ec08a95859d94766462679733464440d006ab7656f4bb23cb3ed79cbc24940917b4826d8e5a9ef87e07ff0bc9b236e",
+    "profileImage": "",
+    "createdAt": "2026-12-18T20:09:40.616Z"
   }
 }
