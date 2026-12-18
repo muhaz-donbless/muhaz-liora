@@ -558,5 +558,15 @@
     "passwordHash": "4d55580934e5532862a01e657b7ec379a45b7a34765c3cebba7bef21399596b7f13cfc02ef38205a452fa4cd71a8b99138f225324447c3ddf0c2094af801dad9",
     "profileImage": "",
     "createdAt": "2026-12-18T14:31:24.503Z"
+  },
+  "damselhaneezy@gmail.com": {
+    "fullName": "Oluwole Hannah funmilayo",
+    "email": "damselhaneezy@gmail.com",
+    "country": "NG",
+    "phone": "08034988681",
+    "passwordSalt": "00bf565dc05c3439a2ff35a880eea835",
+    "passwordHash": "b5c26e1a7616f603c65a0f9a769ea3f96943e7d7109a8da51a2f46c82bdd65c60e8a7eca9c1648a23dab7ee6a1fd12d8223d2d1ffa24f43a8808aec4996d81f3",
+    "profileImage": "",
+    "createdAt": "2026-12-18T19:41:46.614Z"
   }
 }
