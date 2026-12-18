@@ -1,0 +1,20 @@
+{
+  "email": "gracegbemisola622@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 8266.63,
+    "total": 8266.63
+  },
+  "transactions": [
+    {
+      "id": "chowdeck:cb6186eb-04e9-4ea0-af4b-a8393094680c",
+      "type": "video",
+      "amount": 8266.63,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T19:50:00.972Z"
+    }
+  ],
+  "updatedAt": "2026-12-18T19:50:00.972Z"
+}
