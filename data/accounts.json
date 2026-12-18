@@ -1048,5 +1048,15 @@
     "passwordHash": "dce7e9e863e17a9be18ad3f226646b541b3603bdce77f6b07d50da978f3f6b7f7b57b0a8c1e35bcbd28a50e923d0baf8d42709455ee2631df238af5ee4bfbb34",
     "profileImage": "",
     "createdAt": "2026-12-18T21:21:16.647Z"
+  },
+  "anukwuojij@gmail.com": {
+    "fullName": "Anukwuoji Joy",
+    "email": "anukwuojij@gmail.com",
+    "country": "NG",
+    "phone": "08026308384",
+    "passwordSalt": "603e2fb36f15bcb55c8cc07ad7a0fb7a",
+    "passwordHash": "d6dc5fd4b6850932b37882736395478832800d4ff3129ce9e8ae0719f268378fc7772142b1abeedf120fc89ed36fe9f6f1f400b5dcdfbfff24e1bb5818dd9a64",
+    "profileImage": "",
+    "createdAt": "2026-12-18T21:21:36.171Z"
   }
 }
