@@ -838,5 +838,15 @@
     "passwordHash": "f824befd126bf5ea3e707117370037b61b7a11d85ce12ab6e58b827361af223d2cb4e685585c8e9fab3972f4e238fcd0aec9557e3434ff378d2cd9781d5fae86",
     "profileImage": "",
     "createdAt": "2026-12-18T19:54:24.680Z"
+  },
+  "junneymiracle@gmail.com": {
+    "fullName": "Miracle Junney",
+    "email": "junneymiracle@gmail.com",
+    "country": "NG",
+    "phone": "07079466861",
+    "passwordSalt": "6ddfaeb46368d2ab4b255f99adde652c",
+    "passwordHash": "d5dbab3ef2e3862b634e48cab04aadb9ebbce95f9286f516ea5a6ae168aa5067f5529dfa75acb7e3dffce4ec77d5866f6920d9b3f009f065b0b855b06452b1d4",
+    "profileImage": "",
+    "createdAt": "2026-12-18T19:55:03.346Z"
   }
 }
