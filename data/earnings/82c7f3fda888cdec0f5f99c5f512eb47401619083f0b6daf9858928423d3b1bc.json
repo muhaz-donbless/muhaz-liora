@@ -2,9 +2,9 @@
   "email": "jumokeakinjisola@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 14250,
+    "leisure": 17100,
     "video": 29389.65,
-    "total": 43639.65
+    "total": 46489.65
   },
   "transactions": [
     {
@@ -78,7 +78,15 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-18T20:32:36.907Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797630022722",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T21:44:15.655Z"
     }
   ],
-  "updatedAt": "2026-12-18T20:32:36.907Z"
+  "updatedAt": "2026-12-18T21:44:15.655Z"
 }
