@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "ce3c4706-e39d-4796-9154-c0ef288ad3c7",
+      "brandId": "indomie",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/hj0gPpkH/IMG-9702.jpg",
+      "caption": "Tasty and nutritious good for you",
+      "active": true,
+      "createdAt": "2026-12-18T15:22:34.843Z"
+    },
+    {
       "id": "7f6b5c41-374a-4ff2-9c1c-0bc44b5f8a5e",
       "brandId": "dangote",
       "mediaType": "image",
