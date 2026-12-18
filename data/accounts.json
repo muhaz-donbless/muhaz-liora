@@ -748,5 +748,15 @@
     "passwordHash": "48257cca3c64704bc2112573b0a22d04ddf4e1c1bae6ab39d64e7392777476b90761c5f828bf0cdfe50ab9335c4ed6ce30b2e382cd3ab18bc03e2aaa2ae90ab4",
     "profileImage": "",
     "createdAt": "2026-12-18T19:48:14.115Z"
+  },
+  "idaraegbelelo@gmail.com": {
+    "fullName": "Obagboye Emmanuel",
+    "email": "idaraegbelelo@gmail.com",
+    "country": "NG",
+    "phone": "07055114559",
+    "passwordSalt": "c83a65b83d0e9fe6489e6991b6c8ebc8",
+    "passwordHash": "e2bf51929bd086bc7b3da41998521a41f0af759a6e34b845e8ccb4877e99191ee8f9d882bf21f4f6a739fca89404c38eb128d549577447cc0a01157537e3ce18",
+    "profileImage": "",
+    "createdAt": "2026-12-18T19:49:15.239Z"
   }
 }
