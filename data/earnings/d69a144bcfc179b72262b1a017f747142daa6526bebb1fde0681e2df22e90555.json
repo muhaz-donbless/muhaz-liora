@@ -2,9 +2,9 @@
   "email": "brightphilipwww@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 2850,
+    "leisure": 5700,
     "video": 0,
-    "total": 2850
+    "total": 5700
   },
   "transactions": [
     {
@@ -14,7 +14,15 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-18T20:49:34.500Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797626983509",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:50:25.064Z"
     }
   ],
-  "updatedAt": "2026-12-18T20:49:34.500Z"
+  "updatedAt": "2026-12-18T20:50:25.064Z"
 }
