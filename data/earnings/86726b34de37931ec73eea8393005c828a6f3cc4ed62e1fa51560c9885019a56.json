@@ -2,9 +2,9 @@
   "email": "aadekunleoluwatimileyin@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 2850,
+    "leisure": 5700,
     "video": 16734.08,
-    "total": 19584.08
+    "total": 22434.08
   },
   "transactions": [
     {
@@ -30,7 +30,15 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-18T19:49:10.417Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797624419285",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:08:38.979Z"
     }
   ],
-  "updatedAt": "2026-12-18T19:49:10.417Z"
+  "updatedAt": "2026-12-18T20:08:38.979Z"
 }
