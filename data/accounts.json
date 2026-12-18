@@ -728,5 +728,15 @@
     "passwordHash": "1308c7e672d4ab00be6209edc742b1daa10782dd4682cf07d3e1fa0f41dc42a84803495da082836530784c1bd47afd51b4cac819d1a9cd08c681f444043d6bda",
     "profileImage": "",
     "createdAt": "2026-12-18T19:46:43.706Z"
+  },
+  "estherakande913@gmail.com": {
+    "fullName": "Akande Esther bukola",
+    "email": "estherakande913@gmail.com",
+    "country": "NG",
+    "phone": "09031708290",
+    "passwordSalt": "564df36ef542b15c73230a59fed2facb",
+    "passwordHash": "707ed593ccffdd064b7619514a665d866e5ef07674069633dc90aeaa9f8946560f98edeba87d08bf00c043df2067f990ac07a3330ff63eda7b4d67d4cc196c63",
+    "profileImage": "",
+    "createdAt": "2026-12-18T19:46:55.784Z"
   }
 }
