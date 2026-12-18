@@ -798,5 +798,15 @@
     "passwordHash": "c2267368b176846f14171df73be09f85dc9bb91ca2f1af6b577b67201d70411c6d75a258b487fcd05a9447f48439f82cad8efda4d827adb291473029ea4a030f",
     "profileImage": "",
     "createdAt": "2026-12-18T19:50:43.233Z"
+  },
+  "tosind296@gmail.com": {
+    "fullName": "Dare Tosin",
+    "email": "tosind296@gmail.com",
+    "country": "NG",
+    "phone": "09074599294",
+    "passwordSalt": "d436ce2cbb5d5f2ec4eca7bcbca75b87",
+    "passwordHash": "e2b2e95505200f36cc43577c270f0e2cbbcf580d0eed7b2a5de0b81eade19941c601534b46e5e8d98b45c3825601a2ff731d73cae66e864e8d19da667bbc5818",
+    "profileImage": "",
+    "createdAt": "2026-12-18T19:50:51.817Z"
   }
 }
