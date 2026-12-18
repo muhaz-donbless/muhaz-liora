@@ -868,5 +868,15 @@
     "passwordHash": "63ac7c5d1a2c8a35d1372edce3e790a88b8d656da2b98b3764e1ae5be14db0a4c8ed183951e3b0d13bbde177482642ae9578f0758b43776d4207f6fc30e0644f",
     "profileImage": "",
     "createdAt": "2026-12-18T19:58:08.533Z"
+  },
+  "jumokeakinjisola@gmail.com": {
+    "fullName": "Akinjisola jumoke",
+    "email": "jumokeakinjisola@gmail.com",
+    "country": "NG",
+    "phone": "09136556172",
+    "passwordSalt": "9f7381d275f3ffab470527ee4cbbdab2",
+    "passwordHash": "26b1a590e959631a2355a7b2fd6de4354ded8d60e65fc217c15305774d3a73d4409bf5b6fec304b8650ab245b36834153e2978f93731bc8d8edab3a0412ba709",
+    "profileImage": "",
+    "createdAt": "2026-12-18T20:01:12.249Z"
   }
 }
