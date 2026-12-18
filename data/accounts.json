@@ -738,5 +738,15 @@
     "passwordHash": "707ed593ccffdd064b7619514a665d866e5ef07674069633dc90aeaa9f8946560f98edeba87d08bf00c043df2067f990ac07a3330ff63eda7b4d67d4cc196c63",
     "profileImage": "",
     "createdAt": "2026-12-18T19:46:55.784Z"
+  },
+  "kadedeji16@gmail.com": {
+    "fullName": "Kehinde Adedeji",
+    "email": "kadedeji16@gmail.com",
+    "country": "NG",
+    "phone": "07042989046",
+    "passwordSalt": "286b02b0f4cbf86ce89a945924d799f7",
+    "passwordHash": "48257cca3c64704bc2112573b0a22d04ddf4e1c1bae6ab39d64e7392777476b90761c5f828bf0cdfe50ab9335c4ed6ce30b2e382cd3ab18bc03e2aaa2ae90ab4",
+    "profileImage": "",
+    "createdAt": "2026-12-18T19:48:14.115Z"
   }
 }
