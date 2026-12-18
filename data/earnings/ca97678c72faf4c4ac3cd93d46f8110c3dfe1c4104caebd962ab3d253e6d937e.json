@@ -1,0 +1,20 @@
+{
+  "email": "chinenyenwablessing73@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 4874.89,
+    "total": 4874.89
+  },
+  "transactions": [
+    {
+      "id": "opay:95905c29-9480-4cdf-aabd-3f5a47c208a5",
+      "type": "video",
+      "amount": 4874.89,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T19:47:57.418Z"
+    }
+  ],
+  "updatedAt": "2026-12-18T19:47:57.418Z"
+}
