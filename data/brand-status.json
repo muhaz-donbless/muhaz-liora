@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "38008682-0094-4835-9e53-37fd4dbd5901",
+      "brandId": "sun-king",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/VvS7HNWR/IMG-9704.jpg",
+      "caption": "Choose Sunking An Enjoy Unlimited  Power",
+      "active": true,
+      "createdAt": "2026-12-18T15:26:17.361Z"
+    },
+    {
       "id": "72d6f858-56a8-4d26-8453-7d067b6b94c7",
       "brandId": "bokku",
       "mediaType": "image",
