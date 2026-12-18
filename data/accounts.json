@@ -1008,5 +1008,15 @@
     "passwordHash": "2ee9616de541eead3379ef00b6b5b4ceb9bc17e23cdd689386b1279e61f243043f6b4922c8209fd3b972f83404e61c80e24f94290d038bd5874895767f5c549d",
     "profileImage": "",
     "createdAt": "2026-12-18T21:03:23.997Z"
+  },
+  "ikechukwuexcellent32@gmail.com": {
+    "fullName": "Nkem Excellent",
+    "email": "ikechukwuexcellent32@gmail.com",
+    "country": "NG",
+    "phone": "07065132764",
+    "passwordSalt": "3c33c0ae91e39616b199990eefe08125",
+    "passwordHash": "f95904efeec9f457b6dd30749628492c93c3838114fff253da29989653123544402a613fdb24b7c6f29b0edfc6370a47475025d300b6e220594ea9e91141a547",
+    "profileImage": "",
+    "createdAt": "2026-12-18T21:07:23.861Z"
   }
 }
