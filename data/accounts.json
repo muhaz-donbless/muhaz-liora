@@ -1058,5 +1058,15 @@
     "passwordHash": "d6dc5fd4b6850932b37882736395478832800d4ff3129ce9e8ae0719f268378fc7772142b1abeedf120fc89ed36fe9f6f1f400b5dcdfbfff24e1bb5818dd9a64",
     "profileImage": "",
     "createdAt": "2026-12-18T21:21:36.171Z"
+  },
+  "nafisatbadmus28@gmail.com": {
+    "fullName": "Badmus Nafisat Bisola",
+    "email": "nafisatbadmus28@gmail.com",
+    "country": "NG",
+    "phone": "09033402821",
+    "passwordSalt": "e6994bf7c2db00c5fc4d93dc2dfdea66",
+    "passwordHash": "fb0a68d87d8f07cd5896c0f98702fab3422175e3e92dd3b9583d831438fef2fac266d6ce6407a84bc0da1b103f899b8db695948ad8b0719bc404eb6b8d6ba680",
+    "profileImage": "",
+    "createdAt": "2026-12-18T21:23:26.192Z"
   }
 }
