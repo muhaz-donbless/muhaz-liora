@@ -698,5 +698,15 @@
     "passwordHash": "5ec2811e84a9c2f282ab93d7737bb518f03fea1ff2cb933516e36eb86597a6161061fa9612be95740a4ce187e8f40b63fa18532061c277a12757e676693d6905",
     "profileImage": "",
     "createdAt": "2026-12-18T19:45:07.603Z"
+  },
+  "hafsatogeheneweware@gmail.com": {
+    "fullName": "Ogeheneweware Hafsat",
+    "email": "hafsatogeheneweware@gmail.com",
+    "country": "NG",
+    "phone": "09081689012",
+    "passwordSalt": "3f272e4290b654cf59b43951d5d71b05",
+    "passwordHash": "74dd97892e1a207777b0bd21bebabcad6a051cfcdfd3c60d7fd3f81445f2d3bc44da3c3199d67460cc815c7a794b48e4c8b04da6b218025935393157b2d85e62",
+    "profileImage": "",
+    "createdAt": "2026-12-18T19:45:11.108Z"
   }
 }
