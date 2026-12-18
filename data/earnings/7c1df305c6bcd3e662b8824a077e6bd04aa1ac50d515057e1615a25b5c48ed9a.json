@@ -1,0 +1,52 @@
+{
+  "email": "amarachukwuazubuike261@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 14250,
+    "video": 0,
+    "total": 14250
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1797623028811",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T19:48:23.984Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797623044725",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T19:48:23.984Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797623052174",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T19:48:23.984Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797623065244",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T19:48:23.984Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797623073966",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T19:48:23.984Z"
+    }
+  ],
+  "updatedAt": "2026-12-18T19:48:23.984Z"
+}
