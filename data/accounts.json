@@ -548,5 +548,15 @@
     "passwordHash": "6698bc20484c4158affb4231ea25d684cab4e879e84bf270fc41b0bd52bdd39df68ef6f8bc33159bbfc2f01ac1a63d7a8f58f23bb18fb48627fb18325be159ac",
     "profileImage": "",
     "createdAt": "2026-12-08T09:25:02.972Z"
+  },
+  "imafidonannabelmay@gmail.com": {
+    "fullName": "Imafidon Annabel",
+    "email": "imafidonannabelmay@gmail.com",
+    "country": "NG",
+    "phone": "08026317196",
+    "passwordSalt": "ba0665f0108cdc4437a97879e2e5e2c3",
+    "passwordHash": "4d55580934e5532862a01e657b7ec379a45b7a34765c3cebba7bef21399596b7f13cfc02ef38205a452fa4cd71a8b99138f225324447c3ddf0c2094af801dad9",
+    "profileImage": "",
+    "createdAt": "2026-12-18T14:31:24.503Z"
   }
 }
