@@ -1018,5 +1018,15 @@
     "passwordHash": "f95904efeec9f457b6dd30749628492c93c3838114fff253da29989653123544402a613fdb24b7c6f29b0edfc6370a47475025d300b6e220594ea9e91141a547",
     "profileImage": "",
     "createdAt": "2026-12-18T21:07:23.861Z"
+  },
+  "omaluv096@gmail.com": {
+    "fullName": "EKE IJEOMA JENNIFER",
+    "email": "omaluv096@gmail.com",
+    "country": "NG",
+    "phone": "08066828707",
+    "passwordSalt": "e3ea30f3d6d5b077ce003a6d25d3d542",
+    "passwordHash": "32c8d240bc0a7fd3be6c3e127acaac7c0f8f1b0918c8584c39281e1d21744dd39d710408af300db868eda23b6c1b054f639006c1cfe3a90d43fa1b24e1186a13",
+    "profileImage": "",
+    "createdAt": "2026-12-18T21:17:41.650Z"
   }
 }
