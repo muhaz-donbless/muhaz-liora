@@ -898,5 +898,15 @@
     "passwordHash": "b84ffbcadae5ae92046c42f829643a7e72ec08a95859d94766462679733464440d006ab7656f4bb23cb3ed79cbc24940917b4826d8e5a9ef87e07ff0bc9b236e",
     "profileImage": "",
     "createdAt": "2026-12-18T20:09:40.616Z"
+  },
+  "oniinwelcome874@gmail.com": {
+    "fullName": "Oniin welcome",
+    "email": "oniinwelcome874@gmail.com",
+    "country": "NG",
+    "phone": "07065117124",
+    "passwordSalt": "99b3296d7f0fa7d49b865548b85153ac",
+    "passwordHash": "e8ae13cb85599e06ada34cd7ea4b827b189e7115c6113f0ebc1b04288334ea7317e5f344c658cf9fa8256254ff5a06aa5a98240c28f94314b699c858fce18a2d",
+    "profileImage": "",
+    "createdAt": "2026-12-18T20:10:57.302Z"
   }
 }
