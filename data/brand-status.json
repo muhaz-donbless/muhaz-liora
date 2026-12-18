@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "7f6b5c41-374a-4ff2-9c1c-0bc44b5f8a5e",
+      "brandId": "dangote",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/Xvpy5yNJ/IMG-9701.jpg",
+      "caption": "",
+      "active": true,
+      "createdAt": "2026-12-18T15:20:10.419Z"
+    },
+    {
       "id": "4b55bd1a-3068-43b3-a10e-325b07646c4d",
       "brandId": "gtbank",
       "mediaType": "image",
