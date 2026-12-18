@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 14250,
-    "video": 7909.67,
-    "total": 22159.67
+    "video": 43992.200000000004,
+    "total": 58242.200000000004
   },
   "transactions": [
     {
@@ -54,7 +54,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-18T22:01:19.836Z"
+    },
+    {
+      "id": "sun-king:38008682-0094-4835-9e53-37fd4dbd5901",
+      "type": "video",
+      "amount": 8563.85,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T22:09:50.685Z"
+    },
+    {
+      "id": "indomie:ce3c4706-e39d-4796-9154-c0ef288ad3c7",
+      "type": "video",
+      "amount": 7271.34,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T22:09:50.685Z"
+    },
+    {
+      "id": "dangote:7f6b5c41-374a-4ff2-9c1c-0bc44b5f8a5e",
+      "type": "video",
+      "amount": 6322.9,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T22:09:50.685Z"
+    },
+    {
+      "id": "bokku:72d6f858-56a8-4d26-8453-7d067b6b94c7",
+      "type": "video",
+      "amount": 6334.59,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T22:09:50.685Z"
+    },
+    {
+      "id": "palmpay:e31aae3a-fcd8-4b7c-9fad-5a252e0e1792",
+      "type": "video",
+      "amount": 7589.85,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T22:09:50.685Z"
     }
   ],
-  "updatedAt": "2026-12-18T22:01:19.836Z"
+  "updatedAt": "2026-12-18T22:09:50.685Z"
 }
