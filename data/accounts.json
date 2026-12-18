@@ -818,5 +818,15 @@
     "passwordHash": "abb1babdaf5438bd5f4d3883e4cd09e9366fbd16e2274274167e63c91025dc6be52fc0b77a4d29743d26f97cd73c0ba9e82538079e97327c56dbdeb61fc97d9c",
     "profileImage": "",
     "createdAt": "2026-12-18T19:51:12.122Z"
+  },
+  "cgoodness074@gmail.com": {
+    "fullName": "GOODNESS NWODE CHIOMA",
+    "email": "cgoodness074@gmail.com",
+    "country": "NG",
+    "phone": "09046921623",
+    "passwordSalt": "f8166bd3ba8411f6f591bc2b250d31e4",
+    "passwordHash": "43c62475a6ffe7935cd7bb01da4ed39285cf0d5a84f8eb90b8784f51566ef5b2249bf8be8dbe2bb0f70de61b5232607c63e21866972d84298e2020083596e3ba",
+    "profileImage": "",
+    "createdAt": "2026-12-18T19:51:42.286Z"
   }
 }
