@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "4b55bd1a-3068-43b3-a10e-325b07646c4d",
+      "brandId": "gtbank",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/V6ZMTB7z/IMG-9700.jpg",
+      "caption": "",
+      "active": true,
+      "createdAt": "2026-12-18T15:17:50.192Z"
+    },
+    {
       "id": "3142018a-ab54-4646-9663-8b9f752e82dd",
       "brandId": "access-bank",
       "mediaType": "image",
