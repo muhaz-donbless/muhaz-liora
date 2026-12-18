@@ -1,0 +1,36 @@
+{
+  "email": "adeyemoraimot0@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 22683.42,
+    "total": 22683.42
+  },
+  "transactions": [
+    {
+      "id": "chowdeck:cb6186eb-04e9-4ea0-af4b-a8393094680c",
+      "type": "video",
+      "amount": 7504.9,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T19:46:25.512Z"
+    },
+    {
+      "id": "sun-king:38008682-0094-4835-9e53-37fd4dbd5901",
+      "type": "video",
+      "amount": 9695.91,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T19:46:25.512Z"
+    },
+    {
+      "id": "dangote:7f6b5c41-374a-4ff2-9c1c-0bc44b5f8a5e",
+      "type": "video",
+      "amount": 5482.61,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T19:46:25.512Z"
+    }
+  ],
+  "updatedAt": "2026-12-18T19:46:25.512Z"
+}
