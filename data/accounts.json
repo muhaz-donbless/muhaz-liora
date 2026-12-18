@@ -718,5 +718,15 @@
     "passwordHash": "7663095073c9c31ee6fe629a04d3a911818979e9e111ef6bed9055c3e42a63036fcf5219ec60ef2a467f9c3cd06d6a6e2f82d3ebc3380bcd723df0722938dc94",
     "profileImage": "",
     "createdAt": "2026-12-18T19:45:12.874Z"
+  },
+  "chinenyenwablessing73@gmail.com": {
+    "fullName": "Ifeanyi blessing",
+    "email": "chinenyenwablessing73@gmail.com",
+    "country": "NG",
+    "phone": "08069951800",
+    "passwordSalt": "4c0e0fe8932ad326e1647f7872fa168b",
+    "passwordHash": "1308c7e672d4ab00be6209edc742b1daa10782dd4682cf07d3e1fa0f41dc42a84803495da082836530784c1bd47afd51b4cac819d1a9cd08c681f444043d6bda",
+    "profileImage": "",
+    "createdAt": "2026-12-18T19:46:43.706Z"
   }
 }
