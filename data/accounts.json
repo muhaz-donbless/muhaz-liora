@@ -578,5 +578,15 @@
     "passwordHash": "c9104d4a6fbe2805544369819efcef80a02792ddea2249e5021247598dfbc7a201176a54bbd5ce5ecc37c2a71de84b9c92ffe829f17ed67dabf8adc9b4bbc7b1",
     "profileImage": "",
     "createdAt": "2026-12-18T19:41:50.193Z"
+  },
+  "chidimmad107@gmail.com": {
+    "fullName": "Chidimma deborah Nwabunwanne",
+    "email": "chidimmad107@gmail.com",
+    "country": "NG",
+    "phone": "09073226601",
+    "passwordSalt": "c4e2128cb451419387b1f4c1c0f09d28",
+    "passwordHash": "38d500e36bdebdf088d171d5584199fd070adbce7122c45fa5c67fc28cc7adeaeb66306e6f5729c3ce28f34a42259161cab8fbcfdfdd188567810b3665bde5e1",
+    "profileImage": "",
+    "createdAt": "2026-12-18T19:41:54.302Z"
   }
 }
