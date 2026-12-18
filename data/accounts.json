@@ -598,5 +598,15 @@
     "passwordHash": "e7fe9b221ed726a181ff5a96394407ad0c6daf415e20b5cc2db040ab93592b4320a47e03ce56ec6fae350635ff5673c58be5c105e4e91a06a68b4993a4cdcd20",
     "profileImage": "",
     "createdAt": "2026-12-18T19:41:57.131Z"
+  },
+  "samuelbecky820@gmail.com": {
+    "fullName": "Akpowovwe Glory Tega",
+    "email": "samuelbecky820@gmail.com",
+    "country": "NG",
+    "phone": "08159679864",
+    "passwordSalt": "f3a1f4ff03898ea02c662d9ed5cd6f47",
+    "passwordHash": "ae7c948f5836db7167b96ff82461652953a1c51432899b1cdb67acc2dbaaabac3a582c260ec1ca1c4b6e7f1b539ce6c877999e5e864e52ff3ba1ae164ae7d789",
+    "profileImage": "",
+    "createdAt": "2026-12-18T19:42:13.412Z"
   }
 }
