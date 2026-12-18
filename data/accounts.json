@@ -978,5 +978,15 @@
     "passwordHash": "49e94cd686749044e00ff4af70828b196f202d79f69e54f22831f2b151628c20814e028846f03a7572c86114c5443daee66b1230fae9807f8f023f92c917cbd8",
     "profileImage": "",
     "createdAt": "2026-12-18T20:47:14.189Z"
+  },
+  "mondaydestinyanie@gmail.com": {
+    "fullName": "Monday Destiny",
+    "email": "mondaydestinyanie@gmail.com",
+    "country": "NG",
+    "phone": "08061394311",
+    "passwordSalt": "b6226e8d63e6c6ea052e0bc34f1e9510",
+    "passwordHash": "03ffaef755467d1da65c1e08765e5e7477950e350077bec87ebfc9152e8531ec1eae8fee5d8ae5a6f8a3890947f7020c78239849b7ad2e89e1b0056b9cf610d0",
+    "profileImage": "",
+    "createdAt": "2026-12-18T20:49:28.790Z"
   }
 }
