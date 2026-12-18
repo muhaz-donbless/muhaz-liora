@@ -958,5 +958,15 @@
     "passwordHash": "721e6d7ad5baa65cc88843fa36e0efd9751ef82f92d8ebfacb0218aebffeb5ae0972deef00ca88f65df3a9633b994182801b71a1374a60092f0ff385492a22f2",
     "profileImage": "",
     "createdAt": "2026-12-18T20:43:07.570Z"
+  },
+  "a65517645@gmail.com": {
+    "fullName": "Ayomide caleb",
+    "email": "a65517645@gmail.com",
+    "country": "NG",
+    "phone": "07088507121",
+    "passwordSalt": "2449d6447eef6892e03c843f42a5d8f3",
+    "passwordHash": "f31a7802face5908c3c3a46f8483ca4f6bc7cd3b9df459a071059b1acbaa7cded8a58638435f85ca830456e66546c416af3e8d0ee303d06fa4ec969352471708",
+    "profileImage": "",
+    "createdAt": "2026-12-18T20:45:24.871Z"
   }
 }
