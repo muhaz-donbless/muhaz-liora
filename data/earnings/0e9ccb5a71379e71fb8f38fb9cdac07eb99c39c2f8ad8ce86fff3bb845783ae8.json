@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 35000,
-    "video": 57488.03,
-    "total": 92488.03
+    "video": 64215.97,
+    "total": 99215.97
   },
   "transactions": [
     {
@@ -158,7 +158,15 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-18T10:42:27.280Z"
+    },
+    {
+      "id": "sterling-bank:4c250b4e-7799-47e4-bb39-15b839c8982e",
+      "type": "video",
+      "amount": 6727.94,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T13:53:05.185Z"
     }
   ],
-  "updatedAt": "2026-12-18T10:42:27.280Z"
+  "updatedAt": "2026-12-18T13:53:05.185Z"
 }
