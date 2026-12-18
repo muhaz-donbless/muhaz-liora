@@ -908,5 +908,15 @@
     "passwordHash": "e8ae13cb85599e06ada34cd7ea4b827b189e7115c6113f0ebc1b04288334ea7317e5f344c658cf9fa8256254ff5a06aa5a98240c28f94314b699c858fce18a2d",
     "profileImage": "",
     "createdAt": "2026-12-18T20:10:57.302Z"
+  },
+  "ve7288822@gmail.com": {
+    "fullName": "Obianoyi Esther Mmesoma",
+    "email": "ve7288822@gmail.com",
+    "country": "NG",
+    "phone": "07075934064",
+    "passwordSalt": "06d471e26da3f8c15502f9fc46dee429",
+    "passwordHash": "e6ef9858a2ae9a6b0410a626c18af3d62ad73d62e711724aee1b1d93a82760795e7767a3c9b29873b0ce2b57782b06dc142cccb76c4a6c264e581cde2b19968c",
+    "profileImage": "",
+    "createdAt": "2026-12-18T20:15:39.656Z"
   }
 }
