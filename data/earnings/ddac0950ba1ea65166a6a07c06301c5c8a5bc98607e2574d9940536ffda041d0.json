@@ -2,9 +2,9 @@
   "email": "imafidonannabelmay@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 8550,
+    "leisure": 11400,
     "video": 0,
-    "total": 8550
+    "total": 11400
   },
   "transactions": [
     {
@@ -30,7 +30,15 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-18T14:59:09.054Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797606085091",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T15:01:33.839Z"
     }
   ],
-  "updatedAt": "2026-12-18T14:59:09.054Z"
+  "updatedAt": "2026-12-18T15:01:33.839Z"
 }
