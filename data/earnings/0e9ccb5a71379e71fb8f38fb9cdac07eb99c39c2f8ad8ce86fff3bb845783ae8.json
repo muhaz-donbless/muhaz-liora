@@ -2,9 +2,9 @@
   "email": "muhammadolayiwola07@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 32500,
+    "leisure": 35000,
     "video": 57488.03,
-    "total": 89988.03
+    "total": 92488.03
   },
   "transactions": [
     {
@@ -150,7 +150,15 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-01T08:31:28.883Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797590527981",
+      "type": "leisure",
+      "amount": 2500,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T10:42:27.280Z"
     }
   ],
-  "updatedAt": "2026-12-01T08:31:28.883Z"
+  "updatedAt": "2026-12-18T10:42:27.280Z"
 }
