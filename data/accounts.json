@@ -1078,5 +1078,15 @@
     "passwordHash": "5014773a7d43110ae27f10e70e36c4ea42fd5aacb4359784297fbcf6603279f0d49b591f8e0929cbc19cf7aa5836adc4c3b96eb58acef4b3f656796343a4eb52",
     "profileImage": "",
     "createdAt": "2026-12-18T21:25:29.719Z"
+  },
+  "aladeibukunoreoluwa@gmail.com": {
+    "fullName": "Alade ibukun oreolwa",
+    "email": "aladeibukunoreoluwa@gmail.com",
+    "country": "NG",
+    "phone": "09046176032",
+    "passwordSalt": "9db43c5cef8237531e3a11e84ff9f3fb",
+    "passwordHash": "789cf1000e2863a8cfc38fbc2754dde1d1510423e2585a4497ee170618167b9cd274f4e0e62aaa27b8fc713b6d202043efea42fd5da6eba7a56ab3dcc8374b4b",
+    "profileImage": "",
+    "createdAt": "2026-12-18T21:46:20.137Z"
   }
 }
