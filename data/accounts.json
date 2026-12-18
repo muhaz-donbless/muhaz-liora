@@ -1038,5 +1038,15 @@
     "passwordHash": "35c700667cacb820abcb2e62a9cf1c47b2a0db1e37d14b10e549336344cfbe0bdff8c4885bd53a6e0bea3be39b906eecf475fed433c46f67ba5f188a8fd26aca",
     "profileImage": "",
     "createdAt": "2026-12-18T21:20:23.902Z"
+  },
+  "owohmmesoma455@gmail.com": {
+    "fullName": "Owoh mmesoma",
+    "email": "owohmmesoma455@gmail.com",
+    "country": "NG",
+    "phone": "07036134018",
+    "passwordSalt": "51bdc8a6a719b6c32a0dc47242e02c5f",
+    "passwordHash": "dce7e9e863e17a9be18ad3f226646b541b3603bdce77f6b07d50da978f3f6b7f7b57b0a8c1e35bcbd28a50e923d0baf8d42709455ee2631df238af5ee4bfbb34",
+    "profileImage": "",
+    "createdAt": "2026-12-18T21:21:16.647Z"
   }
 }
