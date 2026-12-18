@@ -1,22 +1,4 @@
 {
-  "creator-1": {
-    "creatorId": "creator-1",
-    "creatorName": "Mr Babs",
-    "products": [
-      {
-        "name": "GOLDEN PENNY WHEAT",
-        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-1-308d2288-2e9a-4879-ac50-d5b0b203a1da-product-1.jpg",
-        "imagePath": "uploads/recommendations/creator-1-308d2288-2e9a-4879-ac50-d5b0b203a1da-product-1.jpg"
-      },
-      {
-        "name": "GOLDEN PENNY SEMOVITA",
-        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-1-308d2288-2e9a-4879-ac50-d5b0b203a1da-product-2.jpg",
-        "imagePath": "uploads/recommendations/creator-1-308d2288-2e9a-4879-ac50-d5b0b203a1da-product-2.jpg"
-      }
-    ],
-    "reward": 2650,
-    "updatedAt": "2026-12-18T14:12:16.706Z"
-  },
   "creator-2": {
     "creatorId": "creator-2",
     "creatorName": "Purple Speedy",
