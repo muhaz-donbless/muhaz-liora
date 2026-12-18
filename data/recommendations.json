@@ -52,5 +52,23 @@
     ],
     "reward": 2850,
     "updatedAt": "2026-12-18T14:58:37.350Z"
+  },
+  "creator-4": {
+    "creatorId": "creator-4",
+    "creatorName": "Smart BM",
+    "products": [
+      {
+        "name": "SUNKING SOLAR TABLE FAN",
+        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-4-c8bd0a48-7e48-44a7-959b-c84207b977c4-product-1.jpg",
+        "imagePath": "uploads/recommendations/creator-4-c8bd0a48-7e48-44a7-959b-c84207b977c4-product-1.jpg"
+      },
+      {
+        "name": "SUNKING STANDING FAN",
+        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-4-c8bd0a48-7e48-44a7-959b-c84207b977c4-product-2.jpg",
+        "imagePath": "uploads/recommendations/creator-4-c8bd0a48-7e48-44a7-959b-c84207b977c4-product-2.jpg"
+      }
+    ],
+    "reward": 2850,
+    "updatedAt": "2026-12-18T15:00:31.289Z"
   }
 }
