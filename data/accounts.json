@@ -858,5 +858,15 @@
     "passwordHash": "9d08cd7e9b0b27d02c992a62d401d4a0d0dddef96d05f0285be7726c8f6a1a35e5cc4ed20bfef251d63250772d8dcaaf68b8d1a08d632e3dd89c4b250d9b3e33",
     "profileImage": "",
     "createdAt": "2026-12-18T19:56:09.529Z"
+  },
+  "temidayomorenikeji29@gmail.com": {
+    "fullName": "Michael temidayo",
+    "email": "temidayomorenikeji29@gmail.com",
+    "country": "NG",
+    "phone": "09168658583",
+    "passwordSalt": "99bcf4503c3866e3208a859c381f1dc1",
+    "passwordHash": "63ac7c5d1a2c8a35d1372edce3e790a88b8d656da2b98b3764e1ae5be14db0a4c8ed183951e3b0d13bbde177482642ae9578f0758b43776d4207f6fc30e0644f",
+    "profileImage": "",
+    "createdAt": "2026-12-18T19:58:08.533Z"
   }
 }
