@@ -928,5 +928,15 @@
     "passwordHash": "86d18c252cb5fcecc12d1e566c5a75e690b36a5bbf6310c6a3fb02d9617d198d026d1361e162a5a18f006f9f854a8389592d464fcf1473ecb254ee4289b88731",
     "profileImage": "",
     "createdAt": "2026-12-18T20:19:14.251Z"
+  },
+  "joykemeniha@gmail.com": {
+    "fullName": "Joy Nora",
+    "email": "joykemeniha@gmail.com",
+    "country": "NG",
+    "phone": "07034762147",
+    "passwordSalt": "6950671eadcdc6d39da9e703cadc811c",
+    "passwordHash": "e9a9ce42e2e62f5734f2410e414c96fb2a6235cbac86ef4f3b283ae249aa242a02538b786ad37368b8a434e8f65f855ab4acb7e774f0b23dd0cb06da57eb1aba",
+    "profileImage": "",
+    "createdAt": "2026-12-18T20:25:00.761Z"
   }
 }
