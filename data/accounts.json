@@ -938,5 +938,15 @@
     "passwordHash": "e9a9ce42e2e62f5734f2410e414c96fb2a6235cbac86ef4f3b283ae249aa242a02538b786ad37368b8a434e8f65f855ab4acb7e774f0b23dd0cb06da57eb1aba",
     "profileImage": "",
     "createdAt": "2026-12-18T20:25:00.761Z"
+  },
+  "o3121593@gmail.com": {
+    "fullName": "Balogun Shindara",
+    "email": "o3121593@gmail.com",
+    "country": "NG",
+    "phone": "07069652378",
+    "passwordSalt": "522663d8be71c29fd094de1e2139825a",
+    "passwordHash": "f30f80f28818c0455ba62bd4aa4c683bf1f96f39f386f3442f728d657b0ddc2e66f1ee4bcc2de93c992d0875bc74b9cbe355f183d3b470253d5cbc21860d099e",
+    "profileImage": "",
+    "createdAt": "2026-12-18T20:41:40.137Z"
   }
 }
