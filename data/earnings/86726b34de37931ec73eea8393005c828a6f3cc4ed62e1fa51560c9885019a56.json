@@ -2,9 +2,9 @@
   "email": "aadekunleoluwatimileyin@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 5700,
+    "leisure": 14250,
     "video": 16734.08,
-    "total": 22434.08
+    "total": 30984.08
   },
   "transactions": [
     {
@@ -38,7 +38,31 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-18T20:08:38.979Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797624526817",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:10:27.954Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797624535566",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:10:27.954Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797624543184",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:10:27.954Z"
     }
   ],
-  "updatedAt": "2026-12-18T20:08:38.979Z"
+  "updatedAt": "2026-12-18T20:10:27.954Z"
 }
