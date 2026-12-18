@@ -1028,5 +1028,15 @@
     "passwordHash": "32c8d240bc0a7fd3be6c3e127acaac7c0f8f1b0918c8584c39281e1d21744dd39d710408af300db868eda23b6c1b054f639006c1cfe3a90d43fa1b24e1186a13",
     "profileImage": "",
     "createdAt": "2026-12-18T21:17:41.650Z"
+  },
+  "oluwadarasimik47@gmail.com": {
+    "fullName": "Oluwadarasimi Kehinde",
+    "email": "oluwadarasimik47@gmail.com",
+    "country": "NG",
+    "phone": "07040951807",
+    "passwordSalt": "ecc2ac2c0e070103b959c6b8d1bb6026",
+    "passwordHash": "35c700667cacb820abcb2e62a9cf1c47b2a0db1e37d14b10e549336344cfbe0bdff8c4885bd53a6e0bea3be39b906eecf475fed433c46f67ba5f188a8fd26aca",
+    "profileImage": "",
+    "createdAt": "2026-12-18T21:20:23.902Z"
   }
 }
