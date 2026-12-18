@@ -998,5 +998,15 @@
     "passwordHash": "dd1e5e8a1562c922cb7be15f9e38e02dfe91e1a8f528058a0b3e44317711b4134c79273eef261bea412f25f6cbe48bdebdd4ed725ea484ddcb80a7c344bb7044",
     "profileImage": "",
     "createdAt": "2026-12-18T20:55:36.582Z"
+  },
+  "dansuifeoluwa6@gmail.com": {
+    "fullName": "Ifeoluwa Elizabeth Dansu",
+    "email": "dansuifeoluwa6@gmail.com",
+    "country": "NG",
+    "phone": "09035157081",
+    "passwordSalt": "79c85f266d2c3c69ec4afc5f8fbaca73",
+    "passwordHash": "2ee9616de541eead3379ef00b6b5b4ceb9bc17e23cdd689386b1279e61f243043f6b4922c8209fd3b972f83404e61c80e24f94290d038bd5874895767f5c549d",
+    "profileImage": "",
+    "createdAt": "2026-12-18T21:03:23.997Z"
   }
 }
