@@ -678,5 +678,15 @@
     "passwordHash": "b42d77ccb3a44cf270b2de71b685fc1e6185c6c804b90b578297bc452c80aa338f6d4bb2db6e5e76e9f32d635392bcdfc136fda53d2521571295478cb918fe11",
     "profileImage": "",
     "createdAt": "2026-12-18T19:44:30.532Z"
+  },
+  "gracegbemisola622@gmail.com": {
+    "fullName": "Ogundimu grace gbemisola",
+    "email": "gracegbemisola622@gmail.com",
+    "country": "NG",
+    "phone": "09135597521",
+    "passwordSalt": "d4d653f03472f4f59e45bc49513f70c7",
+    "passwordHash": "c69a3997b5eff83ce4ea8b01d2faca07d0d8c4f47b12501c3bf80e1c91d78baf3030d1c64b94a4d89b5c82cad97e6b5667ebc92de1006cf3bf702fe3688af72c",
+    "profileImage": "",
+    "createdAt": "2026-12-18T19:44:48.060Z"
   }
 }
