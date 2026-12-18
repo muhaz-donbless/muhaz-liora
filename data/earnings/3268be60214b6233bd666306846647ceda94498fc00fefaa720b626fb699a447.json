@@ -1,0 +1,44 @@
+{
+  "email": "enitarowolabi@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 11400,
+    "video": 0,
+    "total": 11400
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1797623091799",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T19:49:11.739Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797623125793",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T19:49:11.739Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797623140854",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T19:49:11.739Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797623155676",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T19:49:11.739Z"
+    }
+  ],
+  "updatedAt": "2026-12-18T19:49:11.739Z"
+}
