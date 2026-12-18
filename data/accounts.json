@@ -668,5 +668,15 @@
     "passwordHash": "1c415abb1445ccc86dc5f9d0c98c96ee97d74f10d7e4af8fa78eb9e45464d0963c021851b2359cd04bccb183cad7cc21ea0e08e607178a1b80927c9767d69482",
     "profileImage": "",
     "createdAt": "2026-12-18T19:43:58.134Z"
+  },
+  "cherryarikingenterprise@gmail.com": {
+    "fullName": "🍒Cherry b",
+    "email": "cherryarikingenterprise@gmail.com",
+    "country": "NG",
+    "phone": "09136576056",
+    "passwordSalt": "004540c0f3551c3081f8fab417015723",
+    "passwordHash": "b42d77ccb3a44cf270b2de71b685fc1e6185c6c804b90b578297bc452c80aa338f6d4bb2db6e5e76e9f32d635392bcdfc136fda53d2521571295478cb918fe11",
+    "profileImage": "",
+    "createdAt": "2026-12-18T19:44:30.532Z"
   }
 }
