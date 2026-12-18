@@ -778,5 +778,15 @@
     "passwordHash": "678e0b7e8cda5c399372c9ab6dd659b01c0e576fa26d5ec581e8878f1a3a988f4bf14a809b2fafe94d0bbe848ae8cac850420fc5a145e547ab758c87514916d0",
     "profileImage": "",
     "createdAt": "2026-12-18T19:50:27.006Z"
+  },
+  "bensonoghenerukevwe99@gmail.com": {
+    "fullName": "Benson oghenerukevwe",
+    "email": "bensonoghenerukevwe99@gmail.com",
+    "country": "NG",
+    "phone": "09064575742",
+    "passwordSalt": "74dd65b31422f55b170fc5f10dca626f",
+    "passwordHash": "23d3f4dab4fa51972d919cf2bfe048521432761a446021fb0a91705eab356acb8fe522f3fd13348a44712f483565455d728bbca05c741ddf75649d99492353eb",
+    "profileImage": "",
+    "createdAt": "2026-12-18T19:50:32.672Z"
   }
 }
