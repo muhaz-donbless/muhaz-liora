@@ -2,9 +2,9 @@
   "email": "omowunmigbemisola69@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 2850,
-    "video": 0,
-    "total": 2850
+    "leisure": 14250,
+    "video": 30186.68,
+    "total": 44436.68
   },
   "transactions": [
     {
@@ -14,7 +14,71 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-18T19:43:32.027Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797623029937",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T19:48:39.121Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797623040069",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T19:48:39.121Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797623047185",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T19:48:39.121Z"
+    },
+    {
+      "id": "opay:95905c29-9480-4cdf-aabd-3f5a47c208a5",
+      "type": "video",
+      "amount": 7698.67,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T19:48:39.121Z"
+    },
+    {
+      "id": "sun-king:38008682-0094-4835-9e53-37fd4dbd5901",
+      "type": "video",
+      "amount": 7692.41,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T19:48:39.121Z"
+    },
+    {
+      "id": "indomie:ce3c4706-e39d-4796-9154-c0ef288ad3c7",
+      "type": "video",
+      "amount": 9248.1,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T19:48:39.121Z"
+    },
+    {
+      "id": "gtbank:4b55bd1a-3068-43b3-a10e-325b07646c4d",
+      "type": "video",
+      "amount": 5547.5,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T19:48:39.121Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797623232763",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T19:48:39.121Z"
     }
   ],
-  "updatedAt": "2026-12-18T19:43:32.027Z"
+  "updatedAt": "2026-12-18T19:48:39.121Z"
 }
