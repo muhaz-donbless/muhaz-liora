@@ -618,5 +618,15 @@
     "passwordHash": "d259173566cecbfc40db3a5d53972619c9eca61d94a68a6189e48e594c28ba0e70944f5e91de08d3e9948978079cc7e9d4f04357e1ae99e6bedc51ae53a4a708",
     "profileImage": "",
     "createdAt": "2026-12-18T19:42:35.085Z"
+  },
+  "omowunmigbemisola69@gmail.com": {
+    "fullName": "Sulaiman Oluwagbemisola",
+    "email": "omowunmigbemisola69@gmail.com",
+    "country": "NG",
+    "phone": "07062554186",
+    "passwordSalt": "5267b29222b616cac7bc933bad1dbcb8",
+    "passwordHash": "aaf50878b3151cc2486d51d10558d0af2778551e3e675f2b84e9cc0e607eb1f83bd1c0cd79a5c16d4e70d67952305038c7852686cc105695884549f72e51f6a8",
+    "profileImage": "",
+    "createdAt": "2026-12-18T19:42:39.778Z"
   }
 }
