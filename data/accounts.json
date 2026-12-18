@@ -968,5 +968,15 @@
     "passwordHash": "f31a7802face5908c3c3a46f8483ca4f6bc7cd3b9df459a071059b1acbaa7cded8a58638435f85ca830456e66546c416af3e8d0ee303d06fa4ec969352471708",
     "profileImage": "",
     "createdAt": "2026-12-18T20:45:24.871Z"
+  },
+  "brightphilipwww@gmail.com": {
+    "fullName": "Bright philip",
+    "email": "brightphilipwww@gmail.com",
+    "country": "NG",
+    "phone": "08168211729",
+    "passwordSalt": "a924032092007895bb8ed787826bf415",
+    "passwordHash": "49e94cd686749044e00ff4af70828b196f202d79f69e54f22831f2b151628c20814e028846f03a7572c86114c5443daee66b1230fae9807f8f023f92c917cbd8",
+    "profileImage": "",
+    "createdAt": "2026-12-18T20:47:14.189Z"
   }
 }
