@@ -2,6 +2,15 @@
   "version": 1,
   "posts": [
     {
+      "id": "94931301-139f-4523-9909-15064301a169",
+      "brandId": "okash",
+      "mediaType": "image",
+      "mediaUrl": "https://i.postimg.cc/7hYCxCWn/IMG-9198.jpg",
+      "caption": "",
+      "active": true,
+      "createdAt": "2026-12-18T15:36:05.182Z"
+    },
+    {
       "id": "38008682-0094-4835-9e53-37fd4dbd5901",
       "brandId": "sun-king",
       "mediaType": "image",
