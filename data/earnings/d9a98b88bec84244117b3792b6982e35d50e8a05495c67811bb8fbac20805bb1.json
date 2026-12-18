@@ -1,0 +1,20 @@
+{
+  "email": "temidayomorenikeji29@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 5862.68,
+    "total": 5862.68
+  },
+  "transactions": [
+    {
+      "id": "bokku:72d6f858-56a8-4d26-8453-7d067b6b94c7",
+      "type": "video",
+      "amount": 5862.68,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:07:06.972Z"
+    }
+  ],
+  "updatedAt": "2026-12-18T20:07:06.972Z"
+}
