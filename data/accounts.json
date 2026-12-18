@@ -758,5 +758,15 @@
     "passwordHash": "e2bf51929bd086bc7b3da41998521a41f0af759a6e34b845e8ccb4877e99191ee8f9d882bf21f4f6a739fca89404c38eb128d549577447cc0a01157537e3ce18",
     "profileImage": "",
     "createdAt": "2026-12-18T19:49:15.239Z"
+  },
+  "lojayyoungboi@gmail.com": {
+    "fullName": "Benjamin Kelly",
+    "email": "lojayyoungboi@gmail.com",
+    "country": "NG",
+    "phone": "08153046446",
+    "passwordSalt": "dab3a2b8f7e3ad0c834f7bdc79c7f33e",
+    "passwordHash": "c1c9b4c26eeeda0918b57c47a99301e88fd6287b9fe02650cf51e462632aec80b15ff07cf6f4e54893720276f3bf9c7e18c4d6dbc47ae1a438d67451a91a7dc4",
+    "profileImage": "",
+    "createdAt": "2026-12-18T19:50:23.613Z"
   }
 }
