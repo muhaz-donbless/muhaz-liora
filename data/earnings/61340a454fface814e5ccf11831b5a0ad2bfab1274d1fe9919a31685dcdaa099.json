@@ -1,0 +1,100 @@
+{
+  "email": "dansuifeoluwa6@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 14250,
+    "video": 45923.17,
+    "total": 60173.17
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1797627824062",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T21:07:18.141Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797627837191",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T21:07:18.141Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797627847295",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T21:07:18.141Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797627856084",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T21:07:18.141Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797627864406",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T21:07:18.141Z"
+    },
+    {
+      "id": "opay:95905c29-9480-4cdf-aabd-3f5a47c208a5",
+      "type": "video",
+      "amount": 7618.45,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T21:07:18.141Z"
+    },
+    {
+      "id": "moniepoint:1a66c712-cbcc-434b-867f-96537c4adbb1",
+      "type": "video",
+      "amount": 9420.08,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T21:07:18.141Z"
+    },
+    {
+      "id": "indomie:ce3c4706-e39d-4796-9154-c0ef288ad3c7",
+      "type": "video",
+      "amount": 8797.97,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T21:07:18.141Z"
+    },
+    {
+      "id": "palmpay:e31aae3a-fcd8-4b7c-9fad-5a252e0e1792",
+      "type": "video",
+      "amount": 6020.2,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T21:07:18.141Z"
+    },
+    {
+      "id": "interswitch:e9800583-298c-4806-914a-bb03f4bb9732",
+      "type": "video",
+      "amount": 6973.58,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T21:07:18.141Z"
+    },
+    {
+      "id": "bokku:72d6f858-56a8-4d26-8453-7d067b6b94c7",
+      "type": "video",
+      "amount": 7092.89,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-18T21:07:18.141Z"
+    }
+  ],
+  "updatedAt": "2026-12-18T21:07:18.141Z"
+}
