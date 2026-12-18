@@ -1,0 +1,52 @@
+{
+  "email": "a65517645@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 14250,
+    "video": 0,
+    "total": 14250
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1797627305248",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:58:17.795Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797627316181",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:58:17.795Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797627329081",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:58:17.795Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797627353164",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:58:17.795Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797627369471",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:58:17.795Z"
+    }
+  ],
+  "updatedAt": "2026-12-18T20:58:17.795Z"
+}
