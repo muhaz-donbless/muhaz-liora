@@ -1,0 +1,52 @@
+{
+  "email": "onyinyeumeadi40@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 14250,
+    "video": 0,
+    "total": 14250
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1797625672239",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:31:29.534Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797625688998",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:31:29.534Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797625708167",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:31:29.534Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797625731279",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:31:29.534Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797625755192",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-18T20:31:29.534Z"
+    }
+  ],
+  "updatedAt": "2026-12-18T20:31:29.534Z"
+}
