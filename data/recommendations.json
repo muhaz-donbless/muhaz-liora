@@ -34,5 +34,23 @@
     ],
     "reward": 2850,
     "updatedAt": "2026-12-18T14:56:38.267Z"
+  },
+  "creator-3": {
+    "creatorId": "creator-3",
+    "creatorName": "Two Glazzes",
+    "products": [
+      {
+        "name": "WHATSAPP",
+        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-3-28bbb6ce-f4cb-4c67-ba43-90d2c363a7f2-product-1.jpg",
+        "imagePath": "uploads/recommendations/creator-3-28bbb6ce-f4cb-4c67-ba43-90d2c363a7f2-product-1.jpg"
+      },
+      {
+        "name": "META MESSENGER",
+        "image": "https://raw.githubusercontent.com/muhaz-donbless/muhaz-liora/main/uploads/recommendations/creator-3-28bbb6ce-f4cb-4c67-ba43-90d2c363a7f2-product-2.jpg",
+        "imagePath": "uploads/recommendations/creator-3-28bbb6ce-f4cb-4c67-ba43-90d2c363a7f2-product-2.jpg"
+      }
+    ],
+    "reward": 2850,
+    "updatedAt": "2026-12-18T14:58:37.350Z"
   }
 }
