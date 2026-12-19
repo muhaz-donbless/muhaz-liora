@@ -2,9 +2,9 @@
   "email": "jumokeakinjisola@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 17100,
+    "leisure": 31350,
     "video": 29389.65,
-    "total": 46489.65
+    "total": 60739.65
   },
   "transactions": [
     {
@@ -86,7 +86,47 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-18T21:44:15.655Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797665427372",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T07:32:36.991Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797665453017",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T07:32:36.991Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797665465313",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T07:32:36.991Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797665483795",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T07:32:36.991Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797665491322",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T07:32:36.991Z"
     }
   ],
-  "updatedAt": "2026-12-18T21:44:15.655Z"
+  "updatedAt": "2026-12-19T07:32:36.991Z"
 }
