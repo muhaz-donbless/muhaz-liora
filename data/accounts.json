@@ -1118,5 +1118,15 @@
     "passwordHash": "714c9c2b51c32e9a0b9f486f8da5371a2852cea42ab43efc25b26d5b416070cfaba794384427a750fa1ea320458edad94781c33a6325074ae65ac92e4eb8f112",
     "profileImage": "",
     "createdAt": "2026-12-19T04:24:24.504Z"
+  },
+  "sulaimanabdulrazaq415@gmail.com": {
+    "fullName": "Sulaiman Abdulrazaq",
+    "email": "sulaimanabdulrazaq415@gmail.com",
+    "country": "NG",
+    "phone": "08119573280",
+    "passwordSalt": "d73e0a626ebf2951a3358dabc2982a3b",
+    "passwordHash": "65c291efb374c257dfd998fcafbaaddd65c65cad7ea9f7802511070b485e5ad3158ee2d92fcc0d79ad08d1c79212ee70134b5505c8ba24bec8c8a25a0bb63396",
+    "profileImage": "",
+    "createdAt": "2026-12-19T05:31:20.381Z"
   }
 }
