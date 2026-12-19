@@ -1158,5 +1158,15 @@
     "passwordHash": "45d8911ffb2fb1230e7fd9e258546f5fcf5716a84ebdd03488cf832c60edc3a874af1c8d5c6e74fb163ad76e84fd667d98ed61ad9fa1611bc241f6370452fa82",
     "profileImage": "",
     "createdAt": "2026-12-19T07:28:45.850Z"
+  },
+  "adakuogechi225@gmail.com": {
+    "fullName": "Ebirim Blessing Ogechi",
+    "email": "adakuogechi225@gmail.com",
+    "country": "NG",
+    "phone": "09039704563",
+    "passwordSalt": "7ef87932e60805e49fe50800fcd40bf2",
+    "passwordHash": "4d53af54148a993317a59ff74f87ba9cde2a303d4e3a048bde45f64918c881785bc4773cbb72108693652102dc7c18bdcbd7e6defc9c9801cd2d8855731e6376",
+    "profileImage": "",
+    "createdAt": "2026-12-19T07:33:52.581Z"
   }
 }
