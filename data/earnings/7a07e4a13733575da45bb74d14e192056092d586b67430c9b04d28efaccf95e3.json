@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 28500,
-    "video": 40705.78,
-    "total": 69205.78
+    "video": 79082.34999999999,
+    "total": 107582.34999999998
   },
   "transactions": [
     {
@@ -134,7 +134,47 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-19T08:04:28.708Z"
+    },
+    {
+      "id": "gtbank:4b55bd1a-3068-43b3-a10e-325b07646c4d",
+      "type": "video",
+      "amount": 7235.79,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:06:33.512Z"
+    },
+    {
+      "id": "firstbank:287a8c41-bc32-42cb-abc9-78877ead08b0",
+      "type": "video",
+      "amount": 5126.28,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:06:33.512Z"
+    },
+    {
+      "id": "sun-king:38008682-0094-4835-9e53-37fd4dbd5901",
+      "type": "video",
+      "amount": 6633.04,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:06:33.512Z"
+    },
+    {
+      "id": "sterling-bank:4c250b4e-7799-47e4-bb39-15b839c8982e",
+      "type": "video",
+      "amount": 9841.9,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:06:33.512Z"
+    },
+    {
+      "id": "chowdeck:cb6186eb-04e9-4ea0-af4b-a8393094680c",
+      "type": "video",
+      "amount": 9539.56,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:06:33.512Z"
     }
   ],
-  "updatedAt": "2026-12-19T08:04:28.708Z"
+  "updatedAt": "2026-12-19T08:06:33.512Z"
 }
