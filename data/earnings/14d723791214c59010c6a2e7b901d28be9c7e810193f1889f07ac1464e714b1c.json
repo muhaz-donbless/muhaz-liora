@@ -2,9 +2,9 @@
   "email": "oniinwelcome874@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 14250,
+    "leisure": 28500,
     "video": 83676.56,
-    "total": 97926.56
+    "total": 112176.56
   },
   "transactions": [
     {
@@ -142,7 +142,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-19T10:57:06.965Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797677843882",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T11:02:32.571Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797677852703",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T11:02:32.571Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797677858214",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T11:02:32.571Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797677870010",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T11:02:32.571Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797677878947",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T11:02:32.571Z"
     }
   ],
-  "updatedAt": "2026-12-19T10:57:06.965Z"
+  "updatedAt": "2026-12-19T11:02:32.571Z"
 }
