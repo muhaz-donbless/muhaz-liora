@@ -1,0 +1,28 @@
+{
+  "email": "nkeadidorcas@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 5700,
+    "video": 0,
+    "total": 5700
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-2:1797687601143",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T13:42:40.266Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797687662431",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T13:42:40.266Z"
+    }
+  ],
+  "updatedAt": "2026-12-19T13:42:40.266Z"
+}
