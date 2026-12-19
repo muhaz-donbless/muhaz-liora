@@ -1298,5 +1298,15 @@
     "passwordHash": "aacb2268ba2598b688bdc9171aca5dc6a8486d10bcd88836776173646cd8ce31c13033741121f6aa89ec2a0ef94e914136d04297fc306f05f739e128e0f7b6c7",
     "profileImage": "",
     "createdAt": "2026-12-19T10:10:12.407Z"
+  },
+  "taiwousmansanusi@gmail.com": {
+    "fullName": "Taiwo Usman Sanusi",
+    "email": "taiwousmansanusi@gmail.com",
+    "country": "NG",
+    "phone": "09135411299",
+    "passwordSalt": "6acec24d8f08b0797c5a354a50519d7c",
+    "passwordHash": "c6ced2342f521295f40ef73afcf5cacb79b5bb4ff8e564650d1b3237595b7c8d81634ad742dfdefbac826e299cdd02b4e4f0f275eedff7a2806051da53d67687",
+    "profileImage": "",
+    "createdAt": "2026-12-19T10:18:44.870Z"
   }
 }
