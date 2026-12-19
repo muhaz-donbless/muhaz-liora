@@ -1328,5 +1328,15 @@
     "passwordHash": "6194b0638461219b7b4c61f1a2cb6faee0c19177be2d0e8a594286a322fea2906a21476246bd465b1fa5f8c1aa9a4fce48fab14cc4b30042833795355ac10265",
     "profileImage": "",
     "createdAt": "2026-12-19T11:12:14.357Z"
+  },
+  "taiyeabdulganiyu220@gmail.com": {
+    "fullName": "Taiye aremu",
+    "email": "taiyeabdulganiyu220@gmail.com",
+    "country": "NG",
+    "phone": "08106443919",
+    "passwordSalt": "04b4a8a48354ddac7d896ca3b8e0e657",
+    "passwordHash": "0d5f81e0ab5689db75b1325d34122470c77838dd0cafa9917c87d94c0cfd2942c42f1465335aaa331871c06b4f2aa02ea10f4ad13607f9a43f59eb9de61d805f",
+    "profileImage": "",
+    "createdAt": "2026-12-19T11:31:27.729Z"
   }
 }
