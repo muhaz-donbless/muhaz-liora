@@ -1098,5 +1098,15 @@
     "passwordHash": "f46d61cd91b386598025a16df9de078a7d3690717eb1dd28a089d9e91756bff50961f24388735f9b678a61c4b39af1beac36f9a8f68ab7b85b24aba831e6267e",
     "profileImage": "",
     "createdAt": "2026-12-19T01:04:00.712Z"
+  },
+  "christabelugbem1@gmail.com": {
+    "fullName": "Christabel Beyin-Ujeso Ugbem",
+    "email": "christabelugbem1@gmail.com",
+    "country": "NG",
+    "phone": "08030521065",
+    "passwordSalt": "bb49d25ed28474532abe38e696f0017b",
+    "passwordHash": "592750eb3ca79c14d23d9919ec757a9020d86dcc0f239ec4c8405fa7d6326a7d485a0c7a43de03839375e7589ba8c6d24ae31a0301474e495ac4942e5e25f3c3",
+    "profileImage": "",
+    "createdAt": "2026-12-19T04:09:59.112Z"
   }
 }
