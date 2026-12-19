@@ -1428,5 +1428,15 @@
     "passwordHash": "4df0837748b48733687f44cd0c658f92849ba3e53bb13dc628ac7909ae514f95c7e7c1af1ad219494bbdea7db3e82261ec10b0eccd3ec8e9fbcc20cba0e63eb6",
     "profileImage": "",
     "createdAt": "2026-12-19T17:49:27.074Z"
+  },
+  "pascalineugochi7@gmail.com": {
+    "fullName": "Onyeadumarakwe Pascaline Ugochi",
+    "email": "pascalineugochi7@gmail.com",
+    "country": "NG",
+    "phone": "09135112872",
+    "passwordSalt": "ab2a6fc1770d865ed4d69d29b8f5a168",
+    "passwordHash": "02440434514e8c17005b1c1fd55a45900c1e8f4af0f3003714dc71962c572feb5f2886af76d289279f3218ac2ff40ba10d7768ab3871bed97942483dc4e49192",
+    "profileImage": "",
+    "createdAt": "2026-12-19T19:16:24.703Z"
   }
 }
