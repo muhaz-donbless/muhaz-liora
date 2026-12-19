@@ -2,9 +2,9 @@
   "email": "gracegbemisola622@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 14250,
+    "leisure": 28500,
     "video": 47479.58,
-    "total": 61729.58
+    "total": 75979.58
   },
   "transactions": [
     {
@@ -94,7 +94,47 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-18T20:45:32.000Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797668988320",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:30:54.757Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797669000670",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:30:54.758Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797669007802",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:30:54.758Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797669016648",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:30:54.758Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797669023709",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:30:54.758Z"
     }
   ],
-  "updatedAt": "2026-12-18T20:45:32.000Z"
+  "updatedAt": "2026-12-19T08:30:54.758Z"
 }
