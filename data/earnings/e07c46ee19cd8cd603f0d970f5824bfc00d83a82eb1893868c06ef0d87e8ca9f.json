@@ -2,9 +2,9 @@
   "email": "jenniferamarachi246@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 14250,
+    "leisure": 28500,
     "video": 83551.18,
-    "total": 97801.18
+    "total": 112051.18
   },
   "transactions": [
     {
@@ -142,7 +142,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-19T05:40:52.213Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797659061763",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T05:47:35.980Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797659072264",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T05:47:35.980Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797659078279",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T05:47:35.980Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797659087375",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T05:47:35.980Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797659092286",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T05:47:35.980Z"
     }
   ],
-  "updatedAt": "2026-12-19T05:40:52.213Z"
+  "updatedAt": "2026-12-19T05:47:35.980Z"
 }
