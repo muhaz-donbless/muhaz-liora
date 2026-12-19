@@ -1,0 +1,60 @@
+{
+  "email": "confidencebenonyewuchi@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 46701.87,
+    "total": 46701.87
+  },
+  "transactions": [
+    {
+      "id": "chowdeck:cb6186eb-04e9-4ea0-af4b-a8393094680c",
+      "type": "video",
+      "amount": 8973.58,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T15:31:59.336Z"
+    },
+    {
+      "id": "dangote:7f6b5c41-374a-4ff2-9c1c-0bc44b5f8a5e",
+      "type": "video",
+      "amount": 8584.89,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T15:31:59.336Z"
+    },
+    {
+      "id": "gtbank:4b55bd1a-3068-43b3-a10e-325b07646c4d",
+      "type": "video",
+      "amount": 6017.26,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T15:31:59.336Z"
+    },
+    {
+      "id": "access-bank:3142018a-ab54-4646-9663-8b9f752e82dd",
+      "type": "video",
+      "amount": 7004.5,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T15:31:59.336Z"
+    },
+    {
+      "id": "firstbank:287a8c41-bc32-42cb-abc9-78877ead08b0",
+      "type": "video",
+      "amount": 8062.46,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T15:31:59.336Z"
+    },
+    {
+      "id": "zenith-bank:29e4e65c-ce44-40d2-9d2c-edd14d26866e",
+      "type": "video",
+      "amount": 8059.18,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T15:31:59.336Z"
+    }
+  ],
+  "updatedAt": "2026-12-19T15:31:59.336Z"
+}
