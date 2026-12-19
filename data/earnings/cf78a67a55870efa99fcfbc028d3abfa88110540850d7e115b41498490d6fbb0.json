@@ -2,9 +2,9 @@
   "email": "rexrichie88@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 11400,
+    "leisure": 14250,
     "video": 0,
-    "total": 11400
+    "total": 14250
   },
   "transactions": [
     {
@@ -38,7 +38,15 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-19T14:10:45.240Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797689450584",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T15:00:55.974Z"
     }
   ],
-  "updatedAt": "2026-12-19T14:10:45.240Z"
+  "updatedAt": "2026-12-19T15:00:55.974Z"
 }
