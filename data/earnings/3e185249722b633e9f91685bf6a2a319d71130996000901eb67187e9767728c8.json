@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 14250,
-    "video": 24270.3,
-    "total": 38520.3
+    "video": 45790.49,
+    "total": 60040.49
   },
   "transactions": [
     {
@@ -70,7 +70,31 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-19T12:32:40.959Z"
+    },
+    {
+      "id": "okash:94931301-139f-4523-9909-15064301a169",
+      "type": "video",
+      "amount": 8611.09,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T12:34:43.644Z"
+    },
+    {
+      "id": "indomie:ce3c4706-e39d-4796-9154-c0ef288ad3c7",
+      "type": "video",
+      "amount": 5639.21,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T12:34:43.644Z"
+    },
+    {
+      "id": "access-bank:3142018a-ab54-4646-9663-8b9f752e82dd",
+      "type": "video",
+      "amount": 7269.89,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T12:34:43.644Z"
     }
   ],
-  "updatedAt": "2026-12-19T12:32:40.959Z"
+  "updatedAt": "2026-12-19T12:34:43.644Z"
 }
