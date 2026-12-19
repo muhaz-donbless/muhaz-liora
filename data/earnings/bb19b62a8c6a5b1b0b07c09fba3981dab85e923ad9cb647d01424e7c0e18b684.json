@@ -1,0 +1,20 @@
+{
+  "email": "chimamandachukwuma370@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 7439.21,
+    "total": 7439.21
+  },
+  "transactions": [
+    {
+      "id": "moniepoint:1a66c712-cbcc-434b-867f-96537c4adbb1",
+      "type": "video",
+      "amount": 7439.21,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:49:45.722Z"
+    }
+  ],
+  "updatedAt": "2026-12-19T08:49:45.722Z"
+}
