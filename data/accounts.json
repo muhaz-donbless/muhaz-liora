@@ -1178,5 +1178,15 @@
     "passwordHash": "f8a5c822d9b831c6c06d81ed663df6d8ccfd3ab8347f5edbfa98288d15d6842522e83f839701083a4dcee39e1418424ae124cb6304af5d7c7dd335cc6ac077ce",
     "profileImage": "",
     "createdAt": "2026-12-19T08:07:39.252Z"
+  },
+  "jchinenye301@gmail.com": {
+    "fullName": "Judith josephat chinenye",
+    "email": "jchinenye301@gmail.com",
+    "country": "NG",
+    "phone": "08145783986",
+    "passwordSalt": "caec5074ecb34258083dce4d6d171592",
+    "passwordHash": "a0f1550b27118c34ab91a1314908f21076f726afe414abc0ec4bb4ac47c03c490b27834ba6cec1f0212e62bed012f1b24d6fff923b58dd884fe9e29c27b18b6c",
+    "profileImage": "",
+    "createdAt": "2026-12-19T08:16:51.081Z"
   }
 }
