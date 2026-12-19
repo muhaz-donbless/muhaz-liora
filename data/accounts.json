@@ -1358,5 +1358,15 @@
     "passwordHash": "e795a9a3a0361de40006a712152eb2655bafd6b8e9f5697dd5287b55dca61a5bd379598b970187e91737fb8e1ec2c02dc848127392e6cdde8707f6ddc7321947",
     "profileImage": "",
     "createdAt": "2026-12-19T12:29:17.929Z"
+  },
+  "anikerufus9@gmail.com": {
+    "fullName": "Abang Rufus",
+    "email": "anikerufus9@gmail.com",
+    "country": "NG",
+    "phone": "09026059961",
+    "passwordSalt": "0d141f269486979ba6021207bb77b8ca",
+    "passwordHash": "c77eaf67dd0ae3c18293389416e81ae43c5870532486f88cdb914fe5704bf7d5b3c3ffd6aa569cb18bb6beb8686b16a818786d46d61567e8f48748bc50541889",
+    "profileImage": "",
+    "createdAt": "2026-12-19T13:15:25.868Z"
   }
 }
