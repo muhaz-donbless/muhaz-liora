@@ -1,0 +1,52 @@
+{
+  "email": "pascalineugochi7@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 14250,
+    "video": 0,
+    "total": 14250
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1797707661437",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T19:18:18.760Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797707677266",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T19:18:18.760Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797707686230",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T19:18:18.760Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797707699831",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T19:18:18.760Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797707709348",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T19:18:18.760Z"
+    }
+  ],
+  "updatedAt": "2026-12-19T19:18:18.760Z"
+}
