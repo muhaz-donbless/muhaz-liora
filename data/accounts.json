@@ -1168,5 +1168,15 @@
     "passwordHash": "4d53af54148a993317a59ff74f87ba9cde2a303d4e3a048bde45f64918c881785bc4773cbb72108693652102dc7c18bdcbd7e6defc9c9801cd2d8855731e6376",
     "profileImage": "",
     "createdAt": "2026-12-19T07:33:52.581Z"
+  },
+  "esthernworie302@gmail.com": {
+    "fullName": "Nworie Esther",
+    "email": "esthernworie302@gmail.com",
+    "country": "NG",
+    "phone": "08032311867",
+    "passwordSalt": "7c8185869f4ca8e34b6aa7775bc9ac41",
+    "passwordHash": "f8a5c822d9b831c6c06d81ed663df6d8ccfd3ab8347f5edbfa98288d15d6842522e83f839701083a4dcee39e1418424ae124cb6304af5d7c7dd335cc6ac077ce",
+    "profileImage": "",
+    "createdAt": "2026-12-19T08:07:39.252Z"
   }
 }
