@@ -2,9 +2,9 @@
   "email": "jchinenye301@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 2850,
-    "video": 0,
-    "total": 2850
+    "leisure": 14250,
+    "video": 18994.31,
+    "total": 33244.310000000005
   },
   "transactions": [
     {
@@ -14,7 +14,63 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-19T08:27:16.253Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797668849438",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:31:31.778Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797668881379",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:31:31.778Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797668905673",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:31:31.778Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797668919682",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:31:31.778Z"
+    },
+    {
+      "id": "opay:95905c29-9480-4cdf-aabd-3f5a47c208a5",
+      "type": "video",
+      "amount": 6384.65,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:31:31.778Z"
+    },
+    {
+      "id": "moniepoint:1a66c712-cbcc-434b-867f-96537c4adbb1",
+      "type": "video",
+      "amount": 5591.52,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:31:31.778Z"
+    },
+    {
+      "id": "okash:94931301-139f-4523-9909-15064301a169",
+      "type": "video",
+      "amount": 7018.14,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:31:31.778Z"
     }
   ],
-  "updatedAt": "2026-12-19T08:27:16.253Z"
+  "updatedAt": "2026-12-19T08:31:31.778Z"
 }
