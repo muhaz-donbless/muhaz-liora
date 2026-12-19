@@ -2,9 +2,9 @@
   "email": "maimunatmahmud10@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 56250,
-    "video": 227024.69000000003,
-    "total": 283274.69
+    "leisure": 70500,
+    "video": 306105.07,
+    "total": 376605.06999999995
   },
   "transactions": [
     {
@@ -390,7 +390,135 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-19T23:02:38.447Z"
+    },
+    {
+      "id": "opay:95905c29-9480-4cdf-aabd-3f5a47c208a5",
+      "type": "video",
+      "amount": 5949.43,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T23:05:44.313Z"
+    },
+    {
+      "id": "moniepoint:1a66c712-cbcc-434b-867f-96537c4adbb1",
+      "type": "video",
+      "amount": 8058.98,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T23:05:44.313Z"
+    },
+    {
+      "id": "indomie:ce3c4706-e39d-4796-9154-c0ef288ad3c7",
+      "type": "video",
+      "amount": 8492.62,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T23:05:44.313Z"
+    },
+    {
+      "id": "dangote:7f6b5c41-374a-4ff2-9c1c-0bc44b5f8a5e",
+      "type": "video",
+      "amount": 6223.32,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T23:05:44.313Z"
+    },
+    {
+      "id": "access-bank:3142018a-ab54-4646-9663-8b9f752e82dd",
+      "type": "video",
+      "amount": 5521.67,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T23:05:44.313Z"
+    },
+    {
+      "id": "firstbank:287a8c41-bc32-42cb-abc9-78877ead08b0",
+      "type": "video",
+      "amount": 6105.94,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T23:05:44.313Z"
+    },
+    {
+      "id": "gtbank:4b55bd1a-3068-43b3-a10e-325b07646c4d",
+      "type": "video",
+      "amount": 6866.45,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T23:05:44.313Z"
+    },
+    {
+      "id": "okash:94931301-139f-4523-9909-15064301a169",
+      "type": "video",
+      "amount": 7221.86,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T23:05:44.313Z"
+    },
+    {
+      "id": "bokku:72d6f858-56a8-4d26-8453-7d067b6b94c7",
+      "type": "video",
+      "amount": 6698.35,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T23:05:44.313Z"
+    },
+    {
+      "id": "sun-king:38008682-0094-4835-9e53-37fd4dbd5901",
+      "type": "video",
+      "amount": 8401.86,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T23:05:44.313Z"
+    },
+    {
+      "id": "chowdeck:cb6186eb-04e9-4ea0-af4b-a8393094680c",
+      "type": "video",
+      "amount": 9539.9,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T23:05:44.313Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797721476034",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T23:05:44.313Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797721481384",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T23:05:44.313Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797721490310",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T23:05:44.313Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797721500931",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T23:05:44.313Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797721506084",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T23:05:44.313Z"
     }
   ],
-  "updatedAt": "2026-12-19T23:02:38.447Z"
+  "updatedAt": "2026-12-19T23:05:44.313Z"
 }
