@@ -1,0 +1,60 @@
+{
+  "email": "abieyuwauwangue477@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 14250,
+    "video": 6747.13,
+    "total": 20997.13
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1797709584459",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T19:47:39.523Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797709599715",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T19:47:39.523Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797709611462",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T19:47:39.523Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797709619793",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T19:47:39.523Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797709630089",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T19:47:39.523Z"
+    },
+    {
+      "id": "chowdeck:cb6186eb-04e9-4ea0-af4b-a8393094680c",
+      "type": "video",
+      "amount": 6747.13,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T19:47:39.523Z"
+    }
+  ],
+  "updatedAt": "2026-12-19T19:47:39.523Z"
+}
