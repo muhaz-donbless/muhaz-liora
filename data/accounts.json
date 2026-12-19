@@ -1288,5 +1288,15 @@
     "passwordHash": "79eea63c09b36067f8a0f3598c56a2ef9489ef5dda5f69214f506a296c0122e71d8494b1294bc2f82f5c2ad5dd37c4c4a0d430467e1701b736f7afd2c792aef6",
     "profileImage": "",
     "createdAt": "2026-12-19T09:49:59.946Z"
+  },
+  "afolabirachealb@gmail.com": {
+    "fullName": "Afolabi Racheal",
+    "email": "afolabirachealb@gmail.com",
+    "country": "NG",
+    "phone": "09027391462",
+    "passwordSalt": "4f9e707ddb9f23c4eab071f6c66de813",
+    "passwordHash": "aacb2268ba2598b688bdc9171aca5dc6a8486d10bcd88836776173646cd8ce31c13033741121f6aa89ec2a0ef94e914136d04297fc306f05f739e128e0f7b6c7",
+    "profileImage": "",
+    "createdAt": "2026-12-19T10:10:12.407Z"
   }
 }
