@@ -2,9 +2,9 @@
   "email": "junneymiracle@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 14250,
-    "video": 34454.700000000004,
-    "total": 48704.7
+    "leisure": 28500,
+    "video": 47488.630000000005,
+    "total": 75988.62999999999
   },
   "transactions": [
     {
@@ -86,7 +86,63 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-18T20:39:51.919Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797669464715",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:40:30.818Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797669470195",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:40:30.818Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797669477145",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:40:30.818Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797669482707",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:40:30.818Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797669489466",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:40:30.818Z"
+    },
+    {
+      "id": "gtbank:4b55bd1a-3068-43b3-a10e-325b07646c4d",
+      "type": "video",
+      "amount": 5270.12,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:40:30.818Z"
+    },
+    {
+      "id": "remita:40bdc4ad-9d85-4e10-9c8b-1fc6caa9d1ce",
+      "type": "video",
+      "amount": 7763.81,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:40:30.818Z"
     }
   ],
-  "updatedAt": "2026-12-18T20:39:51.919Z"
+  "updatedAt": "2026-12-19T08:40:30.818Z"
 }
