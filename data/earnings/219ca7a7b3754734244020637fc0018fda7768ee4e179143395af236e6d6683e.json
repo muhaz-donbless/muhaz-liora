@@ -1,0 +1,20 @@
+{
+  "email": "babalolaelizabethyetunde@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 9512.74,
+    "total": 9512.74
+  },
+  "transactions": [
+    {
+      "id": "opay:95905c29-9480-4cdf-aabd-3f5a47c208a5",
+      "type": "video",
+      "amount": 9512.74,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T14:22:08.526Z"
+    }
+  ],
+  "updatedAt": "2026-12-19T14:22:08.526Z"
+}
