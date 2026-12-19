@@ -2,9 +2,9 @@
   "email": "idaraegbelelo@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 14250,
+    "leisure": 28500,
     "video": 41787.76,
-    "total": 56037.76
+    "total": 70287.76000000001
   },
   "transactions": [
     {
@@ -86,7 +86,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-18T20:16:14.150Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797668040336",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:15:06.543Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797668047702",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:15:06.543Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797668063816",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:15:06.543Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797668082114",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:15:06.543Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797668088438",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:15:06.543Z"
     }
   ],
-  "updatedAt": "2026-12-18T20:16:14.150Z"
+  "updatedAt": "2026-12-19T08:15:06.543Z"
 }
