@@ -1188,5 +1188,15 @@
     "passwordHash": "a0f1550b27118c34ab91a1314908f21076f726afe414abc0ec4bb4ac47c03c490b27834ba6cec1f0212e62bed012f1b24d6fff923b58dd884fe9e29c27b18b6c",
     "profileImage": "",
     "createdAt": "2026-12-19T08:16:51.081Z"
+  },
+  "oluwatakoni@gmail.com": {
+    "fullName": "Akoni Oluwatoyin lydia",
+    "email": "oluwatakoni@gmail.com",
+    "country": "NG",
+    "phone": "08167941858",
+    "passwordSalt": "6d61fc90d04b37d7764daecaa86283c9",
+    "passwordHash": "207fa42a7c8ec8dd3b274c7ece8ae6e4f7c7e179cc8a429acf4662d4a306548108c5c38ec407fe2d9e8b2ed626bcb1e90892ecd41bd215b30002f392599a9e7f",
+    "profileImage": "",
+    "createdAt": "2026-12-19T08:42:55.301Z"
   }
 }
