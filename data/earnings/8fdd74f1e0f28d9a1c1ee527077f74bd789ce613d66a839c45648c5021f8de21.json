@@ -2,9 +2,9 @@
   "email": "afolabirachealb@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 5700,
+    "leisure": 8550,
     "video": 8998.66,
-    "total": 14698.66
+    "total": 17548.66
   },
   "transactions": [
     {
@@ -30,7 +30,15 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-19T10:19:05.109Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797675549604",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T10:20:43.818Z"
     }
   ],
-  "updatedAt": "2026-12-19T10:19:05.109Z"
+  "updatedAt": "2026-12-19T10:20:43.818Z"
 }
