@@ -1138,5 +1138,15 @@
     "passwordHash": "6556304946fb66ca9eb4d107e0eb4ab105304024483002fe1f98419d9f5aafbe05fb46fa7a581eb2807dca604901bf73ce124d40c032be6e4a62054772e23e0c",
     "profileImage": "",
     "createdAt": "2026-12-19T07:02:32.142Z"
+  },
+  "comfortkingsley81@gmail.com": {
+    "fullName": "Effiong Comfort",
+    "email": "comfortkingsley81@gmail.com",
+    "country": "NG",
+    "phone": "08100680927",
+    "passwordSalt": "29a3b6645ea0da9f8748813b5fa69b67",
+    "passwordHash": "5cb82fa3d033ba02c1655a6e57cebe8fafa632f9595b2fb142ec3dd087b5bf819f076b38fe095da8f7ded58493ec3558cc58f24f5aeefd34857451afe1a721d7",
+    "profileImage": "",
+    "createdAt": "2026-12-19T07:14:29.298Z"
   }
 }
