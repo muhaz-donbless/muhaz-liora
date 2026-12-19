@@ -1468,5 +1468,15 @@
     "passwordHash": "5bdd534f5eccab3ee1728a39d2a26aec64105ab5062aaecf0755da842b2a61015ac4762112796406c732f8018d183aa5132fb1c052ec5c0b811fc392b668b201",
     "profileImage": "",
     "createdAt": "2026-12-19T19:38:35.885Z"
+  },
+  "prettypresh154@gmail.com": {
+    "fullName": "Godwin Rejoice",
+    "email": "prettypresh154@gmail.com",
+    "country": "NG",
+    "phone": "09075732482",
+    "passwordSalt": "e901afcb86b3bae0be40e397359b8b15",
+    "passwordHash": "eaf522567db6cc132cc236cb02292855ea29ddac33a78742d083c82bf6497900559d69bd045d3c9cd465c1fb745facb2059d811f3c62a67c695353b99855e7d4",
+    "profileImage": "",
+    "createdAt": "2026-12-19T19:47:54.755Z"
   }
 }
