@@ -1308,5 +1308,15 @@
     "passwordHash": "c6ced2342f521295f40ef73afcf5cacb79b5bb4ff8e564650d1b3237595b7c8d81634ad742dfdefbac826e299cdd02b4e4f0f275eedff7a2806051da53d67687",
     "profileImage": "",
     "createdAt": "2026-12-19T10:18:44.870Z"
+  },
+  "confidencebenonyewuchi@gmail.com": {
+    "fullName": "Confidence Ben onyewuchi",
+    "email": "confidencebenonyewuchi@gmail.com",
+    "country": "NG",
+    "phone": "09162505780",
+    "passwordSalt": "6cf1b46c6e1bf2ad5761bae78a520e31",
+    "passwordHash": "e2665f720fc4795622f951faefb3332d97b4cf0382526fd207234ab469ac46e865c622c7f2fba527d468ce492d85c4ad99b4570b975e46a7fa985aef6ae27603",
+    "profileImage": "",
+    "createdAt": "2026-12-19T10:43:51.246Z"
   }
 }
