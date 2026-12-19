@@ -1,0 +1,36 @@
+{
+  "email": "subairololade859@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 5700,
+    "video": 8489.95,
+    "total": 14189.95
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1797672044234",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T09:24:05.800Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797672071040",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T09:24:05.801Z"
+    },
+    {
+      "id": "opay:95905c29-9480-4cdf-aabd-3f5a47c208a5",
+      "type": "video",
+      "amount": 8489.95,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T09:24:05.801Z"
+    }
+  ],
+  "updatedAt": "2026-12-19T09:24:05.801Z"
+}
