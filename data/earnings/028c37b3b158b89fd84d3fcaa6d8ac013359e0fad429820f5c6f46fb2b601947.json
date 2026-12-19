@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 14250,
-    "video": 39755.14,
-    "total": 54005.14
+    "video": 84383.82,
+    "total": 98633.81999999999
   },
   "transactions": [
     {
@@ -94,7 +94,55 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-18T20:12:44.057Z"
+    },
+    {
+      "id": "chowdeck:cb6186eb-04e9-4ea0-af4b-a8393094680c",
+      "type": "video",
+      "amount": 8489.07,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:21:32.671Z"
+    },
+    {
+      "id": "okash:94931301-139f-4523-9909-15064301a169",
+      "type": "video",
+      "amount": 6882.75,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:21:32.671Z"
+    },
+    {
+      "id": "bokku:72d6f858-56a8-4d26-8453-7d067b6b94c7",
+      "type": "video",
+      "amount": 6564.87,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:21:32.671Z"
+    },
+    {
+      "id": "gtbank:4b55bd1a-3068-43b3-a10e-325b07646c4d",
+      "type": "video",
+      "amount": 6100.16,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:21:32.671Z"
+    },
+    {
+      "id": "access-bank:3142018a-ab54-4646-9663-8b9f752e82dd",
+      "type": "video",
+      "amount": 7495.05,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:21:32.671Z"
+    },
+    {
+      "id": "uba:b1e25968-f275-4155-97de-c84737b66f70",
+      "type": "video",
+      "amount": 9096.78,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:21:32.671Z"
     }
   ],
-  "updatedAt": "2026-12-18T20:12:44.057Z"
+  "updatedAt": "2026-12-19T08:21:32.671Z"
 }
