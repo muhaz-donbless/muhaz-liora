@@ -1388,5 +1388,15 @@
     "passwordHash": "4301726c112027b698f78e9abded8d491d50fb5308bda0a75077bcf98c0e754ad5035e0b69b5ebf7f8e1fc7bc67d7e33707d29c3048f7688dfb6ca46c5d797c9",
     "profileImage": "",
     "createdAt": "2026-12-19T13:43:57.055Z"
+  },
+  "rexrichie88@gmail.com": {
+    "fullName": "Emma Ukeme",
+    "email": "rexrichie88@gmail.com",
+    "country": "NG",
+    "phone": "07071480024",
+    "passwordSalt": "03abc50d11150d2460591e17d2a94b29",
+    "passwordHash": "66b5904a8c7568882bbf6a34703f9caa19057545993d5793a96902719578a717baac8f0b65093b833337ee8363f828f1c74477517eeee0e53e3f67db082b5185",
+    "profileImage": "",
+    "createdAt": "2026-12-19T13:45:55.307Z"
   }
 }
