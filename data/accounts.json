@@ -1368,5 +1368,15 @@
     "passwordHash": "c77eaf67dd0ae3c18293389416e81ae43c5870532486f88cdb914fe5704bf7d5b3c3ffd6aa569cb18bb6beb8686b16a818786d46d61567e8f48748bc50541889",
     "profileImage": "",
     "createdAt": "2026-12-19T13:15:25.868Z"
+  },
+  "nkeadidorcas@gmail.com": {
+    "fullName": "Dorcas Nkeadi",
+    "email": "nkeadidorcas@gmail.com",
+    "country": "NG",
+    "phone": "08163973185",
+    "passwordSalt": "8b69982ffc823b79561755087594145d",
+    "passwordHash": "95520465f232f12de86629ff74d4f4307abc11619f9957311cc5ea253fd2e4fc13d85bb639e9802d984399582865ee324c5112797cb86003dc52a387e118e943",
+    "profileImage": "",
+    "createdAt": "2026-12-19T13:37:48.999Z"
   }
 }
