@@ -1,0 +1,44 @@
+{
+  "email": "rexrichie88@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 11400,
+    "video": 0,
+    "total": 11400
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-2:1797689232820",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T14:10:45.240Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797689264266",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T14:10:45.240Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797689324229",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T14:10:45.240Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797689360240",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T14:10:45.240Z"
+    }
+  ],
+  "updatedAt": "2026-12-19T14:10:45.240Z"
+}
