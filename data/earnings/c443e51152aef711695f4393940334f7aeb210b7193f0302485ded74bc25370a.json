@@ -2,9 +2,9 @@
   "email": "ve7288822@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 14250,
+    "leisure": 25650,
     "video": 48198.81,
-    "total": 62448.81
+    "total": 73848.81
   },
   "transactions": [
     {
@@ -94,7 +94,39 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-18T20:22:44.608Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797703203365",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T18:00:30.900Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797703208757",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T18:00:30.900Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797703214774",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T18:00:30.900Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797703221702",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T18:00:30.900Z"
     }
   ],
-  "updatedAt": "2026-12-18T20:22:44.608Z"
+  "updatedAt": "2026-12-19T18:00:30.900Z"
 }
