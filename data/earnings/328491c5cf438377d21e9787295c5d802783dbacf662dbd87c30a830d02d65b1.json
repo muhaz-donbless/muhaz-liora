@@ -2,9 +2,9 @@
   "email": "akinolacaroline876@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 14250,
-    "video": 74363.28,
-    "total": 88613.28
+    "leisure": 28500,
+    "video": 86374.7,
+    "total": 114874.7
   },
   "transactions": [
     {
@@ -126,7 +126,63 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-19T07:58:55.362Z"
+    },
+    {
+      "id": "firstbank:287a8c41-bc32-42cb-abc9-78877ead08b0",
+      "type": "video",
+      "amount": 6165.76,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:02:05.528Z"
+    },
+    {
+      "id": "chowdeck:cb6186eb-04e9-4ea0-af4b-a8393094680c",
+      "type": "video",
+      "amount": 5845.66,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:02:05.528Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797667215876",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:02:05.528Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797667221296",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:02:05.528Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797667230866",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:02:05.528Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797667237635",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:02:05.528Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797667245967",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:02:05.528Z"
     }
   ],
-  "updatedAt": "2026-12-19T07:58:55.362Z"
+  "updatedAt": "2026-12-19T08:02:05.528Z"
 }
