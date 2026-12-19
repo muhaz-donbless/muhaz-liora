@@ -2,9 +2,9 @@
   "email": "cherryarikingenterprise@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 28500,
+    "leisure": 42750,
     "video": 44187.590000000004,
-    "total": 72687.59
+    "total": 86937.59
   },
   "transactions": [
     {
@@ -134,7 +134,47 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-19T08:09:28.599Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797722004709",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T23:19:07.752Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797722021221",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T23:19:07.752Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797722027245",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T23:19:07.752Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797722043634",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T23:19:07.752Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797722049958",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T23:19:07.752Z"
     }
   ],
-  "updatedAt": "2026-12-19T08:09:28.599Z"
+  "updatedAt": "2026-12-19T23:19:07.752Z"
 }
