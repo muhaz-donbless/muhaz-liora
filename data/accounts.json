@@ -1148,5 +1148,15 @@
     "passwordHash": "5cb82fa3d033ba02c1655a6e57cebe8fafa632f9595b2fb142ec3dd087b5bf819f076b38fe095da8f7ded58493ec3558cc58f24f5aeefd34857451afe1a721d7",
     "profileImage": "",
     "createdAt": "2026-12-19T07:14:29.298Z"
+  },
+  "bolaitan585@gmail.com": {
+    "fullName": "Boluwatife Olaitan",
+    "email": "bolaitan585@gmail.com",
+    "country": "NG",
+    "phone": "09168996326",
+    "passwordSalt": "091facde99afeb41a7abdc197ab8291b",
+    "passwordHash": "45d8911ffb2fb1230e7fd9e258546f5fcf5716a84ebdd03488cf832c60edc3a874af1c8d5c6e74fb163ad76e84fd667d98ed61ad9fa1611bc241f6370452fa82",
+    "profileImage": "",
+    "createdAt": "2026-12-19T07:28:45.850Z"
   }
 }
