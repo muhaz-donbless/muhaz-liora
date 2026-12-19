@@ -2,9 +2,9 @@
   "email": "esthernworie302@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 5700,
-    "video": 0,
-    "total": 5700
+    "leisure": 14250,
+    "video": 45817.939999999995,
+    "total": 60067.939999999995
   },
   "transactions": [
     {
@@ -22,7 +22,79 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-19T08:08:50.765Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797667737245",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:11:45.997Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797667760229",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:11:45.997Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797667780645",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:11:45.997Z"
+    },
+    {
+      "id": "chowdeck:cb6186eb-04e9-4ea0-af4b-a8393094680c",
+      "type": "video",
+      "amount": 8337.42,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:11:45.997Z"
+    },
+    {
+      "id": "opay:95905c29-9480-4cdf-aabd-3f5a47c208a5",
+      "type": "video",
+      "amount": 7883.67,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:11:45.997Z"
+    },
+    {
+      "id": "moniepoint:1a66c712-cbcc-434b-867f-96537c4adbb1",
+      "type": "video",
+      "amount": 9316.66,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:11:45.998Z"
+    },
+    {
+      "id": "okash:94931301-139f-4523-9909-15064301a169",
+      "type": "video",
+      "amount": 9272.11,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:11:45.998Z"
+    },
+    {
+      "id": "sun-king:38008682-0094-4835-9e53-37fd4dbd5901",
+      "type": "video",
+      "amount": 4979.95,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:11:45.998Z"
+    },
+    {
+      "id": "bokku:72d6f858-56a8-4d26-8453-7d067b6b94c7",
+      "type": "video",
+      "amount": 6028.13,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T08:11:45.998Z"
     }
   ],
-  "updatedAt": "2026-12-19T08:08:50.765Z"
+  "updatedAt": "2026-12-19T08:11:45.998Z"
 }
