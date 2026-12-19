@@ -1268,5 +1268,15 @@
     "passwordHash": "2b621d9e5d81daa04c9886412b43516c1f33bc56a89aff407444b68c383154fe721fc341509ee759dc11d583db20616226ec3931dc8d95aa55e074a858c929a7",
     "profileImage": "",
     "createdAt": "2026-12-19T09:38:03.851Z"
+  },
+  "marianlove746@gmail.com": {
+    "fullName": "Ajayi Mary",
+    "email": "marianlove746@gmail.com",
+    "country": "NG",
+    "phone": "07048712324",
+    "passwordSalt": "a6198557d24c1d23a717c0db938231a0",
+    "passwordHash": "9a2d19a7417e975a5822c0967cc7db69de3ede0be286711ca2a2c0ec1246a498089b89036b1cf2b53095062dfa7febd301acd623135ab1f40af8f094d2318bfc",
+    "profileImage": "",
+    "createdAt": "2026-12-19T09:46:24.258Z"
   }
 }
