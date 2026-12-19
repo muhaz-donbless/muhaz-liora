@@ -1218,5 +1218,15 @@
     "passwordHash": "3d4b4c157f2c0f20591a7cd4b09cbcc84b9a15c2aad46c812a898801c9e2bc92cce18b69cba22441c6d6e2be0266cfaa01be1a0e66a2e69f020fa8b1653006df",
     "profileImage": "",
     "createdAt": "2026-12-19T08:55:03.006Z"
+  },
+  "ifiemililian02@gmail.com": {
+    "fullName": "Ifiemi Lilian",
+    "email": "ifiemililian02@gmail.com",
+    "country": "NG",
+    "phone": "08083345617",
+    "passwordSalt": "252e2da5667cdd18af5bf4f7597b67f0",
+    "passwordHash": "ef226c9b17227b89502f15601cac9e40c304bad916f9c3cd09f82cfa7d13c294a090178be29a19c3b28404226dddf077a5d8890e672ceb40efdc2b081d330dec",
+    "profileImage": "",
+    "createdAt": "2026-12-19T09:04:21.541Z"
   }
 }
