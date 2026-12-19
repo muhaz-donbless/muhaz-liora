@@ -1088,5 +1088,15 @@
     "passwordHash": "789cf1000e2863a8cfc38fbc2754dde1d1510423e2585a4497ee170618167b9cd274f4e0e62aaa27b8fc713b6d202043efea42fd5da6eba7a56ab3dcc8374b4b",
     "profileImage": "",
     "createdAt": "2026-12-18T21:46:20.137Z"
+  },
+  "prissyj33@gmail.com": {
+    "fullName": "Chuka-umeora Chiamaka",
+    "email": "prissyj33@gmail.com",
+    "country": "NG",
+    "phone": "09065291570",
+    "passwordSalt": "02e943e1fc36ab9800d33b3fb5dc2067",
+    "passwordHash": "f46d61cd91b386598025a16df9de078a7d3690717eb1dd28a089d9e91756bff50961f24388735f9b678a61c4b39af1beac36f9a8f68ab7b85b24aba831e6267e",
+    "profileImage": "",
+    "createdAt": "2026-12-19T01:04:00.712Z"
   }
 }
