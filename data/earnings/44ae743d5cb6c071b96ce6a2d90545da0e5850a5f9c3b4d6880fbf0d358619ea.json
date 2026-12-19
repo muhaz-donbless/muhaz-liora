@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 28500,
-    "video": 46209.45,
-    "total": 74709.45
+    "video": 91422.02000000002,
+    "total": 119922.01999999999
   },
   "transactions": [
     {
@@ -134,7 +134,55 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-19T05:25:15.393Z"
+    },
+    {
+      "id": "chowdeck:cb6186eb-04e9-4ea0-af4b-a8393094680c",
+      "type": "video",
+      "amount": 6893.02,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T05:28:34.388Z"
+    },
+    {
+      "id": "sun-king:38008682-0094-4835-9e53-37fd4dbd5901",
+      "type": "video",
+      "amount": 7632.51,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T05:28:34.388Z"
+    },
+    {
+      "id": "gtbank:4b55bd1a-3068-43b3-a10e-325b07646c4d",
+      "type": "video",
+      "amount": 8045.34,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T05:28:34.388Z"
+    },
+    {
+      "id": "access-bank:3142018a-ab54-4646-9663-8b9f752e82dd",
+      "type": "video",
+      "amount": 5740.14,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T05:28:34.388Z"
+    },
+    {
+      "id": "zenith-bank:29e4e65c-ce44-40d2-9d2c-edd14d26866e",
+      "type": "video",
+      "amount": 9314.43,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T05:28:34.388Z"
+    },
+    {
+      "id": "uba:b1e25968-f275-4155-97de-c84737b66f70",
+      "type": "video",
+      "amount": 7587.13,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T05:28:34.388Z"
     }
   ],
-  "updatedAt": "2026-12-19T05:25:15.393Z"
+  "updatedAt": "2026-12-19T05:28:34.388Z"
 }
