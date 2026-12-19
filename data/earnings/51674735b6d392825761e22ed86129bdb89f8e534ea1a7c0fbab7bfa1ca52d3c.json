@@ -1,0 +1,36 @@
+{
+  "email": "taiwousmansanusi@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 5700,
+    "video": 5622.97,
+    "total": 11322.970000000001
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-2:1797675557991",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T10:25:34.749Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797675586448",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T10:25:34.749Z"
+    },
+    {
+      "id": "opay:95905c29-9480-4cdf-aabd-3f5a47c208a5",
+      "type": "video",
+      "amount": 5622.97,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T10:25:34.749Z"
+    }
+  ],
+  "updatedAt": "2026-12-19T10:25:34.749Z"
+}
