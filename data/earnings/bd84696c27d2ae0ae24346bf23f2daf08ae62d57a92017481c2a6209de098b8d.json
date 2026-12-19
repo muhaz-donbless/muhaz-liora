@@ -2,9 +2,9 @@
   "email": "christabelugbem1@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 5700,
+    "leisure": 8550,
     "video": 0,
-    "total": 5700
+    "total": 8550
   },
   "transactions": [
     {
@@ -22,7 +22,15 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-19T04:15:57.049Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797653766630",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T04:17:21.701Z"
     }
   ],
-  "updatedAt": "2026-12-19T04:15:57.049Z"
+  "updatedAt": "2026-12-19T04:17:21.701Z"
 }
