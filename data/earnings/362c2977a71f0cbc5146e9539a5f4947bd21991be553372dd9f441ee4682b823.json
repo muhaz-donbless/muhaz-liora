@@ -1,0 +1,52 @@
+{
+  "email": "rhinofelix3@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 14250,
+    "video": 0,
+    "total": 14250
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1797712793670",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T20:42:03.144Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797712814562",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T20:42:03.144Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797712831109",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T20:42:03.144Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797712854353",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T20:42:03.144Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797712875599",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T20:42:03.144Z"
+    }
+  ],
+  "updatedAt": "2026-12-19T20:42:03.144Z"
+}
