@@ -1,0 +1,36 @@
+{
+  "email": "prettysmile963@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 24270.3,
+    "total": 24270.3
+  },
+  "transactions": [
+    {
+      "id": "chowdeck:cb6186eb-04e9-4ea0-af4b-a8393094680c",
+      "type": "video",
+      "amount": 9697.48,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T12:30:55.105Z"
+    },
+    {
+      "id": "opay:95905c29-9480-4cdf-aabd-3f5a47c208a5",
+      "type": "video",
+      "amount": 8570.8,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T12:30:55.106Z"
+    },
+    {
+      "id": "moniepoint:1a66c712-cbcc-434b-867f-96537c4adbb1",
+      "type": "video",
+      "amount": 6002.02,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T12:30:55.106Z"
+    }
+  ],
+  "updatedAt": "2026-12-19T12:30:55.106Z"
+}
