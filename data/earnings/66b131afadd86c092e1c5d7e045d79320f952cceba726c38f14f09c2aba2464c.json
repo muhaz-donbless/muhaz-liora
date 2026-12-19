@@ -2,9 +2,9 @@
   "email": "omaluv096@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 0,
+    "leisure": 2850,
     "video": 9662.87,
-    "total": 9662.87
+    "total": 12512.87
   },
   "transactions": [
     {
@@ -14,7 +14,15 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-18T21:23:08.396Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797712472520",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T20:34:58.822Z"
     }
   ],
-  "updatedAt": "2026-12-18T21:23:08.396Z"
+  "updatedAt": "2026-12-19T20:34:58.822Z"
 }
