@@ -1258,5 +1258,15 @@
     "passwordHash": "586738dfea192a2069ee4ac89a69518deccb69bbee1185a604a5305066f1b370ab245b5a7fe6c3809ea4d6e48e51b1aa41d15a4c651561747362bf5399f60c62",
     "profileImage": "",
     "createdAt": "2026-12-19T09:20:21.760Z"
+  },
+  "destinyokoli300@gmail.com": {
+    "fullName": "DESTINY OKOLI",
+    "email": "destinyokoli300@gmail.com",
+    "country": "NG",
+    "phone": "09137315829",
+    "passwordSalt": "dd59339cb19615b67af138d526f5bf32",
+    "passwordHash": "2b621d9e5d81daa04c9886412b43516c1f33bc56a89aff407444b68c383154fe721fc341509ee759dc11d583db20616226ec3931dc8d95aa55e074a858c929a7",
+    "profileImage": "",
+    "createdAt": "2026-12-19T09:38:03.851Z"
   }
 }
