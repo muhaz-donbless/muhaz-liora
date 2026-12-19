@@ -1448,5 +1448,15 @@
     "passwordHash": "ea925e5677f27a0719300f94c30a0f75f578619771780ed4b38daba4dce0b81fe8769d70caec5f3a1e2b29571adc5ff7a5386d67d7151d45ed46b72fc50fba93",
     "profileImage": "",
     "createdAt": "2026-12-19T19:24:24.638Z"
+  },
+  "rhinofelix3@gmail.com": {
+    "fullName": "Rhino felix",
+    "email": "rhinofelix3@gmail.com",
+    "country": "NG",
+    "phone": "07045816137",
+    "passwordSalt": "c5542f3c8e233f26299d22518d0a13d7",
+    "passwordHash": "c5aeb644b630d75dbfb6a938f554ba91096f7bb6d5e40d5d70c5d7437e838ff67ade451ce83ff0012728325bbea9575e87119db1cff5b098052c60d4fb65bbf4",
+    "profileImage": "",
+    "createdAt": "2026-12-19T19:30:01.697Z"
   }
 }
