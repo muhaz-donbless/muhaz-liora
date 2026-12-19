@@ -1,0 +1,28 @@
+{
+  "email": "prettypresh154@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 5700,
+    "video": 0,
+    "total": 5700
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-4:1797709784192",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T19:51:10.200Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797709839941",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T19:51:10.200Z"
+    }
+  ],
+  "updatedAt": "2026-12-19T19:51:10.200Z"
+}
