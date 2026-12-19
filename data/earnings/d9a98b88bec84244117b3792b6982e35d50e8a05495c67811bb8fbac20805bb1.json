@@ -2,9 +2,9 @@
   "email": "temidayomorenikeji29@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 0,
+    "leisure": 14250,
     "video": 74726.53,
-    "total": 74726.53
+    "total": 88976.53
   },
   "transactions": [
     {
@@ -86,7 +86,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-19T11:52:14.471Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797684994284",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T13:01:39.609Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797685014494",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T13:01:39.609Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797685020409",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T13:01:39.609Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797685032344",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T13:01:39.609Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797685049262",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T13:01:39.609Z"
     }
   ],
-  "updatedAt": "2026-12-19T11:52:14.471Z"
+  "updatedAt": "2026-12-19T13:01:39.609Z"
 }
