@@ -2,9 +2,9 @@
   "email": "favour505047@gamil.com",
   "balances": {
     "commission": 0,
-    "leisure": 14250,
+    "leisure": 17100,
     "video": 80536.43000000001,
-    "total": 94786.43000000001
+    "total": 97636.43000000001
   },
   "transactions": [
     {
@@ -134,7 +134,15 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-19T11:37:48.424Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797681131147",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T11:52:43.972Z"
     }
   ],
-  "updatedAt": "2026-12-19T11:37:48.424Z"
+  "updatedAt": "2026-12-19T11:52:43.972Z"
 }
