@@ -2,9 +2,9 @@
   "email": "confidencebenonyewuchi@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 0,
+    "leisure": 5700,
     "video": 46701.87,
-    "total": 46701.87
+    "total": 52401.87
   },
   "transactions": [
     {
@@ -54,7 +54,23 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-19T15:31:59.336Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797694335325",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T18:44:14.251Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797694422217",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T18:44:14.251Z"
     }
   ],
-  "updatedAt": "2026-12-19T15:31:59.336Z"
+  "updatedAt": "2026-12-19T18:44:14.251Z"
 }
