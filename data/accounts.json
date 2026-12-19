@@ -1198,5 +1198,15 @@
     "passwordHash": "207fa42a7c8ec8dd3b274c7ece8ae6e4f7c7e179cc8a429acf4662d4a306548108c5c38ec407fe2d9e8b2ed626bcb1e90892ecd41bd215b30002f392599a9e7f",
     "profileImage": "",
     "createdAt": "2026-12-19T08:42:55.301Z"
+  },
+  "chimamandachukwuma370@gmail.com": {
+    "fullName": "Chukwuma Chimamanda",
+    "email": "chimamandachukwuma370@gmail.com",
+    "country": "NG",
+    "phone": "08080202537",
+    "passwordSalt": "163187331a5c4e04ed2dca04bc27e132",
+    "passwordHash": "76598853c32e3f0d8cc601671347e26b902493670c67dd6e970e5b032c37171ecb1a83b67f1bd4e787b714dbf48c892c834eb7fbca9a6f010e63845cb4e6ab17",
+    "profileImage": "",
+    "createdAt": "2026-12-19T08:44:27.080Z"
   }
 }
