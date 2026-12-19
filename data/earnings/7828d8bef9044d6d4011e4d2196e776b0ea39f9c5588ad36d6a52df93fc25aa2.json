@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 14250,
-    "video": 6747.13,
-    "total": 20997.13
+    "video": 36826.990000000005,
+    "total": 51076.990000000005
   },
   "transactions": [
     {
@@ -54,7 +54,39 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-19T19:47:39.523Z"
+    },
+    {
+      "id": "moniepoint:1a66c712-cbcc-434b-867f-96537c4adbb1",
+      "type": "video",
+      "amount": 7065.68,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T19:50:25.517Z"
+    },
+    {
+      "id": "sun-king:38008682-0094-4835-9e53-37fd4dbd5901",
+      "type": "video",
+      "amount": 6888.74,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T19:50:25.517Z"
+    },
+    {
+      "id": "palmpay:e31aae3a-fcd8-4b7c-9fad-5a252e0e1792",
+      "type": "video",
+      "amount": 9614.29,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T19:50:25.517Z"
+    },
+    {
+      "id": "jumia:2392a538-aded-4f32-a36b-39fd7fa5bddf",
+      "type": "video",
+      "amount": 6511.15,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T19:50:25.517Z"
     }
   ],
-  "updatedAt": "2026-12-19T19:47:39.523Z"
+  "updatedAt": "2026-12-19T19:50:25.517Z"
 }
