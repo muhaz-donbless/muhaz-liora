@@ -1,0 +1,52 @@
+{
+  "email": "owoh...mmesoma558@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 14250,
+    "video": 0,
+    "total": 14250
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1797654281603",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T04:26:45.174Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797654290265",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T04:26:45.174Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797654298084",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T04:26:45.174Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797654307452",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T04:26:45.174Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797654335043",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T04:26:45.174Z"
+    }
+  ],
+  "updatedAt": "2026-12-19T04:26:45.174Z"
+}
