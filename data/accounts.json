@@ -1208,5 +1208,15 @@
     "passwordHash": "76598853c32e3f0d8cc601671347e26b902493670c67dd6e970e5b032c37171ecb1a83b67f1bd4e787b714dbf48c892c834eb7fbca9a6f010e63845cb4e6ab17",
     "profileImage": "",
     "createdAt": "2026-12-19T08:44:27.080Z"
+  },
+  "dafolabi316@gmail.com": {
+    "fullName": "Afolabi damilola Ruth",
+    "email": "dafolabi316@gmail.com",
+    "country": "NG",
+    "phone": "09026224717",
+    "passwordSalt": "b9eb96261a168b9e051300cf0ed983ff",
+    "passwordHash": "3d4b4c157f2c0f20591a7cd4b09cbcc84b9a15c2aad46c812a898801c9e2bc92cce18b69cba22441c6d6e2be0266cfaa01be1a0e66a2e69f020fa8b1653006df",
+    "profileImage": "",
+    "createdAt": "2026-12-19T08:55:03.006Z"
   }
 }
