@@ -2,9 +2,9 @@
   "email": "prettysmile963@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 0,
+    "leisure": 14250,
     "video": 24270.3,
-    "total": 24270.3
+    "total": 38520.3
   },
   "transactions": [
     {
@@ -30,7 +30,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-19T12:30:55.106Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797683493613",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T12:32:40.958Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797683511421",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T12:32:40.959Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797683522565",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T12:32:40.959Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797683540906",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T12:32:40.959Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797683551129",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T12:32:40.959Z"
     }
   ],
-  "updatedAt": "2026-12-19T12:30:55.106Z"
+  "updatedAt": "2026-12-19T12:32:40.959Z"
 }
