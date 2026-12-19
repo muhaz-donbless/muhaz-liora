@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 28500,
-    "video": 46601.5,
-    "total": 75101.5
+    "video": 87087.63,
+    "total": 115587.63
   },
   "transactions": [
     {
@@ -134,7 +134,55 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-19T06:31:16.788Z"
+    },
+    {
+      "id": "okash:94931301-139f-4523-9909-15064301a169",
+      "type": "video",
+      "amount": 4881.14,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T06:33:22.683Z"
+    },
+    {
+      "id": "sun-king:38008682-0094-4835-9e53-37fd4dbd5901",
+      "type": "video",
+      "amount": 7833.52,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T06:33:22.683Z"
+    },
+    {
+      "id": "bokku:72d6f858-56a8-4d26-8453-7d067b6b94c7",
+      "type": "video",
+      "amount": 6133.31,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T06:33:22.683Z"
+    },
+    {
+      "id": "gtbank:4b55bd1a-3068-43b3-a10e-325b07646c4d",
+      "type": "video",
+      "amount": 5620.57,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T06:33:22.683Z"
+    },
+    {
+      "id": "access-bank:3142018a-ab54-4646-9663-8b9f752e82dd",
+      "type": "video",
+      "amount": 6967.93,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T06:33:22.683Z"
+    },
+    {
+      "id": "firstbank:287a8c41-bc32-42cb-abc9-78877ead08b0",
+      "type": "video",
+      "amount": 9049.66,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T06:33:22.683Z"
     }
   ],
-  "updatedAt": "2026-12-19T06:31:16.788Z"
+  "updatedAt": "2026-12-19T06:33:22.683Z"
 }
