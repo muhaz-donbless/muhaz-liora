@@ -1,0 +1,52 @@
+{
+  "email": "prissyj33@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 14250,
+    "video": 0,
+    "total": 14250
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-4:1797642282197",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T01:05:53.957Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797642291787",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T01:05:53.957Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797642300570",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T01:05:53.957Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797642309504",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T01:05:53.957Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797642318419",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T01:05:53.957Z"
+    }
+  ],
+  "updatedAt": "2026-12-19T01:05:53.957Z"
+}
