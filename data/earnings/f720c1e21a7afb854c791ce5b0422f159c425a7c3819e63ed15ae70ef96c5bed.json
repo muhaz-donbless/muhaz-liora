@@ -1,0 +1,20 @@
+{
+  "email": "euniceezinwanne6@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 6999.65,
+    "total": 6999.65
+  },
+  "transactions": [
+    {
+      "id": "moniepoint:1a66c712-cbcc-434b-867f-96537c4adbb1",
+      "type": "video",
+      "amount": 6999.65,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T13:47:40.996Z"
+    }
+  ],
+  "updatedAt": "2026-12-19T13:47:40.996Z"
+}
