@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 28500,
-    "video": 45546.700000000004,
-    "total": 74046.70000000001
+    "video": 94933.98000000001,
+    "total": 123433.98000000001
   },
   "transactions": [
     {
@@ -134,7 +134,55 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-19T07:15:00.240Z"
+    },
+    {
+      "id": "dangote:7f6b5c41-374a-4ff2-9c1c-0bc44b5f8a5e",
+      "type": "video",
+      "amount": 9297.7,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T07:58:25.703Z"
+    },
+    {
+      "id": "gtbank:4b55bd1a-3068-43b3-a10e-325b07646c4d",
+      "type": "video",
+      "amount": 7835.51,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T07:58:25.703Z"
+    },
+    {
+      "id": "zenith-bank:29e4e65c-ce44-40d2-9d2c-edd14d26866e",
+      "type": "video",
+      "amount": 6528.04,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T07:58:25.703Z"
+    },
+    {
+      "id": "firstbank:287a8c41-bc32-42cb-abc9-78877ead08b0",
+      "type": "video",
+      "amount": 9143.21,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T07:58:25.703Z"
+    },
+    {
+      "id": "palmpay:e31aae3a-fcd8-4b7c-9fad-5a252e0e1792",
+      "type": "video",
+      "amount": 6899.97,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T07:58:25.703Z"
+    },
+    {
+      "id": "jiji:0cfeb6ae-0d8f-405d-a13b-a41f0b9c513d",
+      "type": "video",
+      "amount": 9682.85,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T07:58:25.703Z"
     }
   ],
-  "updatedAt": "2026-12-19T07:15:00.240Z"
+  "updatedAt": "2026-12-19T07:58:25.703Z"
 }
