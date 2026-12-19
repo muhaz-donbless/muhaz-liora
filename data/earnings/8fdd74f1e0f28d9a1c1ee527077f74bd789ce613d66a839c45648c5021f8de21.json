@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 8550,
-    "video": 23992.35,
-    "total": 32542.35
+    "video": 47768.4,
+    "total": 56318.4
   },
   "transactions": [
     {
@@ -54,7 +54,31 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-19T10:29:02.620Z"
+    },
+    {
+      "id": "sun-king:38008682-0094-4835-9e53-37fd4dbd5901",
+      "type": "video",
+      "amount": 7834.36,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T10:31:03.603Z"
+    },
+    {
+      "id": "bokku:72d6f858-56a8-4d26-8453-7d067b6b94c7",
+      "type": "video",
+      "amount": 6193.86,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T10:31:03.603Z"
+    },
+    {
+      "id": "access-bank:3142018a-ab54-4646-9663-8b9f752e82dd",
+      "type": "video",
+      "amount": 9747.83,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-19T10:31:03.603Z"
     }
   ],
-  "updatedAt": "2026-12-19T10:29:02.620Z"
+  "updatedAt": "2026-12-19T10:31:03.603Z"
 }
