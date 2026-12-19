@@ -1278,5 +1278,15 @@
     "passwordHash": "9a2d19a7417e975a5822c0967cc7db69de3ede0be286711ca2a2c0ec1246a498089b89036b1cf2b53095062dfa7febd301acd623135ab1f40af8f094d2318bfc",
     "profileImage": "",
     "createdAt": "2026-12-19T09:46:24.258Z"
+  },
+  "anierobisunday730@email.com": {
+    "fullName": "Anierobi Sunday",
+    "email": "anierobisunday730@email.com",
+    "country": "NG",
+    "phone": "08168135360",
+    "passwordSalt": "ba080ff1a9e7333d66ff1ac9ed4c4cb3",
+    "passwordHash": "79eea63c09b36067f8a0f3598c56a2ef9489ef5dda5f69214f506a296c0122e71d8494b1294bc2f82f5c2ad5dd37c4c4a0d430467e1701b736f7afd2c792aef6",
+    "profileImage": "",
+    "createdAt": "2026-12-19T09:49:59.946Z"
   }
 }
