@@ -1228,5 +1228,15 @@
     "passwordHash": "ef226c9b17227b89502f15601cac9e40c304bad916f9c3cd09f82cfa7d13c294a090178be29a19c3b28404226dddf077a5d8890e672ceb40efdc2b081d330dec",
     "profileImage": "",
     "createdAt": "2026-12-19T09:04:21.541Z"
+  },
+  "mosesmercy514@gmail.com": {
+    "fullName": "Mercy moses",
+    "email": "mosesmercy514@gmail.com",
+    "country": "NG",
+    "phone": "08137091552",
+    "passwordSalt": "a0929ff6ea43535ea95bb12a678714f0",
+    "passwordHash": "98981a6eec86e6dc275d6221e9624f6a1df8dad3a0d4c76fc0070e2d29c656d175d2176a43bd3c948611a445d6ebcc92bf1f29fed93194521a153190351c4126",
+    "profileImage": "",
+    "createdAt": "2026-12-19T09:09:21.324Z"
   }
 }
