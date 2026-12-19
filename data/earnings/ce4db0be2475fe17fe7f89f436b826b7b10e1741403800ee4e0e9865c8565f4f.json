@@ -2,9 +2,9 @@
   "email": "bolaitan585@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 0,
+    "leisure": 14250,
     "video": 35029.520000000004,
-    "total": 35029.520000000004
+    "total": 49279.520000000004
   },
   "transactions": [
     {
@@ -54,7 +54,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-19T07:31:19.697Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797665913221",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T17:14:42.347Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797665921244",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T17:14:42.347Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797665931158",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T17:14:42.347Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797665941886",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T17:14:42.347Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797665954817",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-19T17:14:42.347Z"
     }
   ],
-  "updatedAt": "2026-12-19T07:31:19.697Z"
+  "updatedAt": "2026-12-19T17:14:42.347Z"
 }
