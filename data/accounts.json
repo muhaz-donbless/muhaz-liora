@@ -1238,5 +1238,15 @@
     "passwordHash": "98981a6eec86e6dc275d6221e9624f6a1df8dad3a0d4c76fc0070e2d29c656d175d2176a43bd3c948611a445d6ebcc92bf1f29fed93194521a153190351c4126",
     "profileImage": "",
     "createdAt": "2026-12-19T09:09:21.324Z"
+  },
+  "akpodikerevivianonome@gmail.com": {
+    "fullName": "Akpodikere vivian Onome",
+    "email": "akpodikerevivianonome@gmail.com",
+    "country": "NG",
+    "phone": "07041127625",
+    "passwordSalt": "82e6ca429d47889756091876786cad7f",
+    "passwordHash": "6d695ef2cb1ba6ae26fce2081b1838c4764da532c14ceb643174855816643f32e9b06349d02f850c2ef3fbb494cf1085ad2bbf2b49b18f2c86cbdf5d83218e47",
+    "profileImage": "",
+    "createdAt": "2026-12-19T09:13:12.820Z"
   }
 }
