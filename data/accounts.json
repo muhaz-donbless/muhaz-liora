@@ -1458,5 +1458,15 @@
     "passwordHash": "c5aeb644b630d75dbfb6a938f554ba91096f7bb6d5e40d5d70c5d7437e838ff67ade451ce83ff0012728325bbea9575e87119db1cff5b098052c60d4fb65bbf4",
     "profileImage": "",
     "createdAt": "2026-12-19T19:30:01.697Z"
+  },
+  "abieyuwauwangue477@gmail.com": {
+    "fullName": "Abieyuwa Uwangue",
+    "email": "abieyuwauwangue477@gmail.com",
+    "country": "NG",
+    "phone": "09065967011",
+    "passwordSalt": "1c79b12fb8178245e8f082c81069e2bd",
+    "passwordHash": "5bdd534f5eccab3ee1728a39d2a26aec64105ab5062aaecf0755da842b2a61015ac4762112796406c732f8018d183aa5132fb1c052ec5c0b811fc392b668b201",
+    "profileImage": "",
+    "createdAt": "2026-12-19T19:38:35.885Z"
   }
 }
