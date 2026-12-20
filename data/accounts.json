@@ -1528,5 +1528,15 @@
     "passwordHash": "5759f86eecd0c2bf45b1236e57c8d1d17d6741d6bed4898f3d2a627384250aa09b96051cda52e23fc92cc53b8309d2a3a01474fac562231e8ccfa2eff4767ff7",
     "profileImage": "",
     "createdAt": "2026-12-20T09:20:10.510Z"
+  },
+  "takinleye948@gmail.com": {
+    "fullName": "Testimony Akinleye",
+    "email": "takinleye948@gmail.com",
+    "country": "NG",
+    "phone": "09161320064",
+    "passwordSalt": "708297b6bfcb77b1056addc00ffb38d0",
+    "passwordHash": "aa54a325716e38f74e5eab322aa422d9690e8711decd193de3ec369be8d07a317d90ed3d94a9d74d954506939f859cc6815fa77229b98eccab22df997c2777a9",
+    "profileImage": "",
+    "createdAt": "2026-12-20T09:30:29.872Z"
   }
 }
