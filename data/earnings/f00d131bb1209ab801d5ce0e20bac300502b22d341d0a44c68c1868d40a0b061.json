@@ -2,9 +2,9 @@
   "email": "cynthiajune1@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 14250,
-    "video": 48588.9,
-    "total": 62838.9
+    "leisure": 28500,
+    "video": 65663.68000000001,
+    "total": 94163.68
   },
   "transactions": [
     {
@@ -94,7 +94,63 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-20T09:46:15.105Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797783455731",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T16:21:23.219Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797783465069",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T16:21:23.219Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797783474191",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T16:21:23.219Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797783485418",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T16:21:23.219Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797783502494",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T16:21:23.219Z"
+    },
+    {
+      "id": "sun-king:38008682-0094-4835-9e53-37fd4dbd5901",
+      "type": "video",
+      "amount": 8932.33,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-20T16:21:23.219Z"
+    },
+    {
+      "id": "bokku:72d6f858-56a8-4d26-8453-7d067b6b94c7",
+      "type": "video",
+      "amount": 8142.45,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-20T16:21:23.219Z"
     }
   ],
-  "updatedAt": "2026-12-20T09:46:15.105Z"
+  "updatedAt": "2026-12-20T16:21:23.219Z"
 }
