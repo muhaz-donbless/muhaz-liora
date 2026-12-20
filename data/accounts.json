@@ -1478,5 +1478,15 @@
     "passwordHash": "eaf522567db6cc132cc236cb02292855ea29ddac33a78742d083c82bf6497900559d69bd045d3c9cd465c1fb745facb2059d811f3c62a67c695353b99855e7d4",
     "profileImage": "",
     "createdAt": "2026-12-19T19:47:54.755Z"
+  },
+  "estheroluwayemisiegbebi@gmail.com": {
+    "fullName": "Esther Oluwayemisi Egbebi",
+    "email": "estheroluwayemisiegbebi@gmail.com",
+    "country": "NG",
+    "phone": "08142705232",
+    "passwordSalt": "2fad273ba98d1a358ca7c53f97978a2d",
+    "passwordHash": "5cac3104cb274f40d6318ca52a670604120586f718489c5edc5a15a4358518db0423b60bcdfb6f289d6053944ab1ea9c87d9063fd5afd836f0d4b7ac730b96e2",
+    "profileImage": "",
+    "createdAt": "2026-12-20T08:56:14.010Z"
   }
 }
