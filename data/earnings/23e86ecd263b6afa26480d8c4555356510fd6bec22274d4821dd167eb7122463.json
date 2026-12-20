@@ -1,0 +1,20 @@
+{
+  "email": "pamieghah@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 6418.84,
+    "total": 6418.84
+  },
+  "transactions": [
+    {
+      "id": "chowdeck:cb6186eb-04e9-4ea0-af4b-a8393094680c",
+      "type": "video",
+      "amount": 6418.84,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-20T15:03:50.291Z"
+    }
+  ],
+  "updatedAt": "2026-12-20T15:03:50.291Z"
+}
