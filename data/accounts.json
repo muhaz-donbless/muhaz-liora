@@ -1488,5 +1488,15 @@
     "passwordHash": "5cac3104cb274f40d6318ca52a670604120586f718489c5edc5a15a4358518db0423b60bcdfb6f289d6053944ab1ea9c87d9063fd5afd836f0d4b7ac730b96e2",
     "profileImage": "",
     "createdAt": "2026-12-20T08:56:14.010Z"
+  },
+  "sodeindedolapo22@gmail.com": {
+    "fullName": "Sodeinde iqeemat Adedolapo",
+    "email": "sodeindedolapo22@gmail.com",
+    "country": "NG",
+    "phone": "08166995481",
+    "passwordSalt": "5dc3e269542895b01ef940b1800b5625",
+    "passwordHash": "024b5b1c41549450c5eb4a76d0167f93dc13875b4d6051a46b1601d36c5624c7f54cd9b6df9cf0b99e7aa5b2e25d9f22347fefb9f9fc590f3d61395fb9fb9c72",
+    "profileImage": "",
+    "createdAt": "2026-12-20T08:58:57.846Z"
   }
 }
