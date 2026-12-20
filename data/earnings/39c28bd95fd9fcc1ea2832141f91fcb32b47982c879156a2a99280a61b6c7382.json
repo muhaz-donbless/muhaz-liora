@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 28500,
-    "video": 48255.42999999999,
-    "total": 76755.43
+    "video": 79947.63,
+    "total": 108447.62999999998
   },
   "transactions": [
     {
@@ -134,7 +134,39 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-20T02:09:17.780Z"
+    },
+    {
+      "id": "access-bank:3142018a-ab54-4646-9663-8b9f752e82dd",
+      "type": "video",
+      "amount": 6000.26,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-20T13:03:21.755Z"
+    },
+    {
+      "id": "uba:b1e25968-f275-4155-97de-c84737b66f70",
+      "type": "video",
+      "amount": 9863.36,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-20T13:03:21.755Z"
+    },
+    {
+      "id": "palmpay:e31aae3a-fcd8-4b7c-9fad-5a252e0e1792",
+      "type": "video",
+      "amount": 7048.04,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-20T13:03:21.755Z"
+    },
+    {
+      "id": "gtbank:4b55bd1a-3068-43b3-a10e-325b07646c4d",
+      "type": "video",
+      "amount": 8780.54,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-20T13:03:21.755Z"
     }
   ],
-  "updatedAt": "2026-12-20T02:09:17.780Z"
+  "updatedAt": "2026-12-20T13:03:21.755Z"
 }
