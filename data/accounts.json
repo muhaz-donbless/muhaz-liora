@@ -1628,5 +1628,15 @@
     "passwordHash": "6278b3198ab8c511aee1a2c66878d75238c7f9f4992ed5c4412af2ee4705c9a494feec67f6538a34cd31acf39bf46fe243372ae410255e3e700c6d39638a3cbe",
     "profileImage": "",
     "createdAt": "2026-12-20T15:40:12.601Z"
+  },
+  "segunolaitanayoola@gmail.com": {
+    "fullName": "SEGUN KOKOLET",
+    "email": "segunolaitanayoola@gmail.com",
+    "country": "NG",
+    "phone": "09069488456",
+    "passwordSalt": "7d18e47eed024ca0f96befb6c2937493",
+    "passwordHash": "0de162cbba9495c9e56cfc0effcefc96336a8731f45090c6f7736c664bf97381ee3d10633fdfec6db72ea3fd23abcad90495b891b15e8a4be9ef834faa8830e6",
+    "profileImage": "",
+    "createdAt": "2026-12-20T16:08:52.522Z"
   }
 }
