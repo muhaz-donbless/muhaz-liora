@@ -1578,5 +1578,15 @@
     "passwordHash": "e6f4db823f6caf30adb30375bf0e26c7a82b0dd7eb63091716d0310410988d5a0cd14ed5165071669273f906df907ae0eefed315efe5acbd59e1b634fbfda219",
     "profileImage": "",
     "createdAt": "2026-12-20T13:34:05.421Z"
+  },
+  "oyewusipeter28@gmail.com": {
+    "fullName": "Oyewusi Peter",
+    "email": "oyewusipeter28@gmail.com",
+    "country": "NG",
+    "phone": "09010847383",
+    "passwordSalt": "ad68ecd1e51ac3e9607742d43203e760",
+    "passwordHash": "217e717aeda177fa434c9a5532e61cdd9ef039469a6c94c298ac46cb97baf85f966b321e30b425f6d824ed43619993ab6167c874fabebf4d590a6458659acb53",
+    "profileImage": "",
+    "createdAt": "2026-12-20T14:02:18.913Z"
   }
 }
