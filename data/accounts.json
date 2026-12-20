@@ -1618,5 +1618,15 @@
     "passwordHash": "40d4cb6eecd1c01aec522309847f015e693acae7507304052dce7992c8c32173ca272148e7e1ccd6e7b800ee0b089a1bb6c436b0d436a391f39cfe92aebf918d",
     "profileImage": "",
     "createdAt": "2026-12-20T15:02:34.570Z"
+  },
+  "mjwealt@gmail.com": {
+    "fullName": "Miracle James",
+    "email": "mjwealt@gmail.com",
+    "country": "NG",
+    "phone": "09155509815",
+    "passwordSalt": "79458db129b42a8b8a606ee8016e03a3",
+    "passwordHash": "6278b3198ab8c511aee1a2c66878d75238c7f9f4992ed5c4412af2ee4705c9a494feec67f6538a34cd31acf39bf46fe243372ae410255e3e700c6d39638a3cbe",
+    "profileImage": "",
+    "createdAt": "2026-12-20T15:40:12.601Z"
   }
 }
