@@ -1538,5 +1538,15 @@
     "passwordHash": "aa54a325716e38f74e5eab322aa422d9690e8711decd193de3ec369be8d07a317d90ed3d94a9d74d954506939f859cc6815fa77229b98eccab22df997c2777a9",
     "profileImage": "",
     "createdAt": "2026-12-20T09:30:29.872Z"
+  },
+  "cynthiajune1@gmail.com": {
+    "fullName": "Njoku Cynthia",
+    "email": "cynthiajune1@gmail.com",
+    "country": "NG",
+    "phone": "90668627088",
+    "passwordSalt": "a77f64bc845dc4b332da0d67a5560eac",
+    "passwordHash": "2d298745dd3375af5e59a347ef1f5b42f413b4a867df6cfc9c369f0258151d92b557845424aedb7b7fc7135f586200b4e975eeaeb713f09eb88f4291359956a7",
+    "profileImage": "",
+    "createdAt": "2026-12-20T09:40:29.222Z"
   }
 }
