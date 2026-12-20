@@ -1568,5 +1568,15 @@
     "passwordHash": "2e5e8c496569c31046c1239ad7df19ea36cb937baa51255a9a913c8736cc702a41f7af197a0a9dd6c01bfd6fb60bd91edd1581a28bdee14fa6c6ba93f125a756",
     "profileImage": "",
     "createdAt": "2026-12-20T12:09:12.322Z"
+  },
+  "lifetimeudemesunday@gmail.com": {
+    "fullName": "Lifetime udeme Sunday",
+    "email": "lifetimeudemesunday@gmail.com",
+    "country": "NG",
+    "phone": "07073649451",
+    "passwordSalt": "0860bd1f38a92b46d6c28fd2517cb867",
+    "passwordHash": "e6f4db823f6caf30adb30375bf0e26c7a82b0dd7eb63091716d0310410988d5a0cd14ed5165071669273f906df907ae0eefed315efe5acbd59e1b634fbfda219",
+    "profileImage": "",
+    "createdAt": "2026-12-20T13:34:05.421Z"
   }
 }
