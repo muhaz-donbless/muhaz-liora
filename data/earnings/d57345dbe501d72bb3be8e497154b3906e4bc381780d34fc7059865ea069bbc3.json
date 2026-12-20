@@ -2,9 +2,9 @@
   "email": "sodeindedolapo23@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 14250,
+    "leisure": 25650,
     "video": 66865.26,
-    "total": 81115.26
+    "total": 92515.26
   },
   "transactions": [
     {
@@ -118,7 +118,39 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-20T06:22:11.361Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797747737320",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T06:22:41.877Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797747742721",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T06:22:41.877Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797747749224",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T06:22:41.877Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797747754646",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T06:22:41.877Z"
     }
   ],
-  "updatedAt": "2026-12-20T06:22:11.361Z"
+  "updatedAt": "2026-12-20T06:22:41.877Z"
 }
