@@ -2,9 +2,9 @@
   "email": "bensonoghenerukevwe99@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 28500,
-    "video": 85551.82999999999,
-    "total": 114051.83000000002
+    "leisure": 42750,
+    "video": 131225.18999999997,
+    "total": 173975.19
   },
   "transactions": [
     {
@@ -182,7 +182,95 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-19T06:45:02.418Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797745349922",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T05:47:41.016Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797745355638",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T05:47:41.016Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797745360567",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T05:47:41.016Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797745367032",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T05:47:41.016Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797745372281",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T05:47:41.016Z"
+    },
+    {
+      "id": "access-bank:3142018a-ab54-4646-9663-8b9f752e82dd",
+      "type": "video",
+      "amount": 5156.76,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-20T05:47:41.016Z"
+    },
+    {
+      "id": "zenith-bank:29e4e65c-ce44-40d2-9d2c-edd14d26866e",
+      "type": "video",
+      "amount": 9176.8,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-20T05:47:41.016Z"
+    },
+    {
+      "id": "uba:b1e25968-f275-4155-97de-c84737b66f70",
+      "type": "video",
+      "amount": 8224.46,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-20T05:47:41.016Z"
+    },
+    {
+      "id": "fidelity-bank:200a9218-18c2-40b6-a382-c5675262bf27",
+      "type": "video",
+      "amount": 6692.12,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-20T05:47:41.016Z"
+    },
+    {
+      "id": "fcmb:5ce5e7d9-4f0a-48c1-bf7d-2f3ff039cea3",
+      "type": "video",
+      "amount": 8192.37,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-20T05:47:41.016Z"
+    },
+    {
+      "id": "sterling-bank:4c250b4e-7799-47e4-bb39-15b839c8982e",
+      "type": "video",
+      "amount": 8230.85,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-20T05:47:41.016Z"
     }
   ],
-  "updatedAt": "2026-12-19T06:45:02.418Z"
+  "updatedAt": "2026-12-20T05:47:41.016Z"
 }
