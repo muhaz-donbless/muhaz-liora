@@ -1598,5 +1598,15 @@
     "passwordHash": "5ffff500eaa1932ed46b12f65f5befe7a3c33f8865bf230ebb387485324ae65f7d2741b9c000528f001b0cb8b56ac378a6357e99c36c55d03565727c8d4ed821",
     "profileImage": "",
     "createdAt": "2026-12-20T14:10:31.815Z"
+  },
+  "ayomidemine80@gmail.com": {
+    "fullName": "Oluwatosin inioluwa",
+    "email": "ayomidemine80@gmail.com",
+    "country": "NG",
+    "phone": "07025988277",
+    "passwordSalt": "ac197558d6a7b1d280eaa75295bc44ca",
+    "passwordHash": "9593a0245e7ac9da83888fb5f639e87ec1c53b5a1a1f42cdeed58433a1cc12c6b9428b234285b930eddfe5ba9a33d982a56426a58afe5e182120adad48e5639d",
+    "profileImage": "",
+    "createdAt": "2026-12-20T14:28:52.197Z"
   }
 }
