@@ -1518,5 +1518,15 @@
     "passwordHash": "76e2386ee3bf7d35b092d2e14125802d23c0f2fb41a99e26e0ebe257b9ea5272a195418125bdb569c54e5b5dea90c6d966ef8c0a55ab10f4f54773f37e57f887",
     "profileImage": "",
     "createdAt": "2026-12-20T09:13:50.185Z"
+  },
+  "akinkumiadejumo@gmail.com": {
+    "fullName": "Adeniyi bukola aishat",
+    "email": "akinkumiadejumo@gmail.com",
+    "country": "NG",
+    "phone": "07071158032",
+    "passwordSalt": "31a4bbb24cfb880350299a177667bee3",
+    "passwordHash": "5759f86eecd0c2bf45b1236e57c8d1d17d6741d6bed4898f3d2a627384250aa09b96051cda52e23fc92cc53b8309d2a3a01474fac562231e8ccfa2eff4767ff7",
+    "profileImage": "",
+    "createdAt": "2026-12-20T09:20:10.510Z"
   }
 }
