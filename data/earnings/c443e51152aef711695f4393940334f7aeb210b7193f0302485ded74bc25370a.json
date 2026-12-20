@@ -2,9 +2,9 @@
   "email": "ve7288822@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 25650,
+    "leisure": 28500,
     "video": 48198.81,
-    "total": 73848.81
+    "total": 76698.81
   },
   "transactions": [
     {
@@ -126,7 +126,15 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-19T18:00:30.900Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797703247171",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T18:23:42.843Z"
     }
   ],
-  "updatedAt": "2026-12-19T18:00:30.900Z"
+  "updatedAt": "2026-12-20T18:23:42.843Z"
 }
