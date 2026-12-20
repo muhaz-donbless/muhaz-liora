@@ -2,9 +2,9 @@
   "email": "akinkumiadejumo@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 8550,
+    "leisure": 14250,
     "video": 0,
-    "total": 8550
+    "total": 14250
   },
   "transactions": [
     {
@@ -30,7 +30,23 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-20T09:22:03.527Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797758527980",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T09:26:13.264Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797758539603",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T09:26:13.264Z"
     }
   ],
-  "updatedAt": "2026-12-20T09:22:03.527Z"
+  "updatedAt": "2026-12-20T09:26:13.264Z"
 }
