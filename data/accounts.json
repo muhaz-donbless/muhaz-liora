@@ -1588,5 +1588,15 @@
     "passwordHash": "217e717aeda177fa434c9a5532e61cdd9ef039469a6c94c298ac46cb97baf85f966b321e30b425f6d824ed43619993ab6167c874fabebf4d590a6458659acb53",
     "profileImage": "",
     "createdAt": "2026-12-20T14:02:18.913Z"
+  },
+  "olamiposioluwole172@gmail.com": {
+    "fullName": "Oluwole olamiposi Tolulope",
+    "email": "olamiposioluwole172@gmail.com",
+    "country": "NG",
+    "phone": "08067363873",
+    "passwordSalt": "f66835001ac58e4d766aaf1270272480",
+    "passwordHash": "5ffff500eaa1932ed46b12f65f5befe7a3c33f8865bf230ebb387485324ae65f7d2741b9c000528f001b0cb8b56ac378a6357e99c36c55d03565727c8d4ed821",
+    "profileImage": "",
+    "createdAt": "2026-12-20T14:10:31.815Z"
   }
 }
