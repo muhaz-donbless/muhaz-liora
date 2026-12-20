@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 28500,
-    "video": 47723.28,
-    "total": 76223.28
+    "video": 86428.59,
+    "total": 114928.59
   },
   "transactions": [
     {
@@ -134,7 +134,55 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-20T02:03:10.507Z"
+    },
+    {
+      "id": "okash:94931301-139f-4523-9909-15064301a169",
+      "type": "video",
+      "amount": 5420.51,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-20T15:04:25.199Z"
+    },
+    {
+      "id": "moniepoint:1a66c712-cbcc-434b-867f-96537c4adbb1",
+      "type": "video",
+      "amount": 6737.53,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-20T15:04:25.199Z"
+    },
+    {
+      "id": "indomie:ce3c4706-e39d-4796-9154-c0ef288ad3c7",
+      "type": "video",
+      "amount": 8696.08,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-20T15:04:25.199Z"
+    },
+    {
+      "id": "zenith-bank:29e4e65c-ce44-40d2-9d2c-edd14d26866e",
+      "type": "video",
+      "amount": 5450.99,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-20T15:04:25.199Z"
+    },
+    {
+      "id": "gtbank:4b55bd1a-3068-43b3-a10e-325b07646c4d",
+      "type": "video",
+      "amount": 4884.09,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-20T15:04:25.199Z"
+    },
+    {
+      "id": "konga:0f29791f-8d48-4af1-9e19-96043fa5af62",
+      "type": "video",
+      "amount": 7516.11,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-20T15:04:25.199Z"
     }
   ],
-  "updatedAt": "2026-12-20T02:03:10.507Z"
+  "updatedAt": "2026-12-20T15:04:25.199Z"
 }
