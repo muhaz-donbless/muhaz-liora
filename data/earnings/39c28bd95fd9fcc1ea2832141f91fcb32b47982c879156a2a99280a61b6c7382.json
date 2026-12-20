@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 28500,
-    "video": 85820.20000000001,
-    "total": 114320.19999999998
+    "video": 94530.55000000002,
+    "total": 123030.54999999999
   },
   "transactions": [
     {
@@ -174,7 +174,15 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-20T13:03:44.562Z"
+    },
+    {
+      "id": "okash:94931301-139f-4523-9909-15064301a169",
+      "type": "video",
+      "amount": 8710.35,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-20T13:06:31.643Z"
     }
   ],
-  "updatedAt": "2026-12-20T13:03:44.562Z"
+  "updatedAt": "2026-12-20T13:06:31.643Z"
 }
