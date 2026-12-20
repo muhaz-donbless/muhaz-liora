@@ -1,0 +1,20 @@
+{
+  "email": "lifetimeudemesunday@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 2850,
+    "video": 0,
+    "total": 2850
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-1:1797773699845",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T13:36:28.597Z"
+    }
+  ],
+  "updatedAt": "2026-12-20T13:36:28.598Z"
+}
