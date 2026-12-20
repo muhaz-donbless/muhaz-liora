@@ -1608,5 +1608,15 @@
     "passwordHash": "9593a0245e7ac9da83888fb5f639e87ec1c53b5a1a1f42cdeed58433a1cc12c6b9428b234285b930eddfe5ba9a33d982a56426a58afe5e182120adad48e5639d",
     "profileImage": "",
     "createdAt": "2026-12-20T14:28:52.197Z"
+  },
+  "pamieghah@gmail.com": {
+    "fullName": "Pamiegha Happiness",
+    "email": "pamieghah@gmail.com",
+    "country": "NG",
+    "phone": "09030270692",
+    "passwordSalt": "ec53aad99a75d77185e1695325736737",
+    "passwordHash": "40d4cb6eecd1c01aec522309847f015e693acae7507304052dce7992c8c32173ca272148e7e1ccd6e7b800ee0b089a1bb6c436b0d436a391f39cfe92aebf918d",
+    "profileImage": "",
+    "createdAt": "2026-12-20T15:02:34.570Z"
   }
 }
