@@ -2,9 +2,9 @@
   "email": "olamiposioluwole172@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 5700,
+    "leisure": 8550,
     "video": 0,
-    "total": 5700
+    "total": 8550
   },
   "transactions": [
     {
@@ -22,7 +22,15 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-20T14:11:50.558Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797775918011",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T14:12:16.668Z"
     }
   ],
-  "updatedAt": "2026-12-20T14:11:50.558Z"
+  "updatedAt": "2026-12-20T14:12:16.668Z"
 }
