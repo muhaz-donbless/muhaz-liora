@@ -1,0 +1,28 @@
+{
+  "email": "segunolaitanayoola@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 14947.52,
+    "total": 14947.52
+  },
+  "transactions": [
+    {
+      "id": "indomie:ce3c4706-e39d-4796-9154-c0ef288ad3c7",
+      "type": "video",
+      "amount": 6317.45,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-20T16:12:03.632Z"
+    },
+    {
+      "id": "bokku:72d6f858-56a8-4d26-8453-7d067b6b94c7",
+      "type": "video",
+      "amount": 8630.07,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-20T16:12:03.632Z"
+    }
+  ],
+  "updatedAt": "2026-12-20T16:12:03.632Z"
+}
