@@ -1548,5 +1548,15 @@
     "passwordHash": "2d298745dd3375af5e59a347ef1f5b42f413b4a867df6cfc9c369f0258151d92b557845424aedb7b7fc7135f586200b4e975eeaeb713f09eb88f4291359956a7",
     "profileImage": "",
     "createdAt": "2026-12-20T09:40:29.222Z"
+  },
+  "david.sam.david234@gmail.com": {
+    "fullName": "David Same",
+    "email": "david.sam.david234@gmail.com",
+    "country": "NG",
+    "phone": "09169637798",
+    "passwordSalt": "8bd40f4fd0bccc74ca3ff9ccd7402bd1",
+    "passwordHash": "1231cdd968187bf3ca9ea7f18d81beaf1be30bb81ecfed2b5ca6d619df35305bf56fd999008e2adfc9d6e6d5326c2894b5914b8d307e93d93a62c4e1e54cc1e4",
+    "profileImage": "",
+    "createdAt": "2026-12-20T11:00:22.704Z"
   }
 }
