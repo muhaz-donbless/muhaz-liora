@@ -1558,5 +1558,15 @@
     "passwordHash": "1231cdd968187bf3ca9ea7f18d81beaf1be30bb81ecfed2b5ca6d619df35305bf56fd999008e2adfc9d6e6d5326c2894b5914b8d307e93d93a62c4e1e54cc1e4",
     "profileImage": "",
     "createdAt": "2026-12-20T11:00:22.704Z"
+  },
+  "lordyblings2hot@gmail.com": {
+    "fullName": "Ogisi Bawo",
+    "email": "lordyblings2hot@gmail.com",
+    "country": "NG",
+    "phone": "08161805000",
+    "passwordSalt": "1e1247eb0b658e9e4737f5193fe0f14d",
+    "passwordHash": "2e5e8c496569c31046c1239ad7df19ea36cb937baa51255a9a913c8736cc702a41f7af197a0a9dd6c01bfd6fb60bd91edd1581a28bdee14fa6c6ba93f125a756",
+    "profileImage": "",
+    "createdAt": "2026-12-20T12:09:12.322Z"
   }
 }
