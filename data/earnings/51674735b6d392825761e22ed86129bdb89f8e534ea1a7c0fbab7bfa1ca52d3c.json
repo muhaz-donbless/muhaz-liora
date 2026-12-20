@@ -2,9 +2,9 @@
   "email": "taiwousmansanusi@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 5700,
+    "leisure": 19950,
     "video": 5622.97,
-    "total": 11322.970000000001
+    "total": 25572.97
   },
   "transactions": [
     {
@@ -30,7 +30,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-19T10:25:34.749Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797732913908",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T02:17:49.961Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797732921353",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T02:17:49.961Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797732934602",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T02:17:49.961Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797732950563",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T02:17:49.961Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797732961686",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-20T02:17:49.961Z"
     }
   ],
-  "updatedAt": "2026-12-19T10:25:34.749Z"
+  "updatedAt": "2026-12-20T02:17:49.961Z"
 }
