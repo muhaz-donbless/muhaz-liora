@@ -2,9 +2,9 @@
   "email": "junneymiracle@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 28500,
-    "video": 47488.630000000005,
-    "total": 75988.62999999999
+    "leisure": 42750,
+    "video": 89441.45000000001,
+    "total": 132191.44999999998
   },
   "transactions": [
     {
@@ -142,7 +142,95 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-19T08:40:30.818Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797791212573",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T19:28:10.610Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797791217317",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T19:28:10.610Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797791223006",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T19:28:10.610Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797791228623",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T19:28:10.610Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797791234545",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T19:28:10.610Z"
+    },
+    {
+      "id": "fcmb:5ce5e7d9-4f0a-48c1-bf7d-2f3ff039cea3",
+      "type": "video",
+      "amount": 7680.25,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T19:28:10.610Z"
+    },
+    {
+      "id": "sterling-bank:4c250b4e-7799-47e4-bb39-15b839c8982e",
+      "type": "video",
+      "amount": 5172.62,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T19:28:10.610Z"
+    },
+    {
+      "id": "union-bank:efc03ccd-4578-4bfc-b787-8d41fd98f891",
+      "type": "video",
+      "amount": 6782.92,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T19:28:10.610Z"
+    },
+    {
+      "id": "kuda:98221c53-1771-4fb7-b6b4-4ac4dc5e70e5",
+      "type": "video",
+      "amount": 8289.89,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T19:28:10.610Z"
+    },
+    {
+      "id": "fidelity-bank:200a9218-18c2-40b6-a382-c5675262bf27",
+      "type": "video",
+      "amount": 5565.96,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T19:28:10.610Z"
+    },
+    {
+      "id": "uba:b1e25968-f275-4155-97de-c84737b66f70",
+      "type": "video",
+      "amount": 8461.18,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T19:28:10.610Z"
     }
   ],
-  "updatedAt": "2026-12-19T08:40:30.818Z"
+  "updatedAt": "2026-12-21T19:28:10.610Z"
 }
