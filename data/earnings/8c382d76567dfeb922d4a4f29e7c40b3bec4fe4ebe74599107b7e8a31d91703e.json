@@ -2,9 +2,9 @@
   "email": "nafisatbadmus28@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 51300,
-    "video": 137622.68,
-    "total": 188922.68000000002
+    "leisure": 57000,
+    "video": 181634.13,
+    "total": 238634.13000000003
   },
   "transactions": [
     {
@@ -294,7 +294,71 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-21T09:11:58.265Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797844336464",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:14:57.420Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797844347899",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:14:57.420Z"
+    },
+    {
+      "id": "carbon:74122e6e-9c0f-4aa5-8167-1ca93b3ab438",
+      "type": "video",
+      "amount": 9622.42,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:14:57.420Z"
+    },
+    {
+      "id": "palmpay:e31aae3a-fcd8-4b7c-9fad-5a252e0e1792",
+      "type": "video",
+      "amount": 9122.28,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:14:57.420Z"
+    },
+    {
+      "id": "fairmoney:0fe53ab8-6b56-4c98-9c72-d1ef2a34f174",
+      "type": "video",
+      "amount": 5677.5,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:14:57.420Z"
+    },
+    {
+      "id": "paga:699aef4b-c01f-43c9-b31a-b0b41e01900f",
+      "type": "video",
+      "amount": 5514.51,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:14:57.420Z"
+    },
+    {
+      "id": "interswitch:e9800583-298c-4806-914a-bb03f4bb9732",
+      "type": "video",
+      "amount": 5008.28,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:14:57.420Z"
+    },
+    {
+      "id": "flutterwave:19b1ee55-f0e0-49e2-9717-a9fb487d44ed",
+      "type": "video",
+      "amount": 9066.46,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:14:57.420Z"
     }
   ],
-  "updatedAt": "2026-12-21T09:11:58.265Z"
+  "updatedAt": "2026-12-21T09:14:57.420Z"
 }
