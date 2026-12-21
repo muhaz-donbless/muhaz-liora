@@ -1658,5 +1658,15 @@
     "passwordHash": "7ff0abefa93c91e526b0802f646ef6ebca48bfc7bd78ae29f13e0e9a6f2e8402751e66bea0981ddfe4f7407efeb369f2a00fa396e02f7a975c2004d01f1ce14f",
     "profileImage": "",
     "createdAt": "2026-12-21T15:47:19.895Z"
+  },
+  "fasanyaabisola22@gmail.com": {
+    "fullName": "Fasanya Rebecca",
+    "email": "fasanyaabisola22@gmail.com",
+    "country": "NG",
+    "phone": "08030410994",
+    "passwordSalt": "d29b823805a32ab34ff821a7ac0f618c",
+    "passwordHash": "10bb57e776bbf1c8d4ec3eba62606aa136edb3ae80ba95615416757134177cc4a078628da05a8be8ee0c30dc9b4893b76cba4024a5a32fd811515dcf4ce9d945",
+    "profileImage": "",
+    "createdAt": "2026-12-21T16:15:15.993Z"
   }
 }
