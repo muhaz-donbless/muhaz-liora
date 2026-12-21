@@ -1,0 +1,60 @@
+{
+  "email": "ganiyatzakariya0@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 43226.6,
+    "total": 43226.6
+  },
+  "transactions": [
+    {
+      "id": "opay:95905c29-9480-4cdf-aabd-3f5a47c208a5",
+      "type": "video",
+      "amount": 6360.21,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T21:29:02.101Z"
+    },
+    {
+      "id": "moniepoint:1a66c712-cbcc-434b-867f-96537c4adbb1",
+      "type": "video",
+      "amount": 5923.95,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T21:29:02.101Z"
+    },
+    {
+      "id": "chowdeck:cb6186eb-04e9-4ea0-af4b-a8393094680c",
+      "type": "video",
+      "amount": 8529.77,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T21:29:02.101Z"
+    },
+    {
+      "id": "okash:94931301-139f-4523-9909-15064301a169",
+      "type": "video",
+      "amount": 8698.77,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T21:29:02.101Z"
+    },
+    {
+      "id": "bokku:72d6f858-56a8-4d26-8453-7d067b6b94c7",
+      "type": "video",
+      "amount": 7693.61,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T21:29:02.101Z"
+    },
+    {
+      "id": "sun-king:38008682-0094-4835-9e53-37fd4dbd5901",
+      "type": "video",
+      "amount": 6020.29,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T21:29:02.101Z"
+    }
+  ],
+  "updatedAt": "2026-12-21T21:29:02.101Z"
+}
