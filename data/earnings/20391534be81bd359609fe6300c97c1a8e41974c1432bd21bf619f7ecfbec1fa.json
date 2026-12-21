@@ -2,9 +2,9 @@
   "email": "ganiyatzakariya0@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 0,
+    "leisure": 14250,
     "video": 43226.6,
-    "total": 43226.6
+    "total": 57476.6
   },
   "transactions": [
     {
@@ -54,7 +54,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-21T21:29:02.101Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797888612838",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T21:32:22.151Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797888623770",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T21:32:22.151Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797888632046",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T21:32:22.151Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797888643230",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T21:32:22.151Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797888652988",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T21:32:22.151Z"
     }
   ],
-  "updatedAt": "2026-12-21T21:29:21.405Z"
+  "updatedAt": "2026-12-21T21:32:22.151Z"
 }
