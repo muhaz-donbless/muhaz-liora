@@ -1678,5 +1678,15 @@
     "passwordHash": "6ef1d091ba2ca4f70583f8b891d4014346f5be7e071499f078e3376b35fb553d7b7dfa825d5fbacb1d9f209ea4f72aad12a6da882b12dcfa78e04d5530ab0413",
     "profileImage": "",
     "createdAt": "2026-12-21T21:19:52.179Z"
+  },
+  "ganiyatzakariya0@gmail.com": {
+    "fullName": "Ganiyat zakariya",
+    "email": "ganiyatzakariya0@gmail.com",
+    "country": "NG",
+    "phone": "07013003574",
+    "passwordSalt": "1777916b45262159af379109ab4e5a13",
+    "passwordHash": "e4ca59649c8b0427153f445dad19d96aa9416e8308fba8c62c543281e7c069fedf40d6d4a8374219ffd33e673f3a5b41244ff0f0aa75541dbb972519cb3010a4",
+    "profileImage": "",
+    "createdAt": "2026-12-21T21:21:40.572Z"
   }
 }
