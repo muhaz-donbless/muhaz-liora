@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 14250,
-    "video": 71295.66,
-    "total": 85545.66
+    "video": 103507.00000000001,
+    "total": 117757.00000000001
   },
   "transactions": [
     {
@@ -118,7 +118,39 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-19T11:29:47.212Z"
+    },
+    {
+      "id": "slot:7f2f21c6-79e3-4808-8952-0b1904956f98",
+      "type": "video",
+      "amount": 7355.72,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T10:18:23.294Z"
+    },
+    {
+      "id": "paga:699aef4b-c01f-43c9-b31a-b0b41e01900f",
+      "type": "video",
+      "amount": 9018.1,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T10:18:23.294Z"
+    },
+    {
+      "id": "sterling-bank:4c250b4e-7799-47e4-bb39-15b839c8982e",
+      "type": "video",
+      "amount": 8120,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T10:18:23.294Z"
+    },
+    {
+      "id": "dangote:7f6b5c41-374a-4ff2-9c1c-0bc44b5f8a5e",
+      "type": "video",
+      "amount": 7717.52,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T10:18:23.294Z"
     }
   ],
-  "updatedAt": "2026-12-19T11:29:47.212Z"
+  "updatedAt": "2026-12-21T10:18:23.294Z"
 }
