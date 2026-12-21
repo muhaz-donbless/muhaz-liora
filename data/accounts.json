@@ -1638,5 +1638,15 @@
     "passwordHash": "0de162cbba9495c9e56cfc0effcefc96336a8731f45090c6f7736c664bf97381ee3d10633fdfec6db72ea3fd23abcad90495b891b15e8a4be9ef834faa8830e6",
     "profileImage": "",
     "createdAt": "2026-12-20T16:08:52.522Z"
+  },
+  "sarafadufe@gmail.com": {
+    "fullName": "Sarafadeen aminat",
+    "email": "sarafadufe@gmail.com",
+    "country": "NG",
+    "phone": "09163319676",
+    "passwordSalt": "dcb6f9eb9fdc768a8dc277edafd97e9b",
+    "passwordHash": "61130025540341d68991b47e42e8aa3812417aff90f439aed39d59300c71a076131dbab6d28070f0b2a4583147575b5e9e8364742a769030790b51f6fe43afbe",
+    "profileImage": "",
+    "createdAt": "2026-12-21T06:26:07.633Z"
   }
 }
