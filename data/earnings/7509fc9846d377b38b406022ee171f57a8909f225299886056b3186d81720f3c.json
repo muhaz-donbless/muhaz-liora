@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 57000,
-    "video": 95031.07999999999,
-    "total": 152031.08
+    "video": 102394.34999999999,
+    "total": 159394.34999999998
   },
   "transactions": [
     {
@@ -262,7 +262,15 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-21T17:41:44.707Z"
+    },
+    {
+      "id": "firstbank:287a8c41-bc32-42cb-abc9-78877ead08b0",
+      "type": "video",
+      "amount": 7363.27,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T17:44:01.526Z"
     }
   ],
-  "updatedAt": "2026-12-21T17:43:40.126Z"
+  "updatedAt": "2026-12-21T17:44:01.526Z"
 }
