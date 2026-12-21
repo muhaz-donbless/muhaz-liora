@@ -2,9 +2,9 @@
   "email": "fasanyaabisola22@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 14250,
+    "leisure": 17100,
     "video": 45783.18,
-    "total": 60033.18
+    "total": 62883.18
   },
   "transactions": [
     {
@@ -94,7 +94,15 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-21T16:27:44.014Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797957289006",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T16:35:26.365Z"
     }
   ],
-  "updatedAt": "2026-12-21T16:27:44.014Z"
+  "updatedAt": "2026-12-21T16:35:26.365Z"
 }
