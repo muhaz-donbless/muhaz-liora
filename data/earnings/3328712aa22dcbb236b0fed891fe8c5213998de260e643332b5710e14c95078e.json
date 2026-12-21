@@ -1,0 +1,52 @@
+{
+  "email": "sarafadufe@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 14250,
+    "video": 0,
+    "total": 14250
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-2:1797834400550",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T06:31:45.302Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797834415534",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T06:31:45.302Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797834429091",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T06:31:45.302Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797834440356",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T06:31:45.302Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797834473977",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T06:31:45.302Z"
+    }
+  ],
+  "updatedAt": "2026-12-21T06:31:45.302Z"
+}
