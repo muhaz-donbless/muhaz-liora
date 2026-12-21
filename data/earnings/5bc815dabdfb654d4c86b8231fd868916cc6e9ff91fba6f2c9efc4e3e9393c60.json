@@ -2,9 +2,9 @@
   "email": "marianlove746@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 28500,
-    "video": 82518.98000000001,
-    "total": 111018.98000000003
+    "leisure": 42750,
+    "video": 91934.86000000002,
+    "total": 134684.86000000002
   },
   "transactions": [
     {
@@ -182,7 +182,55 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-21T15:12:50.629Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797865982329",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T15:14:12.127Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797865991107",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T15:14:12.127Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797865998581",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T15:14:12.127Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797866007413",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T15:14:12.127Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797866019031",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T15:14:12.127Z"
+    },
+    {
+      "id": "sun-king:38008682-0094-4835-9e53-37fd4dbd5901",
+      "type": "video",
+      "amount": 9415.88,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T15:14:12.127Z"
     }
   ],
-  "updatedAt": "2026-12-21T15:12:50.629Z"
+  "updatedAt": "2026-12-21T15:14:12.127Z"
 }
