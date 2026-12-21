@@ -1,0 +1,52 @@
+{
+  "email": "lordyblings2hot@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 39157.98,
+    "total": 39157.98
+  },
+  "transactions": [
+    {
+      "id": "chowdeck:cb6186eb-04e9-4ea0-af4b-a8393094680c",
+      "type": "video",
+      "amount": 7522.29,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T08:37:31.919Z"
+    },
+    {
+      "id": "opay:95905c29-9480-4cdf-aabd-3f5a47c208a5",
+      "type": "video",
+      "amount": 7186.79,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T08:37:31.919Z"
+    },
+    {
+      "id": "moniepoint:1a66c712-cbcc-434b-867f-96537c4adbb1",
+      "type": "video",
+      "amount": 6204.28,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T08:37:31.919Z"
+    },
+    {
+      "id": "okash:94931301-139f-4523-9909-15064301a169",
+      "type": "video",
+      "amount": 9525.09,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T08:37:31.919Z"
+    },
+    {
+      "id": "bokku:72d6f858-56a8-4d26-8453-7d067b6b94c7",
+      "type": "video",
+      "amount": 8719.53,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T08:37:31.919Z"
+    }
+  ],
+  "updatedAt": "2026-12-21T08:37:31.919Z"
+}
