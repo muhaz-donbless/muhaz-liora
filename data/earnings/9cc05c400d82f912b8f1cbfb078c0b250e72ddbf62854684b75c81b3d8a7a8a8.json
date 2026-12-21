@@ -2,9 +2,9 @@
   "email": "takinleye948@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 14250,
+    "leisure": 28500,
     "video": 6119.31,
-    "total": 20369.31
+    "total": 34619.31
   },
   "transactions": [
     {
@@ -54,7 +54,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-21T04:11:32.080Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797846337390",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:47:33.911Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797846347486",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:47:33.911Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797846355251",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:47:33.911Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797846370944",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:47:33.911Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797846377887",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:47:33.911Z"
     }
   ],
-  "updatedAt": "2026-12-21T09:45:28.070Z"
+  "updatedAt": "2026-12-21T09:47:33.911Z"
 }
