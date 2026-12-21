@@ -1,0 +1,52 @@
+{
+  "email": "ayomidemine80@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 14250,
+    "video": 0,
+    "total": 14250
+  },
+  "transactions": [
+    {
+      "id": "product-recommendation-creator-2:1797777047522",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:26:59.873Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797777056581",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:26:59.873Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797777062360",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:26:59.873Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797777068745",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:26:59.873Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797777074645",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:26:59.873Z"
+    }
+  ],
+  "updatedAt": "2026-12-21T09:26:59.873Z"
+}
