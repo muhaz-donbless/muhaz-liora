@@ -2,9 +2,9 @@
   "email": "bensonoghenerukevwe99@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 42750,
-    "video": 131225.18999999997,
-    "total": 173975.19
+    "leisure": 45600,
+    "video": 175149.05999999997,
+    "total": 220749.06
   },
   "transactions": [
     {
@@ -270,7 +270,63 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-20T05:47:41.016Z"
+    },
+    {
+      "id": "carbon:74122e6e-9c0f-4aa5-8167-1ca93b3ab438",
+      "type": "video",
+      "amount": 7461.27,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:32:50.375Z"
+    },
+    {
+      "id": "palmpay:e31aae3a-fcd8-4b7c-9fad-5a252e0e1792",
+      "type": "video",
+      "amount": 5105.19,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:32:50.375Z"
+    },
+    {
+      "id": "fairmoney:0fe53ab8-6b56-4c98-9c72-d1ef2a34f174",
+      "type": "video",
+      "amount": 6436.78,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:32:50.375Z"
+    },
+    {
+      "id": "paga:699aef4b-c01f-43c9-b31a-b0b41e01900f",
+      "type": "video",
+      "amount": 8014.19,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:32:50.375Z"
+    },
+    {
+      "id": "interswitch:e9800583-298c-4806-914a-bb03f4bb9732",
+      "type": "video",
+      "amount": 8765.63,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:32:50.375Z"
+    },
+    {
+      "id": "flutterwave:19b1ee55-f0e0-49e2-9717-a9fb487d44ed",
+      "type": "video",
+      "amount": 8140.81,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:32:50.375Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797845543280",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:32:50.375Z"
     }
   ],
-  "updatedAt": "2026-12-20T05:47:41.016Z"
+  "updatedAt": "2026-12-21T09:32:50.375Z"
 }
