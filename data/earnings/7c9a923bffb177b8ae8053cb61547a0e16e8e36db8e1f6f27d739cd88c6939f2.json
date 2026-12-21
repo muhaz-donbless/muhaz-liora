@@ -2,9 +2,9 @@
   "email": "adakuogechi225@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 28500,
+    "leisure": 42750,
     "video": 96568.70000000003,
-    "total": 125068.70000000003
+    "total": 139318.7
   },
   "transactions": [
     {
@@ -182,7 +182,47 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-20T08:03:57.090Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797849207381",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T16:36:50.670Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797849214959",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T16:36:50.670Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797849221279",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T16:36:50.670Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797849226544",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T16:36:50.670Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797849232359",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T16:36:50.670Z"
     }
   ],
-  "updatedAt": "2026-12-20T08:03:57.090Z"
+  "updatedAt": "2026-12-21T16:36:50.670Z"
 }
