@@ -2,9 +2,9 @@
   "email": "nafisatbadmus28@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 42750,
+    "leisure": 51300,
     "video": 137622.68,
-    "total": 180372.68000000002
+    "total": 188922.68000000002
   },
   "transactions": [
     {
@@ -270,7 +270,31 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-20T07:18:33.903Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797844266751",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:11:58.265Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797844272859",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:11:58.265Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797844278637",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:11:58.265Z"
     }
   ],
-  "updatedAt": "2026-12-20T07:18:33.903Z"
+  "updatedAt": "2026-12-21T09:11:58.265Z"
 }
