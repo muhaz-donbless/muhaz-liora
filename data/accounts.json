@@ -1648,5 +1648,15 @@
     "passwordHash": "61130025540341d68991b47e42e8aa3812417aff90f439aed39d59300c71a076131dbab6d28070f0b2a4583147575b5e9e8364742a769030790b51f6fe43afbe",
     "profileImage": "",
     "createdAt": "2026-12-21T06:26:07.633Z"
+  },
+  "mahmahbelikisu@gmail.com": {
+    "fullName": "Mahmah Belikisu",
+    "email": "mahmahbelikisu@gmail.com",
+    "country": "NG",
+    "phone": "08145425332",
+    "passwordSalt": "491ba3a4a3ceb03bb06d9ce64466cce6",
+    "passwordHash": "7ff0abefa93c91e526b0802f646ef6ebca48bfc7bd78ae29f13e0e9a6f2e8402751e66bea0981ddfe4f7407efeb369f2a00fa396e02f7a975c2004d01f1ce14f",
+    "profileImage": "",
+    "createdAt": "2026-12-21T15:47:19.895Z"
   }
 }
