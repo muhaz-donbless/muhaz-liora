@@ -2,9 +2,9 @@
   "email": "cynthiajune1@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 28500,
+    "leisure": 42750,
     "video": 65663.68000000001,
-    "total": 94163.68
+    "total": 108413.68
   },
   "transactions": [
     {
@@ -150,7 +150,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-20T16:21:23.219Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797867411411",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T15:37:34.405Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797867416319",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T15:37:34.405Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797867420935",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T15:37:34.405Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797867428329",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T15:37:34.405Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797867434061",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T15:37:34.405Z"
     }
   ],
-  "updatedAt": "2026-12-20T16:21:24.316Z"
+  "updatedAt": "2026-12-21T15:37:34.405Z"
 }
