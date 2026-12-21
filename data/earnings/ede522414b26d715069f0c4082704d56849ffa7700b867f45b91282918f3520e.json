@@ -2,9 +2,9 @@
   "email": "yetundeakinloye20@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 39900,
+    "leisure": 42750,
     "video": 160257.28,
-    "total": 200157.28
+    "total": 203007.28
   },
   "transactions": [
     {
@@ -310,7 +310,15 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-21T11:51:08.095Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797859468237",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T14:29:57.607Z"
     }
   ],
-  "updatedAt": "2026-12-21T11:51:08.095Z"
+  "updatedAt": "2026-12-21T14:29:57.607Z"
 }
