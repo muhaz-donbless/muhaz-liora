@@ -2,9 +2,9 @@
   "email": "ve7288822@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 28500,
-    "video": 48198.81,
-    "total": 76698.81
+    "leisure": 42750,
+    "video": 69587.06,
+    "total": 112337.06
   },
   "transactions": [
     {
@@ -134,7 +134,71 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-20T18:23:42.843Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797844772757",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:22:17.170Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797844781184",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:22:17.170Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797844787097",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:22:17.170Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797844793478",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:22:17.170Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797844799510",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:22:17.170Z"
+    },
+    {
+      "id": "bokku:72d6f858-56a8-4d26-8453-7d067b6b94c7",
+      "type": "video",
+      "amount": 5386.75,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:22:17.170Z"
+    },
+    {
+      "id": "firstbank:287a8c41-bc32-42cb-abc9-78877ead08b0",
+      "type": "video",
+      "amount": 7652.79,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:22:17.170Z"
+    },
+    {
+      "id": "zenith-bank:29e4e65c-ce44-40d2-9d2c-edd14d26866e",
+      "type": "video",
+      "amount": 8348.71,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T09:22:17.170Z"
     }
   ],
-  "updatedAt": "2026-12-20T18:23:42.843Z"
+  "updatedAt": "2026-12-21T09:22:17.170Z"
 }
