@@ -2,9 +2,9 @@
   "email": "joykemeniha@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 42750,
+    "leisure": 57000,
     "video": 87667.11,
-    "total": 130417.10999999999
+    "total": 144667.11
   },
   "transactions": [
     {
@@ -222,7 +222,47 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-20T09:31:24.219Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797843537311",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T15:13:09.246Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797843542050",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T15:13:09.246Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797843546997",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T15:13:09.246Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797843553162",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T15:13:09.246Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797843559878",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T15:13:09.246Z"
     }
   ],
-  "updatedAt": "2026-12-20T09:31:24.219Z"
+  "updatedAt": "2026-12-21T15:13:09.246Z"
 }
