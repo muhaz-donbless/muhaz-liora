@@ -1,5 +1,5 @@
 {
-  "balance": 232500,
+  "balance": 242000,
   "currency": "NGN",
   "processedPaymentIds": [
     "PAY-PAGA-bda82a7b552e043084b71b17",
@@ -25,6 +25,7 @@
     "PAY-PAGA-45fc49b5272ca3175785690b",
     "PAY-PAGA-e5913b21bc7a99f5595b510b",
     "PAY-PAGA-fa76b402a5464eab1bcb7918",
-    "PAY-PAGA-6437ac5ec97ff4746aa57524"
+    "PAY-PAGA-6437ac5ec97ff4746aa57524",
+    "PAY-PAGA-1897b93f0431d0b5a8806df6"
   ]
 }
