@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 57000,
-    "video": 98938.86000000002,
-    "total": 155938.86
+    "video": 139321.81,
+    "total": 196321.81
   },
   "transactions": [
     {
@@ -270,7 +270,55 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-21T07:11:59.776Z"
+    },
+    {
+      "id": "firstbank:287a8c41-bc32-42cb-abc9-78877ead08b0",
+      "type": "video",
+      "amount": 6098.06,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T07:13:58.708Z"
+    },
+    {
+      "id": "zenith-bank:29e4e65c-ce44-40d2-9d2c-edd14d26866e",
+      "type": "video",
+      "amount": 5376.23,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T07:13:58.708Z"
+    },
+    {
+      "id": "uba:b1e25968-f275-4155-97de-c84737b66f70",
+      "type": "video",
+      "amount": 6536.11,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T07:13:58.708Z"
+    },
+    {
+      "id": "fcmb:5ce5e7d9-4f0a-48c1-bf7d-2f3ff039cea3",
+      "type": "video",
+      "amount": 7111.09,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T07:13:58.708Z"
+    },
+    {
+      "id": "kuda:98221c53-1771-4fb7-b6b4-4ac4dc5e70e5",
+      "type": "video",
+      "amount": 5406.82,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T07:13:58.708Z"
+    },
+    {
+      "id": "union-bank:efc03ccd-4578-4bfc-b787-8d41fd98f891",
+      "type": "video",
+      "amount": 9854.64,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-21T07:13:58.708Z"
     }
   ],
-  "updatedAt": "2026-12-21T07:11:59.776Z"
+  "updatedAt": "2026-12-21T07:13:58.708Z"
 }
