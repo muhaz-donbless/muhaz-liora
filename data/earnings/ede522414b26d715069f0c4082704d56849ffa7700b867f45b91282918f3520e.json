@@ -2,9 +2,9 @@
   "email": "yetundeakinloye20@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 28500,
+    "leisure": 39900,
     "video": 160257.28,
-    "total": 188757.28
+    "total": 200157.28
   },
   "transactions": [
     {
@@ -278,7 +278,39 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-21T11:29:49.713Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797852602725",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T11:51:08.095Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797852609522",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T11:51:08.095Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797852623645",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T11:51:08.095Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797852637039",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-21T11:51:08.095Z"
     }
   ],
-  "updatedAt": "2026-12-21T11:29:49.713Z"
+  "updatedAt": "2026-12-21T11:51:08.095Z"
 }
