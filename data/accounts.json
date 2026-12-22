@@ -1698,5 +1698,15 @@
     "passwordHash": "4ea5220434ede1e689ff9d52dbbf11c4ac8b0214806b5f184b2a8aee353d91e7486c1a4bfcd15131f490e135efabff882394b1d1628b7c28dd574e26fda29ba9",
     "profileImage": "",
     "createdAt": "2026-12-22T07:17:18.548Z"
+  },
+  "segunsonkar@gmail.com": {
+    "fullName": "Segun sonkar",
+    "email": "segunsonkar@gmail.com",
+    "country": "NG",
+    "phone": "09031116750",
+    "passwordSalt": "34adecc98ae5f4d4ea65520cb02e4023",
+    "passwordHash": "1b53185d2a1b07d8f3f626ea229ff7cb043db9c34ac1a42f7d2c765b5e1877186e09dc939444e0cde5444ceb2246635d95e6db1e4d7a9a16813e7e100f0fe1b6",
+    "profileImage": "",
+    "createdAt": "2026-12-22T15:36:32.829Z"
   }
 }
