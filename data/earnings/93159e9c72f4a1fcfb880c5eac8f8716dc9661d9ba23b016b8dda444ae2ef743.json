@@ -2,9 +2,9 @@
   "email": "anikerufus9@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 25650,
+    "leisure": 39900,
     "video": 42414.93000000001,
-    "total": 68064.93000000001
+    "total": 82314.93000000001
   },
   "transactions": [
     {
@@ -126,7 +126,47 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-21T11:53:04.635Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797915457891",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-22T04:59:24.105Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797915471961",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-22T04:59:24.105Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797915478849",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-22T04:59:24.105Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797915491777",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-22T04:59:24.105Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797915498942",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-22T04:59:24.105Z"
     }
   ],
-  "updatedAt": "2026-12-21T11:53:04.635Z"
+  "updatedAt": "2026-12-22T04:59:24.105Z"
 }
