@@ -2,9 +2,9 @@
   "email": "mumbest566@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 0,
+    "leisure": 14250,
     "video": 7123.2,
-    "total": 7123.2
+    "total": 21373.2
   },
   "transactions": [
     {
@@ -14,7 +14,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-19T12:34:15.150Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797687860297",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-22T19:06:19.632Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797687874952",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-22T19:06:19.632Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797687895530",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-22T19:06:19.632Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797687912090",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-22T19:06:19.632Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797687928687",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-22T19:06:19.632Z"
     }
   ],
-  "updatedAt": "2026-12-19T12:34:15.150Z"
+  "updatedAt": "2026-12-22T19:06:19.632Z"
 }
