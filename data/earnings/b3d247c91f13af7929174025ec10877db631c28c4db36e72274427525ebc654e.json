@@ -2,9 +2,9 @@
   "email": "ogwucheojomaroselyn@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 42750,
-    "video": 114832.53000000001,
-    "total": 157582.53
+    "leisure": 57000,
+    "video": 163893.99000000005,
+    "total": 220893.99000000002
   },
   "transactions": [
     {
@@ -254,7 +254,95 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-21T10:20:21.538Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797848426920",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-22T12:55:17.711Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797848432243",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-22T12:55:17.711Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797848437929",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-22T12:55:17.711Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797848442493",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-22T12:55:17.711Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797848446129",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-22T12:55:17.711Z"
+    },
+    {
+      "id": "palmpay:e31aae3a-fcd8-4b7c-9fad-5a252e0e1792",
+      "type": "video",
+      "amount": 6775.09,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-22T12:55:17.711Z"
+    },
+    {
+      "id": "paga:699aef4b-c01f-43c9-b31a-b0b41e01900f",
+      "type": "video",
+      "amount": 9809.93,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-22T12:55:17.711Z"
+    },
+    {
+      "id": "interswitch:e9800583-298c-4806-914a-bb03f4bb9732",
+      "type": "video",
+      "amount": 6868.79,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-22T12:55:17.711Z"
+    },
+    {
+      "id": "flutterwave:19b1ee55-f0e0-49e2-9717-a9fb487d44ed",
+      "type": "video",
+      "amount": 9224.88,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-22T12:55:17.712Z"
+    },
+    {
+      "id": "remita:40bdc4ad-9d85-4e10-9c8b-1fc6caa9d1ce",
+      "type": "video",
+      "amount": 8034.79,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-22T12:55:17.712Z"
+    },
+    {
+      "id": "paystack:302e7a5e-a5df-4f1c-add9-6281a5c7702c",
+      "type": "video",
+      "amount": 8347.98,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-22T12:55:17.712Z"
     }
   ],
-  "updatedAt": "2026-12-21T10:20:21.538Z"
+  "updatedAt": "2026-12-22T12:55:17.712Z"
 }
