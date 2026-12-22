@@ -1688,5 +1688,15 @@
     "passwordHash": "e4ca59649c8b0427153f445dad19d96aa9416e8308fba8c62c543281e7c069fedf40d6d4a8374219ffd33e673f3a5b41244ff0f0aa75541dbb972519cb3010a4",
     "profileImage": "",
     "createdAt": "2026-12-21T21:21:40.572Z"
+  },
+  "chukwumapeace123@gmail.com": {
+    "fullName": "Peace John",
+    "email": "chukwumapeace123@gmail.com",
+    "country": "NG",
+    "phone": "09114072053",
+    "passwordSalt": "e101d950bc0e2bd7f24f75994c3f6c7d",
+    "passwordHash": "4ea5220434ede1e689ff9d52dbbf11c4ac8b0214806b5f184b2a8aee353d91e7486c1a4bfcd15131f490e135efabff882394b1d1628b7c28dd574e26fda29ba9",
+    "profileImage": "",
+    "createdAt": "2026-12-22T07:17:18.548Z"
   }
 }
