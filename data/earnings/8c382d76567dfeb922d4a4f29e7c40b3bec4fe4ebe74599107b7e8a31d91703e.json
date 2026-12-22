@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 71250,
-    "video": 181634.13,
-    "total": 252884.13000000003
+    "video": 224146.16000000003,
+    "total": 295396.16000000003
   },
   "transactions": [
     {
@@ -398,7 +398,55 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-22T08:41:51.389Z"
+    },
+    {
+      "id": "paystack:302e7a5e-a5df-4f1c-add9-6281a5c7702c",
+      "type": "video",
+      "amount": 6344.88,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-22T08:43:54.910Z"
+    },
+    {
+      "id": "remita:40bdc4ad-9d85-4e10-9c8b-1fc6caa9d1ce",
+      "type": "video",
+      "amount": 8580.49,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-22T08:43:54.910Z"
+    },
+    {
+      "id": "jiji:0cfeb6ae-0d8f-405d-a13b-a41f0b9c513d",
+      "type": "video",
+      "amount": 8829.23,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-22T08:43:54.910Z"
+    },
+    {
+      "id": "jumia:2392a538-aded-4f32-a36b-39fd7fa5bddf",
+      "type": "video",
+      "amount": 4888.76,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-22T08:43:54.910Z"
+    },
+    {
+      "id": "konga:0f29791f-8d48-4af1-9e19-96043fa5af62",
+      "type": "video",
+      "amount": 6117.88,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-22T08:43:54.910Z"
+    },
+    {
+      "id": "slot:7f2f21c6-79e3-4808-8952-0b1904956f98",
+      "type": "video",
+      "amount": 7750.79,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-22T08:43:54.910Z"
     }
   ],
-  "updatedAt": "2026-12-22T08:41:51.389Z"
+  "updatedAt": "2026-12-22T08:43:54.910Z"
 }
