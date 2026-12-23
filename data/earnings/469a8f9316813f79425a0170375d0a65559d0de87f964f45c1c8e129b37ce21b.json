@@ -1,0 +1,36 @@
+{
+  "email": "mosebolatanferanmi0@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 16259.310000000001,
+    "total": 16259.310000000001
+  },
+  "transactions": [
+    {
+      "id": "gtbank:4b55bd1a-3068-43b3-a10e-325b07646c4d",
+      "type": "video",
+      "amount": 6014.94,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-23T22:34:10.012Z"
+    },
+    {
+      "id": "opay:95905c29-9480-4cdf-aabd-3f5a47c208a5",
+      "type": "video",
+      "amount": 5249.33,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-23T22:34:10.012Z"
+    },
+    {
+      "id": "kuda:98221c53-1771-4fb7-b6b4-4ac4dc5e70e5",
+      "type": "video",
+      "amount": 4995.04,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-23T22:34:10.012Z"
+    }
+  ],
+  "updatedAt": "2026-12-23T22:34:10.012Z"
+}
