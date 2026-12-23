@@ -2,9 +2,9 @@
   "email": "ikechukwuexcellent32@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 85500,
+    "leisure": 99750,
     "video": 215955.87999999995,
-    "total": 301455.88000000006
+    "total": 315705.88000000006
   },
   "transactions": [
     {
@@ -486,7 +486,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-23T03:25:20.598Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1798070095589",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T23:56:51.997Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1798070101503",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T23:56:51.997Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1798070108033",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T23:56:51.997Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1798070112831",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T23:56:51.997Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1798070116528",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T23:56:51.997Z"
     }
   ],
-  "updatedAt": "2026-12-23T03:25:20.598Z"
+  "updatedAt": "2026-12-23T23:56:51.997Z"
 }
