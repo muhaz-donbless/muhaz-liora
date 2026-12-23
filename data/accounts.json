@@ -1728,5 +1728,15 @@
     "passwordHash": "e1dbaf96ba138bc23b2040040282b79d66adc001159449930a401e0fde1b074411927cef05f9a8fd738aec39c864183be5a0751141dd2e37636633f09f05bed6",
     "profileImage": "",
     "createdAt": "2026-12-23T08:29:37.983Z"
+  },
+  "oladam123@gmail.com": {
+    "fullName": "Olad dam",
+    "email": "oladam123@gmail.com",
+    "country": "NG",
+    "phone": "81122334455",
+    "passwordSalt": "e42695d1848d8cbc862a40739ddd13c0",
+    "passwordHash": "5a1b83e5829c657894a4940a09992905f2effbd938ebba2e3b930525a1943a336af7ba414c8aac554aac1737db60d729d57b1c75f4a0778af41c0c9a06510cf5",
+    "profileImage": "",
+    "createdAt": "2026-12-23T08:53:12.857Z"
   }
 }
