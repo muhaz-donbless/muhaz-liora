@@ -2,9 +2,9 @@
   "email": "kadedeji16@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 57000,
+    "leisure": 71250,
     "video": 189227.40000000002,
-    "total": 246227.40000000002
+    "total": 260477.40000000002
   },
   "transactions": [
     {
@@ -358,7 +358,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-23T08:53:30.943Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1798016021426",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T08:54:47.395Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1798016025325",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T08:54:47.395Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1798016029485",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T08:54:47.395Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1798016033396",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T08:54:47.395Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1798016039576",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T08:54:47.395Z"
     }
   ],
-  "updatedAt": "2026-12-23T08:53:32.318Z"
+  "updatedAt": "2026-12-23T08:54:47.395Z"
 }
