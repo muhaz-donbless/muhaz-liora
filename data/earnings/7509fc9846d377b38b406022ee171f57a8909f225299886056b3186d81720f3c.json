@@ -2,9 +2,9 @@
   "email": "fasanyaabisola22@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 71250,
+    "leisure": 85500,
     "video": 127013.31999999999,
-    "total": 198263.31999999995
+    "total": 212513.31999999995
   },
   "transactions": [
     {
@@ -334,7 +334,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-22T14:57:37.161Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1798066825251",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T23:03:32.129Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1798066829493",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T23:03:32.129Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1798066834310",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T23:03:32.129Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1798066841747",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T23:03:32.129Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1798066846070",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T23:03:32.129Z"
     }
   ],
-  "updatedAt": "2026-12-22T14:57:40.338Z"
+  "updatedAt": "2026-12-23T23:03:32.129Z"
 }
