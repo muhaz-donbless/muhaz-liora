@@ -2,9 +2,9 @@
   "email": "oluwadarasimik47@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 28500,
+    "leisure": 42750,
     "video": 77411.37,
-    "total": 105911.36999999998
+    "total": 120161.36999999998
   },
   "transactions": [
     {
@@ -166,7 +166,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-19T10:56:41.550Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1798020678259",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T11:17:30.835Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1798020683297",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T11:17:30.835Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1798020687645",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T11:17:30.835Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1798020692991",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T11:17:30.835Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1798020697992",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T11:17:30.835Z"
     }
   ],
-  "updatedAt": "2026-12-19T10:56:41.550Z"
+  "updatedAt": "2026-12-23T11:17:30.835Z"
 }
