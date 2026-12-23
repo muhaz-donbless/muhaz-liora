@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 14250,
-    "video": 140866.82000000004,
-    "total": 155116.82000000004
+    "video": 174212.31000000003,
+    "total": 188462.31000000003
   },
   "transactions": [
     {
@@ -198,7 +198,39 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-22T14:50:39.904Z"
+    },
+    {
+      "id": "firstbank:287a8c41-bc32-42cb-abc9-78877ead08b0",
+      "type": "video",
+      "amount": 8803.8,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-23T08:16:13.955Z"
+    },
+    {
+      "id": "fcmb:5ce5e7d9-4f0a-48c1-bf7d-2f3ff039cea3",
+      "type": "video",
+      "amount": 9719.57,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-23T08:16:13.955Z"
+    },
+    {
+      "id": "kuda:98221c53-1771-4fb7-b6b4-4ac4dc5e70e5",
+      "type": "video",
+      "amount": 5502.18,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-23T08:16:13.955Z"
+    },
+    {
+      "id": "union-bank:efc03ccd-4578-4bfc-b787-8d41fd98f891",
+      "type": "video",
+      "amount": 9319.94,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-23T08:16:13.955Z"
     }
   ],
-  "updatedAt": "2026-12-22T14:50:39.904Z"
+  "updatedAt": "2026-12-23T08:16:13.955Z"
 }
