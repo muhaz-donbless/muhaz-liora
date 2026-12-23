@@ -1718,5 +1718,15 @@
     "passwordHash": "df5c9f821e9a08fb027f62d57badc4ed0c777c23f7b675e9c3c5f8cd8d81238b28de6c0c0dc7a2f1a08a0818b09e9034f095c40346b53c51fa04c5dc13695d55",
     "profileImage": "",
     "createdAt": "2026-12-23T08:22:27.394Z"
+  },
+  "samibiyun6@gmail.com": {
+    "fullName": "Sami Biyun",
+    "email": "samibiyun6@gmail.com",
+    "country": "NG",
+    "phone": "08139036788",
+    "passwordSalt": "460a10ca01189e60b3b85d16503b211b",
+    "passwordHash": "e1dbaf96ba138bc23b2040040282b79d66adc001159449930a401e0fde1b074411927cef05f9a8fd738aec39c864183be5a0751141dd2e37636633f09f05bed6",
+    "profileImage": "",
+    "createdAt": "2026-12-23T08:29:37.983Z"
   }
 }
