@@ -2,9 +2,9 @@
   "email": "bolaitan585@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 57000,
-    "video": 174219.54,
-    "total": 231219.54000000004
+    "leisure": 71250,
+    "video": 220242.80000000002,
+    "total": 291492.8
   },
   "transactions": [
     {
@@ -358,7 +358,95 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-21T23:25:29.271Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1798013725347",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T08:17:40.816Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1798013732708",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T08:17:40.816Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1798013736137",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T08:17:40.816Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1798013741113",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T08:17:40.816Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1798013745433",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T08:17:40.816Z"
+    },
+    {
+      "id": "fairmoney:0fe53ab8-6b56-4c98-9c72-d1ef2a34f174",
+      "type": "video",
+      "amount": 7836.1,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-23T08:17:40.816Z"
+    },
+    {
+      "id": "remita:40bdc4ad-9d85-4e10-9c8b-1fc6caa9d1ce",
+      "type": "video",
+      "amount": 7717.56,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-23T08:17:40.816Z"
+    },
+    {
+      "id": "jiji:0cfeb6ae-0d8f-405d-a13b-a41f0b9c513d",
+      "type": "video",
+      "amount": 7242.65,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-23T08:17:40.816Z"
+    },
+    {
+      "id": "jumia:2392a538-aded-4f32-a36b-39fd7fa5bddf",
+      "type": "video",
+      "amount": 9704.1,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-23T08:17:40.817Z"
+    },
+    {
+      "id": "konga:0f29791f-8d48-4af1-9e19-96043fa5af62",
+      "type": "video",
+      "amount": 6823.29,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-23T08:17:40.817Z"
+    },
+    {
+      "id": "slot:7f2f21c6-79e3-4808-8952-0b1904956f98",
+      "type": "video",
+      "amount": 6699.56,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-23T08:17:40.817Z"
     }
   ],
-  "updatedAt": "2026-12-21T23:25:29.271Z"
+  "updatedAt": "2026-12-23T08:17:40.817Z"
 }
