@@ -2,9 +2,9 @@
   "email": "christabelugbem1@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 14250,
-    "video": 39279.82000000001,
-    "total": 53529.81999999999
+    "leisure": 28500,
+    "video": 86125.02000000002,
+    "total": 114625.01999999999
   },
   "transactions": [
     {
@@ -94,7 +94,95 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-19T20:05:47.658Z"
+    },
+    {
+      "id": "okash:94931301-139f-4523-9909-15064301a169",
+      "type": "video",
+      "amount": 9553.17,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-23T16:06:04.014Z"
+    },
+    {
+      "id": "sun-king:38008682-0094-4835-9e53-37fd4dbd5901",
+      "type": "video",
+      "amount": 6787.25,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-23T16:06:04.014Z"
+    },
+    {
+      "id": "bokku:72d6f858-56a8-4d26-8453-7d067b6b94c7",
+      "type": "video",
+      "amount": 5624.68,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-23T16:06:04.014Z"
+    },
+    {
+      "id": "indomie:ce3c4706-e39d-4796-9154-c0ef288ad3c7",
+      "type": "video",
+      "amount": 6860.09,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-23T16:06:04.014Z"
+    },
+    {
+      "id": "gtbank:4b55bd1a-3068-43b3-a10e-325b07646c4d",
+      "type": "video",
+      "amount": 8290.32,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-23T16:06:04.014Z"
+    },
+    {
+      "id": "access-bank:3142018a-ab54-4646-9663-8b9f752e82dd",
+      "type": "video",
+      "amount": 9729.69,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-23T16:06:04.014Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1797851468557",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T16:06:04.014Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1797851475758",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T16:06:04.014Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1797851480418",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T16:06:04.014Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1797851486064",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T16:06:04.014Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1797851499011",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T16:06:04.014Z"
     }
   ],
-  "updatedAt": "2026-12-19T20:05:47.658Z"
+  "updatedAt": "2026-12-23T16:06:04.014Z"
 }
