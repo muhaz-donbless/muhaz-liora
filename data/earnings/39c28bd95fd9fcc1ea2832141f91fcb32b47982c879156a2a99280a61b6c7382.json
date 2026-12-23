@@ -2,9 +2,9 @@
   "email": "nnamditochi042@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 42750,
+    "leisure": 57000,
     "video": 94530.55000000002,
-    "total": 137280.55
+    "total": 151530.55
   },
   "transactions": [
     {
@@ -222,7 +222,47 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-23T05:02:01.378Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1798022982167",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T10:50:47.563Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1798022987918",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T10:50:47.563Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1798022993545",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T10:50:47.563Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1798022999286",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T10:50:47.563Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1798023006148",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-23T10:50:47.563Z"
     }
   ],
-  "updatedAt": "2026-12-23T05:02:01.378Z"
+  "updatedAt": "2026-12-23T10:50:47.563Z"
 }
