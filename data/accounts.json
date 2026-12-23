@@ -1708,5 +1708,15 @@
     "passwordHash": "1b53185d2a1b07d8f3f626ea229ff7cb043db9c34ac1a42f7d2c765b5e1877186e09dc939444e0cde5444ceb2246635d95e6db1e4d7a9a16813e7e100f0fe1b6",
     "profileImage": "",
     "createdAt": "2026-12-22T15:36:32.829Z"
+  },
+  "edehchisomlucy@gmail.com": {
+    "fullName": "Lucia somzy",
+    "email": "edehchisomlucy@gmail.com",
+    "country": "ZA",
+    "phone": "07025077873",
+    "passwordSalt": "f6f8caf564c6ef5ca3b09bc43b2cd567",
+    "passwordHash": "df5c9f821e9a08fb027f62d57badc4ed0c777c23f7b675e9c3c5f8cd8d81238b28de6c0c0dc7a2f1a08a0818b09e9034f095c40346b53c51fa04c5dc13695d55",
+    "profileImage": "",
+    "createdAt": "2026-12-23T08:22:27.394Z"
   }
 }
