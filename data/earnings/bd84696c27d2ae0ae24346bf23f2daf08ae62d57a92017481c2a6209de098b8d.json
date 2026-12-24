@@ -2,9 +2,9 @@
   "email": "christabelugbem1@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 28500,
+    "leisure": 42750,
     "video": 86125.02000000002,
-    "total": 114625.01999999999
+    "total": 128875.01999999999
   },
   "transactions": [
     {
@@ -182,7 +182,47 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-23T16:06:04.014Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1798154888814",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T23:28:53.794Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1798154893376",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T23:28:53.794Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1798154899430",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T23:28:53.794Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1798154904940",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T23:28:53.794Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1798154909104",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T23:28:53.794Z"
     }
   ],
-  "updatedAt": "2026-12-23T16:06:04.014Z"
+  "updatedAt": "2026-12-24T23:28:53.794Z"
 }
