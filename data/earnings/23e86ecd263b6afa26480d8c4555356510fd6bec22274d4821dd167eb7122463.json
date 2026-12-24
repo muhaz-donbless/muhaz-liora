@@ -2,9 +2,9 @@
   "email": "pamieghah@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 0,
-    "video": 39304.590000000004,
-    "total": 39304.590000000004
+    "leisure": 14250,
+    "video": 45282.61,
+    "total": 59532.61
   },
   "transactions": [
     {
@@ -54,7 +54,55 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-24T12:35:54.265Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1798115774721",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T12:40:18.009Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1798115797190",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T12:40:18.009Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1798115808574",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T12:40:18.009Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1798115818406",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T12:40:18.009Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1798115839169",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T12:40:18.009Z"
+    },
+    {
+      "id": "bokku:72d6f858-56a8-4d26-8453-7d067b6b94c7",
+      "type": "video",
+      "amount": 5978.02,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-24T12:40:18.009Z"
     }
   ],
-  "updatedAt": "2026-12-24T12:35:54.265Z"
+  "updatedAt": "2026-12-24T12:40:18.009Z"
 }
