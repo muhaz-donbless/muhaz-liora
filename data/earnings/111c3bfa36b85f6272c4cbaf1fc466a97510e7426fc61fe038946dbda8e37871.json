@@ -2,9 +2,9 @@
   "email": "bensonoghenerukevwe99@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 85500,
+    "leisure": 99750,
     "video": 220713.26999999996,
-    "total": 306213.27
+    "total": 320463.27
   },
   "transactions": [
     {
@@ -486,7 +486,47 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-23T10:34:34.083Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1798146377427",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T21:28:38.287Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1798146383870",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T21:28:38.287Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1798146389537",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T21:28:38.287Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1798146396764",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T21:28:38.287Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1798146405000",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T21:28:38.287Z"
     }
   ],
-  "updatedAt": "2026-12-23T10:34:34.083Z"
+  "updatedAt": "2026-12-24T21:28:38.287Z"
 }
