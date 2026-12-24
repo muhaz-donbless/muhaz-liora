@@ -2,9 +2,9 @@
   "email": "muhammadolayiwola07@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 35000,
+    "leisure": 49250,
     "video": 79239.71,
-    "total": 114239.71
+    "total": 128489.71
   },
   "transactions": [
     {
@@ -182,7 +182,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-19T20:39:08.663Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1798105943938",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T09:53:54.341Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1798105947373",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T09:53:54.341Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1798105950512",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T09:53:54.341Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1798105954270",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T09:53:54.341Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1798105957539",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-24T09:53:54.341Z"
     }
   ],
-  "updatedAt": "2026-12-19T20:39:08.663Z"
+  "updatedAt": "2026-12-24T09:53:54.341Z"
 }
