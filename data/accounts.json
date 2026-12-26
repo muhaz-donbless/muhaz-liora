@@ -1748,5 +1748,15 @@
     "passwordHash": "f6d4adb7ae773bddf6e738650db145fe30df2c7171bfcebfe916c23bcaf02009b241b02b7bd15d93996011b1bae3f15b0ef6154735af645a14dece069011d305",
     "profileImage": "",
     "createdAt": "2026-12-26T06:03:29.205Z"
+  },
+  "olubukolaomopariola@gmail.com": {
+    "fullName": "Darasimi kehide",
+    "email": "olubukolaomopariola@gmail.com",
+    "country": "NG",
+    "phone": "08152734119",
+    "passwordSalt": "86fec71837472523a727d16b0ababa10",
+    "passwordHash": "0f812292affb6f7c5710a3196883dccb3cb68e328e936c2a37d1637ec5dbd92efd933598ac3cbb021d2bf9f86eea79bf67ed6f0de197526e56aeeafcf3e2b550",
+    "profileImage": "",
+    "createdAt": "2026-12-26T14:17:11.246Z"
   }
 }
