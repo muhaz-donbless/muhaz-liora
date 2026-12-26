@@ -1738,5 +1738,15 @@
     "passwordHash": "5a1b83e5829c657894a4940a09992905f2effbd938ebba2e3b930525a1943a336af7ba414c8aac554aac1737db60d729d57b1c75f4a0778af41c0c9a06510cf5",
     "profileImage": "",
     "createdAt": "2026-12-23T08:53:12.857Z"
+  },
+  "babysiger2026@icloud.cm": {
+    "fullName": "Joy Sunday",
+    "email": "babysiger2026@icloud.cm",
+    "country": "NG",
+    "phone": "07081811758",
+    "passwordSalt": "ccfeb02afe25462686c26bcacc0b41b5",
+    "passwordHash": "f6d4adb7ae773bddf6e738650db145fe30df2c7171bfcebfe916c23bcaf02009b241b02b7bd15d93996011b1bae3f15b0ef6154735af645a14dece069011d305",
+    "profileImage": "",
+    "createdAt": "2026-12-26T06:03:29.205Z"
   }
 }
