@@ -1,0 +1,28 @@
+{
+  "email": "babysiger2026@icloud.cm",
+  "balances": {
+    "commission": 0,
+    "leisure": 2850,
+    "video": 5843.94,
+    "total": 8693.939999999999
+  },
+  "transactions": [
+    {
+      "id": "opay:95905c29-9480-4cdf-aabd-3f5a47c208a5",
+      "type": "video",
+      "amount": 5843.94,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-26T06:29:05.408Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1798265377290",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-26T06:29:05.409Z"
+    }
+  ],
+  "updatedAt": "2026-12-26T06:29:05.409Z"
+}
