@@ -2,9 +2,9 @@
   "email": "rhinofelix3@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 42750,
-    "video": 139492.69,
-    "total": 182242.69
+    "leisure": 57000,
+    "video": 182673.73,
+    "total": 239673.73
   },
   "transactions": [
     {
@@ -270,7 +270,95 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-23T14:05:55.217Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1798034774483",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-27T21:44:41.976Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1798034780460",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-27T21:44:41.976Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1798034786474",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-27T21:44:41.976Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1798034792527",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-27T21:44:41.976Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1798034798867",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-27T21:44:41.976Z"
+    },
+    {
+      "id": "gtbank:4b55bd1a-3068-43b3-a10e-325b07646c4d",
+      "type": "video",
+      "amount": 7408.29,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-27T21:44:41.976Z"
+    },
+    {
+      "id": "union-bank:efc03ccd-4578-4bfc-b787-8d41fd98f891",
+      "type": "video",
+      "amount": 8277.29,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-27T21:44:41.976Z"
+    },
+    {
+      "id": "fairmoney:0fe53ab8-6b56-4c98-9c72-d1ef2a34f174",
+      "type": "video",
+      "amount": 6436.12,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-27T21:44:41.976Z"
+    },
+    {
+      "id": "paga:699aef4b-c01f-43c9-b31a-b0b41e01900f",
+      "type": "video",
+      "amount": 6645.55,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-27T21:44:41.976Z"
+    },
+    {
+      "id": "interswitch:e9800583-298c-4806-914a-bb03f4bb9732",
+      "type": "video",
+      "amount": 7667,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-27T21:44:41.976Z"
+    },
+    {
+      "id": "flutterwave:19b1ee55-f0e0-49e2-9717-a9fb487d44ed",
+      "type": "video",
+      "amount": 6746.79,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-27T21:44:41.976Z"
     }
   ],
-  "updatedAt": "2026-12-23T14:05:55.217Z"
+  "updatedAt": "2026-12-27T21:44:41.976Z"
 }
