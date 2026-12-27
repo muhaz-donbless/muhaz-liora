@@ -2,9 +2,9 @@
   "email": "ikechukwuexcellent32@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 114000,
+    "leisure": 116850,
     "video": 215955.87999999995,
-    "total": 329955.88000000006
+    "total": 332805.88000000006
   },
   "transactions": [
     {
@@ -566,7 +566,15 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-25T21:25:17.379Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1798365299023",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-27T09:56:38.483Z"
     }
   ],
-  "updatedAt": "2026-12-25T21:25:17.379Z"
+  "updatedAt": "2026-12-27T09:56:38.483Z"
 }
