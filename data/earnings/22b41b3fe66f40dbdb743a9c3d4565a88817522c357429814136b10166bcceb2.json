@@ -2,9 +2,9 @@
   "email": "mumbest566@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 28500,
-    "video": 14031.52,
-    "total": 42531.52
+    "leisure": 31350,
+    "video": 50966.43000000001,
+    "total": 82316.43
   },
   "transactions": [
     {
@@ -102,7 +102,55 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-22T19:20:47.309Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1798494749436",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-28T21:55:24.948Z"
+    },
+    {
+      "id": "opay:95905c29-9480-4cdf-aabd-3f5a47c208a5",
+      "type": "video",
+      "amount": 7344.24,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-28T21:55:24.948Z"
+    },
+    {
+      "id": "moniepoint:1a66c712-cbcc-434b-867f-96537c4adbb1",
+      "type": "video",
+      "amount": 9386.63,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-28T21:55:24.948Z"
+    },
+    {
+      "id": "okash:94931301-139f-4523-9909-15064301a169",
+      "type": "video",
+      "amount": 6299.91,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-28T21:55:24.948Z"
+    },
+    {
+      "id": "sun-king:38008682-0094-4835-9e53-37fd4dbd5901",
+      "type": "video",
+      "amount": 8741.79,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-28T21:55:24.948Z"
+    },
+    {
+      "id": "bokku:72d6f858-56a8-4d26-8453-7d067b6b94c7",
+      "type": "video",
+      "amount": 5162.34,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-28T21:55:24.948Z"
     }
   ],
-  "updatedAt": "2026-12-22T19:20:47.310Z"
+  "updatedAt": "2026-12-28T21:55:24.948Z"
 }
