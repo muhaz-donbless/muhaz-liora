@@ -1758,5 +1758,15 @@
     "passwordHash": "0f812292affb6f7c5710a3196883dccb3cb68e328e936c2a37d1637ec5dbd92efd933598ac3cbb021d2bf9f86eea79bf67ed6f0de197526e56aeeafcf3e2b550",
     "profileImage": "",
     "createdAt": "2026-12-26T14:17:11.246Z"
+  },
+  "jeffreyhery59@gmail.com": {
+    "fullName": "Jeffrey Henry",
+    "email": "jeffreyhery59@gmail.com",
+    "country": "NG",
+    "phone": "09029981222",
+    "passwordSalt": "afcc909c55fe0eb78d960a407f440b19",
+    "passwordHash": "bab071aa4ccb41ea8584c8efeb9c9fc4fb753c658994940a1ed3ae7a270a32dc6bab1d6715672e9111d98f19d930adeb011168a69402c20e1b02bdef4e4a193f",
+    "profileImage": "",
+    "createdAt": "2026-12-29T08:23:07.085Z"
   }
 }
