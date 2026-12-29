@@ -2,9 +2,9 @@
   "email": "jeffreyhery59@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 2850,
+    "leisure": 14250,
     "video": 13748.36,
-    "total": 16598.36
+    "total": 27998.36
   },
   "transactions": [
     {
@@ -30,7 +30,39 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-29T08:27:46.344Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1798532879105",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-29T08:28:35.139Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1798532888347",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-29T08:28:35.139Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1798532898207",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-29T08:28:35.139Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1798532907433",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-29T08:28:35.139Z"
     }
   ],
-  "updatedAt": "2026-12-29T08:27:46.344Z"
+  "updatedAt": "2026-12-29T08:28:35.139Z"
 }
