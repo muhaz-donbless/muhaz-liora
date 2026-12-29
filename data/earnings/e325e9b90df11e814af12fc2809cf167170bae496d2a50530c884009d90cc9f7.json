@@ -2,9 +2,9 @@
   "email": "smogtech27@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 30500,
+    "leisure": 44750,
     "video": 215120.04000000004,
-    "total": 245620.04000000004
+    "total": 259870.04000000004
   },
   "transactions": [
     {
@@ -318,7 +318,47 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-19T06:06:52.776Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1798565917383",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-29T17:39:22.296Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1798565922219",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-29T17:39:22.296Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1798565926358",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-29T17:39:22.296Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1798565931437",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-29T17:39:22.296Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1798565940833",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2026-12-29T17:39:22.296Z"
     }
   ],
-  "updatedAt": "2026-12-19T06:06:52.776Z"
+  "updatedAt": "2026-12-29T17:39:22.296Z"
 }
