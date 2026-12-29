@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 14250,
-    "video": 41222.73,
-    "total": 55472.73
+    "video": 50586.15,
+    "total": 64836.15
   },
   "transactions": [
     {
@@ -86,7 +86,15 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-29T08:30:24.332Z"
+    },
+    {
+      "id": "sun-king:38008682-0094-4835-9e53-37fd4dbd5901",
+      "type": "video",
+      "amount": 9363.42,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-29T08:36:13.801Z"
     }
   ],
-  "updatedAt": "2026-12-29T08:30:24.332Z"
+  "updatedAt": "2026-12-29T08:36:13.801Z"
 }
