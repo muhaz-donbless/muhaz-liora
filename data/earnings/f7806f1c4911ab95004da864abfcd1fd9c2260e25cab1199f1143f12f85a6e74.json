@@ -1,0 +1,20 @@
+{
+  "email": "jeffreyhery59@gmail.com",
+  "balances": {
+    "commission": 0,
+    "leisure": 0,
+    "video": 7069.7,
+    "total": 7069.7
+  },
+  "transactions": [
+    {
+      "id": "dangote:7f6b5c41-374a-4ff2-9c1c-0bc44b5f8a5e",
+      "type": "video",
+      "amount": 7069.7,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-29T08:25:34.427Z"
+    }
+  ],
+  "updatedAt": "2026-12-29T08:25:34.427Z"
+}
