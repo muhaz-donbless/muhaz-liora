@@ -3,8 +3,8 @@
   "balances": {
     "commission": 0,
     "leisure": 14250,
-    "video": 50586.15,
-    "total": 64836.15
+    "video": 73015.08000000002,
+    "total": 87265.08
   },
   "transactions": [
     {
@@ -94,7 +94,31 @@
       "source": "brand-status",
       "referenceId": "",
       "createdAt": "2026-12-29T08:36:13.801Z"
+    },
+    {
+      "id": "access-bank:3142018a-ab54-4646-9663-8b9f752e82dd",
+      "type": "video",
+      "amount": 7689.55,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-30T08:02:03.795Z"
+    },
+    {
+      "id": "gtbank:4b55bd1a-3068-43b3-a10e-325b07646c4d",
+      "type": "video",
+      "amount": 8838,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-30T08:02:03.795Z"
+    },
+    {
+      "id": "firstbank:287a8c41-bc32-42cb-abc9-78877ead08b0",
+      "type": "video",
+      "amount": 5901.38,
+      "source": "brand-status",
+      "referenceId": "",
+      "createdAt": "2026-12-30T08:02:03.795Z"
     }
   ],
-  "updatedAt": "2026-12-29T08:36:13.801Z"
+  "updatedAt": "2026-12-30T08:02:03.795Z"
 }
