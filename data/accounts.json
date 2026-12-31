@@ -1768,5 +1768,15 @@
     "passwordHash": "bab071aa4ccb41ea8584c8efeb9c9fc4fb753c658994940a1ed3ae7a270a32dc6bab1d6715672e9111d98f19d930adeb011168a69402c20e1b02bdef4e4a193f",
     "profileImage": "",
     "createdAt": "2026-12-29T08:23:07.085Z"
+  },
+  "alexandersco828@gmail.com": {
+    "fullName": "Blessed Clement",
+    "email": "alexandersco828@gmail.com",
+    "country": "NG",
+    "phone": "07052309336",
+    "passwordSalt": "50e3211c50ff250a5098f4d34611bc36",
+    "passwordHash": "05d52d1c4612de9a1865e11944118510e6dd52f9572b0b555f163b921b21ccb4be7d490bf97fe6a90e41c912b482d2616eed2f5c44e35870c4d9a57d91466965",
+    "profileImage": "",
+    "createdAt": "2026-12-31T12:08:34.519Z"
   }
 }
