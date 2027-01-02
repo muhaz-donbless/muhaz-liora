@@ -2,9 +2,9 @@
   "email": "confidencebenonyewuchi@gmail.com",
   "balances": {
     "commission": 0,
-    "leisure": 114000,
+    "leisure": 128250,
     "video": 218007.86000000002,
-    "total": 332007.86000000004
+    "total": 346257.86000000004
   },
   "transactions": [
     {
@@ -566,7 +566,47 @@
       "source": "product-recommendation",
       "referenceId": "",
       "createdAt": "2026-12-30T14:39:56.601Z"
+    },
+    {
+      "id": "product-recommendation-creator-1:1798755806378",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2027-01-02T13:22:09.265Z"
+    },
+    {
+      "id": "product-recommendation-creator-2:1798755809775",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2027-01-02T13:22:09.265Z"
+    },
+    {
+      "id": "product-recommendation-creator-3:1798755812858",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2027-01-02T13:22:09.265Z"
+    },
+    {
+      "id": "product-recommendation-creator-4:1798755816504",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2027-01-02T13:22:09.265Z"
+    },
+    {
+      "id": "product-recommendation-creator-5:1798755819293",
+      "type": "leisure",
+      "amount": 2850,
+      "source": "product-recommendation",
+      "referenceId": "",
+      "createdAt": "2027-01-02T13:22:09.265Z"
     }
   ],
-  "updatedAt": "2026-12-30T14:39:56.601Z"
+  "updatedAt": "2027-01-02T13:22:09.265Z"
 }
